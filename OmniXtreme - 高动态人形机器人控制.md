@@ -2,7 +2,7 @@
 
 <cite>
 **本文引用的文件**
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
+- [notes/OmniXtreme.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
 </cite>
 
 ## 目录
@@ -29,7 +29,7 @@
 
 ```mermaid
 graph TB
-A["论文主文件<br/>OmniXtreme_2087802769954332672.md"] --> B["方法：两阶段学习"]
+A["论文主文件<br/>notes/OmniXtreme.md"] --> B["方法：两阶段学习"]
 A --> C["实验：仿真与实机"]
 A --> D["部署：TensorRT加速"]
 B --> E["Flow Matching预训练"]
@@ -40,12 +40,12 @@ D --> I["端到端推理延迟约10ms"]
 ```
 
 **图表来源**
-- [OmniXtreme_2087802769954332672.md:112-123](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L123)
-- [OmniXtreme_2087802769954332672.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L219)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:112-123](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L123)
+- [notes/OmniXtreme.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L219)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:1-123](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L1-L123)
+- [notes/OmniXtreme.md:1-123](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L1-L123)
 
 ## 核心组件
 - Flow Matching预训练阶段
@@ -58,10 +58,10 @@ D --> I["端到端推理延迟约10ms"]
   - ONNX + TensorRT加速，端到端推理延迟约10ms，满足50Hz闭环控制。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:112-123](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L123)
-- [OmniXtreme_2087802769954332672.md:125-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L146)
-- [OmniXtreme_2087802769954332672.md:147-215](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L215)
-- [OmniXtreme_2087802769954332672.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L219)
+- [notes/OmniXtreme.md:112-123](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L123)
+- [notes/OmniXtreme.md:125-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L146)
+- [notes/OmniXtreme.md:147-215](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L215)
+- [notes/OmniXtreme.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L219)
 
 ## 架构总览
 OmniXtreme采用“先学通用动作先验，再针对真实电机做微调”的两阶段范式，既避免多运动RL的梯度干扰，又通过残差学习对齐真实硬件约束。
@@ -89,9 +89,9 @@ Note over 部署,残差 : 真实部署
 ```
 
 **图表来源**
-- [OmniXtreme_2087802769954332672.md:112-123](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L123)
-- [OmniXtreme_2087802769954332672.md:165-183](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L183)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:112-123](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L123)
+- [notes/OmniXtreme.md:165-183](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L183)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ## 详细组件分析
 
@@ -112,13 +112,13 @@ Update --> End(["结束/迭代"])
 ```
 
 **图表来源**
-- [OmniXtreme_2087802769954332672.md:165-183](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L183)
-- [OmniXtreme_2087802769954332672.md:125-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L146)
+- [notes/OmniXtreme.md:165-183](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L183)
+- [notes/OmniXtreme.md:125-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L146)
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:125-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L146)
-- [OmniXtreme_2087802769954332672.md:165-183](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L183)
-- [OmniXtreme_2087802769954332672.md:822-827](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L822-L827)
+- [notes/OmniXtreme.md:125-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L146)
+- [notes/OmniXtreme.md:165-183](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L183)
+- [notes/OmniXtreme.md:822-827](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L822-L827)
 
 ### Actuation-Aware残差后训练（电机约束建模 + 域随机化）
 - 残差策略：轻量MLP，输入包含本体感知、运动命令与基策略动作，输出修正动作；采用非对称Actor-Critic，Critic可使用特权信息。
@@ -149,14 +149,14 @@ ResidualPolicy --> ActuatorModel : "受约束"
 ```
 
 **图表来源**
-- [OmniXtreme_2087802769954332672.md:147-215](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L215)
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
-- [OmniXtreme_2087802769954332672.md:843-847](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L843-L847)
+- [notes/OmniXtreme.md:147-215](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L215)
+- [notes/OmniXtreme.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
+- [notes/OmniXtreme.md:843-847](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L843-L847)
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:147-215](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L215)
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
-- [OmniXtreme_2087802769954332672.md:843-847](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L843-L847)
+- [notes/OmniXtreme.md:147-215](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L215)
+- [notes/OmniXtreme.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
+- [notes/OmniXtreme.md:843-847](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L843-L847)
 
 ### 真实世界部署与TensorRT优化
 - 部署流程：ONNX图由ONNX Runtime执行，GPU可用时委托TensorRT加速；控制器周期20ms，端到端推理延迟约10ms，满足50Hz闭环。
@@ -179,12 +179,12 @@ PD-->>电机 : 目标位置/安全包络
 ```
 
 **图表来源**
-- [OmniXtreme_2087802769954332672.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L219)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L219)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L219)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L219)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ## 依赖关系分析
 - 数据依赖：参考运动来自LAFAN1、AMASS、MimicKit、Reallusion，并通过GMR重定向至Unitree G1。
@@ -201,14 +201,14 @@ RP --> D["TensorRT部署"]
 ```
 
 **图表来源**
-- [OmniXtreme_2087802769954332672.md:127-130](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L127-L130)
-- [OmniXtreme_2087802769954332672.md:822-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L822-L835)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:127-130](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L127-L130)
+- [notes/OmniXtreme.md:822-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L822-L835)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:127-130](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L127-L130)
-- [OmniXtreme_2087802769954332672.md:822-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L822-L835)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:127-130](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L127-L130)
+- [notes/OmniXtreme.md:822-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L822-L835)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ## 性能与部署优化
 - 仿真性能：在LaFAN1+XtremeMotion、XtremeMotion与未见运动上，OmniXtreme保持更低MPJPE与更高成功率，尤其在极端与未见运动上优势明显。
@@ -216,9 +216,9 @@ RP --> D["TensorRT部署"]
 - 部署延迟：端到端推理约10ms，满足50Hz闭环控制；TensorRT显著降低延迟。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:252-259](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L252-L259)
-- [OmniXtreme_2087802769954332672.md:292-302](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L292-L302)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:252-259](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L252-L259)
+- [notes/OmniXtreme.md:292-302](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L292-L302)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ## 故障排查指南
 - 常见失败模式：
@@ -231,8 +231,8 @@ RP --> D["TensorRT部署"]
   - 确认部署链路延迟与传感器噪声配置是否与训练一致。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:287-310](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L287-L310)
-- [OmniXtreme_2087802769954332672.md:996-1001](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L996-L1001)
+- [notes/OmniXtreme.md:287-310](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L287-L310)
+- [notes/OmniXtreme.md:996-1001](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L996-L1001)
 
 ## 结论
 OmniXtreme通过“Flow Matching预训练 + Actuation-Aware残差后训练”的两阶段框架，有效缓解高动态人形控制的“保真度-可扩展性”权衡难题。仿真与实机实验表明，统一策略可在多样化、高难度运动中保持稳定与高保真跟踪，并在真实硬件上可靠执行多种极限动作。未来方向包括更大规模数据与模型容量的联合扩展，以及更贴近真实电机与电源系统的建模与后训练策略。
@@ -253,13 +253,13 @@ OmniXtreme通过“Flow Matching预训练 + Actuation-Aware残差后训练”的
   - 部署：ONNX + TensorRT，5步ODE积分，端到端延迟约10ms。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:232-249](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L232-L249)
-- [OmniXtreme_2087802769954332672.md:283-286](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L283-L286)
-- [OmniXtreme_2087802769954332672.md:796-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L796-L809)
-- [OmniXtreme_2087802769954332672.md:817-821](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L817-L821)
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
-- [OmniXtreme_2087802769954332672.md:848-893](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L848-L893)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:232-249](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L232-L249)
+- [notes/OmniXtreme.md:283-286](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L283-L286)
+- [notes/OmniXtreme.md:796-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L796-L809)
+- [notes/OmniXtreme.md:817-821](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L817-L821)
+- [notes/OmniXtreme.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
+- [notes/OmniXtreme.md:848-893](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L848-L893)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ## 私教教学式比喻（帮助理解）
 - Flow Matching预训练像“请多位教练分别带练”，每个专家负责一种动作；DAgger蒸馏则是“把各位教练的绝活汇总成一本通用教材”，让一个统一策略学会多种动作的先验。

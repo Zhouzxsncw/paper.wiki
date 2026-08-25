@@ -2,7 +2,7 @@
 
 <cite>
 **本文引用的文件**
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
+- [notes/OmniXtreme.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
 </cite>
 
 ## 目录
@@ -25,18 +25,18 @@
 
 ```mermaid
 graph TB
-A["论文主文件<br/>OmniXtreme_2087802769954332672.md"] --> B["方法章节：后训练阶段<br/>含激进域随机化描述"]
+A["论文主文件<br/>notes/OmniXtreme.md"] --> B["方法章节：后训练阶段<br/>含激进域随机化描述"]
 A --> C["表格：Table I<br/>噪声/随机化/终止阈值对比"]
 A --> D["实验与消融：技能类别响应分析"]
 ```
 
 **图表来源**
-- [OmniXtreme_2087802769954332672.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
-- [OmniXtreme_2087802769954332672.md:154-157](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L154-L157)
+- [notes/OmniXtreme.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
+- [notes/OmniXtreme.md:154-157](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L154-L157)
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
-- [OmniXtreme_2087802769954332672.md:154-157](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L154-L157)
+- [notes/OmniXtreme.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
+- [notes/OmniXtreme.md:154-157](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L154-L157)
 
 ## 核心组件
 - 后训练残差策略：在冻结的流匹配基策略之上学习轻量修正项，用于对齐真实执行约束。
@@ -45,8 +45,8 @@ A --> D["实验与消融：技能类别响应分析"]
 - 功率安全正则与扭矩-速度约束：避免过大的瞬时制动负载，确保仿真与硬件一致。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
-- [OmniXtreme_2087802769954332672.md:184-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L214)
+- [notes/OmniXtreme.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
+- [notes/OmniXtreme.md:184-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L214)
 
 ## 架构总览
 下图展示了后训练阶段中，激进域随机化如何与残差策略、物理约束和功率安全机制协同工作，以提升真实世界可执行性与鲁棒性。
@@ -68,8 +68,8 @@ Res-->>Base : 最终动作 a = a_flow + a_res
 ```
 
 **图表来源**
-- [OmniXtreme_2087802769954332672.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
-- [OmniXtreme_2087802769954332672.md:184-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L214)
+- [notes/OmniXtreme.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
+- [notes/OmniXtreme.md:184-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L214)
 
 ## 详细组件分析
 
@@ -93,11 +93,11 @@ CheckTerm --> |是| End(["结束或继续探索"])
 ```
 
 **图表来源**
-- [OmniXtreme_2087802769954332672.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
-- [OmniXtreme_2087802769954332672.md:184-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L214)
+- [notes/OmniXtreme.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
+- [notes/OmniXtreme.md:184-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L214)
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
+- [notes/OmniXtreme.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
 
 ### 2) Table I 随机化参数详解（预训练 vs 后训练）
 下表汇总了预训练（Moderate）与后训练（Aggressive）的关键随机化与终止阈值配置，突出后训练的“激进”调整点。
@@ -125,7 +125,7 @@ CheckTerm --> |是| End(["结束或继续探索"])
 注意：部分参数（如关节位置/速度、角速度、摩擦等）在两类阶段保持一致，体现“针对性放大”的策略设计。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:154-157](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L154-L157)
+- [notes/OmniXtreme.md:154-157](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L154-L157)
 
 ### 3) 地形随机化的实现
 - 表面噪声：在地面法向或接触面上叠加微小高度扰动，模拟粗糙或不平整表面。
@@ -133,7 +133,7 @@ CheckTerm --> |是| End(["结束或继续探索"])
 - 目的：提升策略对接触切换、支撑面变化的适应能力，尤其对高动态、频繁接触的技能至关重要。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:161](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L161)
+- [notes/OmniXtreme.md:161](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L161)
 
 ### 4) 终止阈值的放宽策略
 - 基础值放宽1.5倍：例如方向误差从0.8弧度放宽到1.2弧度，Z向误差相应放宽。
@@ -141,8 +141,8 @@ CheckTerm --> |是| End(["结束或继续探索"])
 - 效果：在保持安全边界的同时，提高对大扰动场景的可恢复性。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:161](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L161)
-- [OmniXtreme_2087802769954332672.md:808](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L808)
+- [notes/OmniXtreme.md:161](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L161)
+- [notes/OmniXtreme.md:808](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L808)
 
 ### 5) 不同技能类型对域随机化的响应分析
 基于消融结果，不同技能类别对后训练机制的响应存在互补性：
@@ -175,10 +175,10 @@ Skill <|-- Acrobatics
 ```
 
 **图表来源**
-- [OmniXtreme_2087802769954332672.md:304-309](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L304-L309)
+- [notes/OmniXtreme.md:304-309](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L304-L309)
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:304-309](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L304-L309)
+- [notes/OmniXtreme.md:304-309](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L304-L309)
 
 ## 依赖关系分析
 - 后训练阶段依赖：
@@ -199,12 +199,12 @@ Env --> Term["终止阈值(放宽1.5x)"]
 ```
 
 **图表来源**
-- [OmniXtreme_2087802769954332672.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
-- [OmniXtreme_2087802769954332672.md:184-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L214)
+- [notes/OmniXtreme.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
+- [notes/OmniXtreme.md:184-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L214)
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
-- [OmniXtreme_2087802769954332672.md:184-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L214)
+- [notes/OmniXtreme.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
+- [notes/OmniXtreme.md:184-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L214)
 
 ## 性能考量
 - 随机化强度与稳定性权衡：过强的随机化可能导致行为过于保守或训练困难；OmniXtreme通过“针对性放大”与“终止阈值放宽”的组合，在保持稳定性的同时提升鲁棒性。
@@ -219,8 +219,8 @@ Env --> Term["终止阈值(放宽1.5x)"]
 - 若早期终止过多：确认终止阈值是否已按1.5倍放宽，并确保随机化范围未超出策略可恢复区间。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:184-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L214)
-- [OmniXtreme_2087802769954332672.md:161](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L161)
+- [notes/OmniXtreme.md:184-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L214)
+- [notes/OmniXtreme.md:161](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L161)
 
 ## 结论
 OmniXtreme的后训练阶段通过“激进域随机化”与“终止阈值放宽”，在保持安全边界的前提下显著提升了对大扰动与复杂地形的鲁棒性。结合执行器约束与功率安全正则，统一策略能够在多种高动态技能中稳定执行，有效打破传统“保真度-可扩展性”权衡。
@@ -232,6 +232,6 @@ OmniXtreme的后训练阶段通过“激进域随机化”与“终止阈值放�
 - 相关段落：后训练阶段描述、功率安全正则、执行器约束建模等。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:154-157](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L154-L157)
-- [OmniXtreme_2087802769954332672.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
-- [OmniXtreme_2087802769954332672.md:184-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L214)
+- [notes/OmniXtreme.md:154-157](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L154-L157)
+- [notes/OmniXtreme.md:147-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L162)
+- [notes/OmniXtreme.md:184-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L214)

@@ -2,8 +2,8 @@
 
 <cite>
 **本文引用的文件**
-- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md)
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
+- [notes/beyondmimic.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md)
+- [notes/OmniXtreme.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
 - [对话交接-论文解读进展.md](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki)
 </cite>
 
@@ -23,8 +23,8 @@
 本文件聚焦BeyondMimic的“零训练任务适配机制”，即在不重新训练策略的前提下，通过推理时的在线优化（分类器引导）将已学到的多样化动作技能组合并适配到未见任务。文档同时解释任务提示（task prompt）的设计原理、不同任务类型的适配策略、具体任务定义格式、优化算法与收敛保证，以及从仿真到真实世界的迁移效果，并阐明与OmniXtreme的关系与差异。
 
 ## 项目结构
-- beyondmimic_2089973493758451712.md：BeyondMimic方法、两阶段学习、潜空间状态-动作扩散模型、推理时分类器引导、实验与部署细节。
-- OmniXtreme_2087802769954332672.md：高动态人形控制的两阶段框架（Flow Matching预训练+执行感知残差后训练），用于对比与关联。
+- notes/beyondmimic.md：BeyondMimic方法、两阶段学习、潜空间状态-动作扩散模型、推理时分类器引导、实验与部署细节。
+- notes/OmniXtreme.md：高动态人形控制的两阶段框架（Flow Matching预训练+执行感知残差后训练），用于对比与关联。
 - 对话交接-论文解读进展.md：三篇论文的要点速查与共同主线（解耦）。
 
 ```mermaid
@@ -37,12 +37,12 @@ E --> G["阶段二：执行感知残差后训练"]
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:117-195](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L117-L195)
-- [OmniXtreme_2087802769954332672.md:112-149](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L149)
+- [notes/beyondmimic.md:117-195](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L117-L195)
+- [notes/OmniXtreme.md:112-149](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L149)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:117-195](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L117-L195)
-- [OmniXtreme_2087802769954332672.md:112-149](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L149)
+- [notes/beyondmimic.md:117-195](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L117-L195)
+- [notes/OmniXtreme.md:112-149](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L149)
 
 ## 核心组件
 - 阶段一：可扩展动作追踪（RL）
@@ -54,8 +54,8 @@ E --> G["阶段二：执行感知残差后训练"]
   - 利用扩散模型的梯度场性质，将任意可微代价函数作为“任务提示”注入去噪过程，实现零训练的任务适配。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:129-195](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L129-L195)
-- [beyondmimic_2089973493758451712.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)
+- [notes/beyondmimic.md:129-195](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L129-L195)
+- [notes/beyondmimic.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)
 
 ## 架构总览
 BeyondMimic采用“学习-规划分离”的解耦架构：阶段一负责高质量技能先验，阶段二提供可微分、可引导的生成式控制器；推理时通过分类器引导将任务提示转化为轨迹层面的梯度修正，无需重训即可适配新任务。
@@ -76,10 +76,10 @@ LDM-->>HW : 解码当前动作并下发执行
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)
+- [notes/beyondmimic.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)
+- [notes/beyondmimic.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)
 
 ## 详细组件分析
 
@@ -102,10 +102,10 @@ Decode --> End(["执行a_t"])
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:263-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L263-L277)
+- [notes/beyondmimic.md:263-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L263-L277)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:263-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L263-L277)
+- [notes/beyondmimic.md:263-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L263-L277)
 
 ### 组件B：推理时在线优化过程（梯度计算、策略更新、收敛保证）
 - 梯度计算：基于扩散模型的score估计，结合任务代价G(τ)的梯度-∇G(τ)形成条件score。
@@ -131,10 +131,10 @@ TaskCost <.. ClassifierGuidance : "提供-∇G(τ)"
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:263-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L263-L277)
+- [notes/beyondmimic.md:263-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L263-L277)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:263-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L263-L277)
+- [notes/beyondmimic.md:263-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L263-L277)
 
 ### 组件C：不同任务类型的适配策略
 - 指令式运动（速度/航点）：构造速度跟踪或位置跟踪代价，引导轨迹向期望速度/航点收敛。
@@ -143,7 +143,7 @@ TaskCost <.. ClassifierGuidance : "提供-∇G(τ)"
 - 模式切换与组合：在同一模型上叠加多个代价，实现行走/跑动/翻滚等无缝切换与组合。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:71-94](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L71-L94)
+- [notes/beyondmimic.md:71-94](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L71-L94)
 
 ### 组件D：与OmniXtreme的关系与差异
 - 关系：OmniXtreme的“专家策略”使用BeyondMimic方法进行训练，二者共享“高质量动作先验”的思想。
@@ -154,7 +154,7 @@ TaskCost <.. ClassifierGuidance : "提供-∇G(τ)"
 
 章节来源
 - [对话交接-论文解读进展.md:61-69](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L61-L69)
-- [OmniXtreme_2087802769954332672.md:112-149](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L149)
+- [notes/OmniXtreme.md:112-149](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L149)
 
 ## 依赖关系分析
 - 阶段一（RL）为阶段二（LDM）提供高质量轨迹样本与潜表示；阶段二依赖扩散模型的score估计与可微代价函数。
@@ -170,12 +170,12 @@ G --> P["实时部署(C++)"]
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:117-195](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L117-L195)
-- [beyondmimic_2089973493758451712.md:125-127](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L125-L127)
+- [notes/beyondmimic.md:117-195](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L117-L195)
+- [notes/beyondmimic.md:125-127](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L125-L127)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:117-195](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L117-L195)
-- [beyondmimic_2089973493758451712.md:125-127](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L125-L127)
+- [notes/beyondmimic.md:117-195](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L117-L195)
+- [notes/beyondmimic.md:125-127](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L125-L127)
 
 ## 性能与收敛特性
 - 性能表现：
@@ -185,9 +185,9 @@ G --> P["实时部署(C++)"]
   - 历史窗口有助于稳定预测但可能引入重复模式；需要权衡响应性与稳定性。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:71-94](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L71-L94)
-- [beyondmimic_2089973493758451712.md:109-116](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L109-L116)
-- [beyondmimic_2089973493758451712.md:263-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L263-L277)
+- [notes/beyondmimic.md:71-94](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L71-L94)
+- [notes/beyondmimic.md:109-116](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L109-L116)
+- [notes/beyondmimic.md:263-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L263-L277)
 
 ## 故障排查指南
 - 观察质量：若状态估计误差大，生成的轨迹会继承该误差；建议改进传感器融合或学习估计器。
@@ -196,8 +196,8 @@ G --> P["实时部署(C++)"]
 - 延迟敏感：部署延迟会显著影响跟踪精度；确保低延迟C++部署与精确同步。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:109-116](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L109-L116)
-- [beyondmimic_2089973493758451712.md:283-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L283-L293)
+- [notes/beyondmimic.md:109-116](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L109-L116)
+- [notes/beyondmimic.md:283-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L283-L293)
 
 ## 结论
 BeyondMimic通过“学习-规划分离”与“扩散模型的可微引导”，实现了零训练任务适配：只需定义新的可微代价函数，即可在推理时将已学技能组合并适配到未见任务。该方法在仿真与真机上均展现出强大的泛化与实用性，并与OmniXtreme形成互补——前者侧重任务适配，后者侧重高动态执行鲁棒性。
@@ -211,7 +211,7 @@ BeyondMimic通过“学习-规划分离”与“扩散模型的可微引导”�
 - 多任务组合：线性加权多个代价项，保持可微与可加性
 
 章节来源
-- [beyondmimic_2089973493758451712.md:71-94](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L71-L94)
+- [notes/beyondmimic.md:71-94](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L71-L94)
 
 ### 优化算法（推理时）
 - 扩散去噪步k：τ^{k-1}=α_k(τ^k - γ_k(τ^k - z_φ(τ^k,k))) + σ_k·ε
@@ -219,8 +219,8 @@ BeyondMimic通过“学习-规划分离”与“扩散模型的可微引导”�
 - 解码：从当前去噪潜变量z_t解码得到动作a_t
 
 章节来源
-- [beyondmimic_2089973493758451712.md:221-227](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L221-L227)
-- [beyondmimic_2089973493758451712.md:263-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L263-L277)
+- [notes/beyondmimic.md:221-227](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L221-L227)
+- [notes/beyondmimic.md:263-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L263-L277)
 
 ### 性能评估指标
 - 任务成功率（Succ）：是否在规定时间内完成目标
@@ -229,13 +229,13 @@ BeyondMimic通过“学习-规划分离”与“扩散模型的可微引导”�
 - 物理指标：GRF形状、峰值角速度、着陆稳定性等
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:246-250](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L246-L250)
-- [beyondmimic_2089973493758451712.md:53-67](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L53-L67)
+- [notes/OmniXtreme.md:246-250](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L246-L250)
+- [notes/beyondmimic.md:53-67](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L53-L67)
 
 ### 仿真到真实世界的迁移
 - BeyondMimic：阶段一与阶段二均在仿真训练，部署于真机无需任务特定调参；C++低延迟部署保障实时性。
 - OmniXtreme：两阶段训练+执行感知后训练，TensorRT加速，端到端约10ms推理，50Hz运行。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:125-127](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L125-L127)
-- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
+- [notes/beyondmimic.md:125-127](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L125-L127)
+- [notes/OmniXtreme.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)

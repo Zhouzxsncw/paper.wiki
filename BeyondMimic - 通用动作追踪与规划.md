@@ -2,8 +2,8 @@
 
 <cite>
 **本文引用的文件**
-- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md)
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
+- [notes/beyondmimic.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md)
+- [notes/OmniXtreme.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
 - [对话交接-论文解读进展.md](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki)
 </cite>
 
@@ -51,9 +51,9 @@ D --> B
   - 分类器引导：在推理时将任意可微代价函数梯度注入去噪过程，实现零训练任务适配（摇杆、航点、避障、动作补全）
 
 章节来源
-- [beyondmimic_2089973493758451712.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L165)
-- [beyondmimic_2089973493758451712.md:187-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L187-L190)
-- [beyondmimic_2089973493758451712.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)
+- [notes/beyondmimic.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L165)
+- [notes/beyondmimic.md:187-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L187-L190)
+- [notes/beyondmimic.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)
 
 ## 架构总览
 BeyondMimic 的两阶段架构将“学习”和“规划/适配”解耦：阶段一用统一的 RL 配方学习大量人类动作；阶段二用潜空间扩散模型在线优化轨迹，以可微代价驱动未见任务。
@@ -76,7 +76,7 @@ LDM-->>Robot : 解码得到关节级动作
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)
+- [notes/beyondmimic.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)
 
 ## 详细组件分析
 
@@ -105,12 +105,12 @@ Update --> End(["结束/继续迭代"])
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L165)
-- [beyondmimic_2089973493758451712.md:187-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L187-L190)
+- [notes/beyondmimic.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L165)
+- [notes/beyondmimic.md:187-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L187-L190)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L165)
-- [beyondmimic_2089973493758451712.md:187-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L187-L190)
+- [notes/beyondmimic.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L165)
+- [notes/beyondmimic.md:187-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L187-L190)
 
 ### 组件B：潜空间状态-动作扩散模型（LDM）
 - 问题
@@ -143,10 +143,10 @@ TaskCost --> Diffusion : "指导生成"
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:197-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L197-L277)
+- [notes/beyondmimic.md:197-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L197-L277)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:197-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L197-L277)
+- [notes/beyondmimic.md:197-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L197-L277)
 
 ### 组件C：真实世界部署与延迟控制
 - 关键点
@@ -158,7 +158,7 @@ TaskCost --> Diffusion : "指导生成"
   - 保持观测简洁（无历史堆叠）以减少过拟合仿真
 
 章节来源
-- [beyondmimic_2089973493758451712.md:283-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L283-L293)
+- [notes/beyondmimic.md:283-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L283-L293)
 
 ### 组件D：与 OmniXtreme 的关系与技术迁移
 - 关系
@@ -171,7 +171,7 @@ TaskCost --> Diffusion : "指导生成"
 
 章节来源
 - [对话交接-论文解读进展.md:61-70](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L61-L70)
-- [OmniXtreme_2087802769954332672.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
+- [notes/OmniXtreme.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
 
 ## 依赖关系分析
 - 阶段一（RL）依赖准确的物理建模与稳健的域随机化；阶段二（扩散）依赖阶段一产出的高质量轨迹与 VAE 潜表示
@@ -189,8 +189,8 @@ Feedback --> RL
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)
-- [beyondmimic_2089973493758451712.md:283-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L283-L293)
+- [notes/beyondmimic.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)
+- [notes/beyondmimic.md:283-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L283-L293)
 
 ## 性能考量
 - 延迟是头号杀手：极小延迟即可显著影响跟踪精度与稳定性
@@ -199,7 +199,7 @@ Feedback --> RL
 - 扩散步数与精度权衡：更少步数满足实时性，同时保持足够精度
 
 章节来源
-- [beyondmimic_2089973493758451712.md:283-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L283-L293)
+- [notes/beyondmimic.md:283-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L283-L293)
 
 ## 故障排查指南
 - 症状：真机出现抖动或失败
@@ -214,7 +214,7 @@ Feedback --> RL
   - 评估域随机化范围是否过大导致行为保守
 
 章节来源
-- [beyondmimic_2089973493758451712.md:283-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L283-L293)
+- [notes/beyondmimic.md:283-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L283-L293)
 
 ## 结论
 BeyondMimic 以“少即是多”的设计哲学，证明了基础扎实胜过堆叠技巧：通过锚点相对追踪、极简奖励与准确物理建模，实现可扩展的动作追踪；再通过潜空间状态-动作扩散与分类器引导，实现零训练任务适配。与 OmniXtreme 形成互补：前者提供高质量动作先验与通用控制能力，后者在高动态与执行约束方面进一步增强鲁棒性。两者结合为通用人形控制提供了清晰的技术路径。
@@ -230,5 +230,5 @@ BeyondMimic 以“少即是多”的设计哲学，证明了基础扎实胜过�
   - 锚点相对追踪：以锚点为中心表达目标体姿态，容忍漂移并保持风格
 
 章节来源
-- [beyondmimic_2089973493758451712.md:53-68](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L53-L68)
-- [beyondmimic_2089973493758451712.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)
+- [notes/beyondmimic.md:53-68](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L53-L68)
+- [notes/beyondmimic.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)

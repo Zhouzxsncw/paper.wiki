@@ -2,9 +2,9 @@
 
 <cite>
 **本文引用的文件**
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
-- [IROS24_Face_2089957527146225664.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md)
-- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md)
+- [notes/OmniXtreme.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
+- [notes/IROS24_Face.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md)
+- [notes/beyondmimic.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md)
 - [对话交接-论文解读进展.md](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki)
 </cite>
 
@@ -38,7 +38,7 @@ G["IROS24 Face 参考"] --> H["部署与实时性思路(类比)"]
 ```
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:112-230](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L230)
+- [notes/OmniXtreme.md:112-230](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L230)
 - [对话交接-论文解读进展.md:41-70](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L41-L70)
 
 ## 核心组件
@@ -47,7 +47,7 @@ G["IROS24 Face 参考"] --> H["部署与实时性思路(类比)"]
 - 部署优化：TensorRT加速，端到端推理约10ms，支持50Hz闭环控制。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
+- [notes/OmniXtreme.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
 - [对话交接-论文解读进展.md:41-49](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L41-L49)
 
 ## 架构总览
@@ -70,8 +70,8 @@ H-->>H : TensorRT推理~10ms, 50Hz闭环
 ```
 
 **图示来源**
-- [OmniXtreme_2087802769954332672.md:112-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L218)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:112-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L218)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ## 详细组件分析
 
@@ -87,8 +87,8 @@ H-->>H : TensorRT推理~10ms, 50Hz闭环
 - 结论：OMNIXTREME在仿真与真机均显著优于基线，且在难度更高的XtremeMotion上优势更明显。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:252-259](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L252-L259)
-- [OmniXtreme_2087802769954332672.md:292-301](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L292-L301)
+- [notes/OmniXtreme.md:252-259](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L252-L259)
+- [notes/OmniXtreme.md:292-301](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L292-L301)
 
 ### Q2 保真度-可扩展性权衡
 - 目标：随着动作多样性增加，观察从scratch多动作RL的性能退化曲线，并验证OMNIXTREME能否延缓退化。
@@ -99,8 +99,8 @@ H-->>H : TensorRT推理~10ms, 50Hz闭环
 - 结论：保真度-可扩展性权衡并非不可逾越，可通过更可扩展的训练范式缓解。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:260-282](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L260-L282)
-- [OmniXtreme_2087802769954332672.md:958-970](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L958-L970)
+- [notes/OmniXtreme.md:260-282](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L260-L282)
+- [notes/OmniXtreme.md:958-970](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L958-L970)
 
 ### Q3 容量缩放效应
 - 目标：增大模型容量是否进一步提升多动作追踪性能；Flow Matching相比MLP是否具备更强缩放行为。
@@ -110,7 +110,7 @@ H-->>H : TensorRT推理~10ms, 50Hz闭环
 - 结论：在可扩展训练范式下，表征容量是扩展多动作追踪保真度的有效杠杆。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:283-286](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L283-L286)
+- [notes/OmniXtreme.md:283-286](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L283-L286)
 
 ### Q4 真实世界可执行性与鲁棒性
 - 目标：分析激进域随机化、电机约束建模、功率安全正则各自与联合对仿真到真机转移的影响。
@@ -122,14 +122,14 @@ H-->>H : TensorRT推理~10ms, 50Hz闭环
 - 结论：可靠真机执行来自三者协同：电机约束防硬件越界、随机化提升接触鲁棒性、功率正则抑制瞬时大制动力。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:287-310](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L287-L310)
+- [notes/OmniXtreme.md:287-310](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L287-L310)
 
 ### Q5 定性全身能力展示
 - 目标：超越标量指标，展示OMNIXTREME在不同风格与接触模式下的敏捷全身能力。
 - 结果：视频与图像展示了翻跟头、体操、街舞、武术等高动态行为的稳定协调执行，体现快速接触切换与时序敏感阶段的鲁棒性。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:311-320](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L311-L320)
+- [notes/OmniXtreme.md:311-320](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L311-L320)
 
 ## 依赖关系分析
 ```mermaid
@@ -151,12 +151,12 @@ end
 ```
 
 **图示来源**
-- [OmniXtreme_2087802769954332672.md:112-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L218)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:112-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L218)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 - [对话交接-论文解读进展.md:41-49](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L41-L49)
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:112-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L218)
+- [notes/OmniXtreme.md:112-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L218)
 - [对话交接-论文解读进展.md:41-49](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L41-L49)
 
 ## 性能考量
@@ -166,9 +166,9 @@ end
 - 安全与鲁棒：功率安全正则与扭矩-速度约束共同保障硬件安全与执行稳定性。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:894-901](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L894-L901)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
-- [OmniXtreme_2087802769954332672.md:283-286](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L283-L286)
+- [notes/OmniXtreme.md:894-901](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L894-L901)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:283-286](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L283-L286)
 
 ## 故障排查指南
 - 常见失败场景：高冲击落地阶段触发硬件保护（过流、功率限制、电池欠压）。
@@ -178,7 +178,7 @@ end
   - 探索更原生地微调基础策略的后训练策略，以更好融合生成式模型与硬件约束。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:996-1002](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L996-L1002)
+- [notes/OmniXtreme.md:996-1002](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L996-L1002)
 
 ## 结论
 OMNIXTREME通过“解耦学习与落地”的两阶段设计，成功突破了传统方法在高动态人形控制中的“保真度-可扩展性”权衡：
@@ -201,8 +201,8 @@ OMNIXTREME通过“解耦学习与落地”的两阶段设计，成功突破了�
   - 难度分数：将各指标归一化至[0,1]，形成6维向量用于可视化与比较。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:232-239](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L232-L239)
-- [OmniXtreme_2087802769954332672.md:738-795](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L738-L795)
+- [notes/OmniXtreme.md:232-239](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L232-L239)
+- [notes/OmniXtreme.md:738-795](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L738-L795)
 
 ### 仿真与真机实验结果对比与基线差异
 - 仿真对比：
@@ -214,8 +214,8 @@ OMNIXTREME通过“解耦学习与落地”的两阶段设计，成功突破了�
 - 结论：OMNIXTREME在仿真与真机均显著优于基线，尤其在高动态与未见动作上优势突出。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:240-259](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L240-L259)
-- [OmniXtreme_2087802769954332672.md:292-301](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L292-L301)
+- [notes/OmniXtreme.md:240-259](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L240-L259)
+- [notes/OmniXtreme.md:292-301](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L292-L301)
 
 ### 消融实验与各组件贡献度
 - 电机约束（MC）：防止即时硬件越界，适用于高冲击动作（如翻跟头）。
@@ -224,7 +224,7 @@ OMNIXTREME通过“解耦学习与落地”的两阶段设计，成功突破了�
 - 组合效果：三者协同实现可靠真机执行，缺失任一都会导致特定失败模式。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:287-310](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L287-L310)
+- [notes/OmniXtreme.md:287-310](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L287-L310)
 
 ### 与传统方法的局限性对比
 - 传统方法痛点：
@@ -236,5 +236,5 @@ OMNIXTREME通过“解耦学习与落地”的两阶段设计，成功突破了�
   - 在大规模高难度动作库中保持高保真与高成功率。
 
 **章节来源**
-- [OmniXtreme_2087802769954332672.md:66-84](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L66-L84)
-- [OmniXtreme_2087802769954332672.md:112-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L218)
+- [notes/OmniXtreme.md:66-84](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L66-L84)
+- [notes/OmniXtreme.md:112-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L218)

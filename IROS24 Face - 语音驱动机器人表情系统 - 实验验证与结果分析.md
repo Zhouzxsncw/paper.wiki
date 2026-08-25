@@ -2,7 +2,7 @@
 
 <cite>
 **本文引用的文件**
-- [IROS24_Face_2089957527146225664.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md)
+- [notes/IROS24_Face.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md)
 </cite>
 
 ## 目录
@@ -40,10 +40,10 @@ D --> G["盲测用户研究<br/>12人 × 80对视频"]
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:148-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L148-L206)
+- [notes/IROS24_Face.md:148-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L148-L206)
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:148-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L148-L206)
+- [notes/IROS24_Face.md:148-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L148-L206)
 
 ## 核心组件
 - 运动空间静态验证：通过 VICON 系统采集反射标记点位置，逐 blendshape 驱动并计算与仿真地标之间的均方误差（MSE），按面部区域统计中位数误差。
@@ -51,8 +51,8 @@ D --> G["盲测用户研究<br/>12人 × 80对视频"]
 - 盲测用户研究：将模型生成与真实数据渲染为无纹理视频进行成对比较，统计偏好率，衡量自然度与可接受性。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:154-194](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L154-L194)
-- [IROS24_Face_2089957527146225664.md:196-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L196-L206)
+- [notes/IROS24_Face.md:154-194](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L154-L194)
+- [notes/IROS24_Face.md:196-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L196-L206)
 
 ## 架构总览
 下图展示从语音输入到机器人表情的端到端流程，以及与之对应的三大实验验证环节。
@@ -76,8 +76,8 @@ M-->>U : 生成视频参与盲测
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:107-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L107-L146)
-- [IROS24_Face_2089957527146225664.md:148-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L148-L206)
+- [notes/IROS24_Face.md:107-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L107-L146)
+- [notes/IROS24_Face.md:148-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L148-L206)
 
 ## 详细组件分析
 
@@ -109,10 +109,10 @@ Report --> End(["结束"])
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:154-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L154-L190)
+- [notes/IROS24_Face.md:154-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L154-L190)
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:154-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L154-L190)
+- [notes/IROS24_Face.md:154-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L154-L190)
 
 ### 动态跟踪性能验证（10 个说话者序列）
 - 实验目的：评估机器人在真实时序驱动下的跟踪能力与稳定性。
@@ -145,10 +145,10 @@ P->>P : 计算MSE(按区域)
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:192-194](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L192-L194)
+- [notes/IROS24_Face.md:192-194](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L192-L194)
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:192-194](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L192-L194)
+- [notes/IROS24_Face.md:192-194](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L192-L194)
 
 ### 盲测用户研究（主观质量评价）
 - 目的：评估语音驱动的生成表情在人类感知层面的自然度与可接受性。
@@ -174,10 +174,10 @@ Stats --> Insight["评估生成质量与自然度"]
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:196-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L196-L206)
+- [notes/IROS24_Face.md:196-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L196-L206)
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:196-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L196-L206)
+- [notes/IROS24_Face.md:196-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L196-L206)
 
 ## 依赖关系分析
 - 硬件与软件耦合：
@@ -203,12 +203,12 @@ Render --> Study["盲测用户研究"]
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:107-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L107-L146)
-- [IROS24_Face_2089957527146225664.md:148-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L148-L206)
+- [notes/IROS24_Face.md:107-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L107-L146)
+- [notes/IROS24_Face.md:148-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L148-L206)
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:107-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L107-L146)
-- [IROS24_Face_2089957527146225664.md:148-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L148-L206)
+- [notes/IROS24_Face.md:107-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L107-L146)
+- [notes/IROS24_Face.md:148-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L148-L206)
 
 ## 性能考量
 - 实时性：
@@ -232,8 +232,8 @@ Render --> Study["盲测用户研究"]
   - 严格遵循随机化与资格测试流程，减少主观偏差。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:154-194](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L154-L194)
-- [IROS24_Face_2089957527146225664.md:196-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L196-L206)
+- [notes/IROS24_Face.md:154-194](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L154-L194)
+- [notes/IROS24_Face.md:196-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L196-L206)
 
 ## 结论
 - 基于 VICON 的静态验证显示，各面部区域的 blendshape 实现误差处于毫米级，证明“皮肤中心”的设计与机电实现有效。

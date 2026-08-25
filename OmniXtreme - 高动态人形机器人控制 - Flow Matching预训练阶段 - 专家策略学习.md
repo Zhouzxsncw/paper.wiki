@@ -2,8 +2,8 @@
 
 <cite>
 **本文引用的文件**
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
-- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md)
+- [notes/OmniXtreme.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
+- [notes/beyondmimic.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md)
 </cite>
 
 ## 目录
@@ -36,12 +36,12 @@ G --> F
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
-- [beyondmimic_2089973493758451712.md:1040-1082](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1040-L1082)
+- [notes/OmniXtreme.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
+- [notes/beyondmimic.md:1040-1082](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1040-L1082)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
-- [beyondmimic_2089973493758451712.md:1040-1082](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1040-L1082)
+- [notes/OmniXtreme.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
+- [notes/beyondmimic.md:1040-1082](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1040-L1082)
 
 ## 核心组件
 - 多源运动数据集：LAFAN1、AMASS、MimicKit、Reallusion，统一重定向至Unitree G1。
@@ -51,9 +51,9 @@ G --> F
 - 执行与部署：传感器估计、基策略+残差策略推理、PD控制与电机指令。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
-- [OmniXtreme_2087802769954332672.md:800-893](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L800-L893)
-- [beyondmimic_2089973493758451712.md:1040-1082](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1040-L1082)
+- [notes/OmniXtreme.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
+- [notes/OmniXtreme.md:800-893](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L800-L893)
+- [notes/beyondmimic.md:1040-1082](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1040-L1082)
 
 ## 架构总览
 下图展示了从数据到专家策略再到统一策略与部署的整体流程。
@@ -75,8 +75,8 @@ Deploy-->>Deploy : TensorRT加速推理
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ## 详细组件分析
 
@@ -86,7 +86,7 @@ Deploy-->>Deploy : TensorRT加速推理
 - 组织方式：以“每条参考运动一个专家”的方式组织，便于并行训练与后续蒸馏。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-130](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L130)
+- [notes/OmniXtreme.md:125-130](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L130)
 
 ### 2) 专家策略训练（基于PPO）
 - 目标：为每条参考运动训练一个专家策略π_expert^k，使其在该运动上高保真跟踪。
@@ -108,13 +108,13 @@ T -- 否 --> O
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:800-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L800-L809)
-- [OmniXtreme_2087802769954332672.md:837-841](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L837-L841)
+- [notes/OmniXtreme.md:800-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L800-L809)
+- [notes/OmniXtreme.md:837-841](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L837-L841)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-130](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L130)
-- [OmniXtreme_2087802769954332672.md:800-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L800-L809)
-- [OmniXtreme_2087802769954332672.md:837-841](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L837-L841)
+- [notes/OmniXtreme.md:125-130](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L130)
+- [notes/OmniXtreme.md:800-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L800-L809)
+- [notes/OmniXtreme.md:837-841](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L837-L841)
 
 ### 3) 流匹配基策略（DAgger蒸馏）
 - 目标：将多个专家策略的知识蒸馏为一个统一的生成式策略π_θ(a|o)。
@@ -140,10 +140,10 @@ Note over FM,S : 迭代更新直至收敛
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:127-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L127-L143)
+- [notes/OmniXtreme.md:127-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L127-L143)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:127-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L127-L143)
+- [notes/OmniXtreme.md:127-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L127-L143)
 
 ### 4) 残差策略与执行约束对齐
 - 目标：在冻结基策略之上学习轻量残差策略π_φ，使整体动作a = a_flow + a_res满足真实执行约束。
@@ -164,12 +164,12 @@ E --> F["PD控制→电机指令"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
-- [OmniXtreme_2087802769954332672.md:828-846](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L846)
+- [notes/OmniXtreme.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
+- [notes/OmniXtreme.md:828-846](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L846)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
-- [OmniXtreme_2087802769954332672.md:828-846](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L846)
+- [notes/OmniXtreme.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
+- [notes/OmniXtreme.md:828-846](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L846)
 
 ### 5) 状态空间与动作空间约束
 - 状态空间（专家/基策略）：
@@ -182,9 +182,9 @@ E --> F["PD控制→电机指令"]
   - 最终动作经扭矩-速度包络与非线性摩擦限幅后进入PD控制。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:127-130](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L127-L130)
-- [OmniXtreme_2087802769954332672.md:800-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L800-L809)
-- [OmniXtreme_2087802769954332672.md:858-893](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L858-L893)
+- [notes/OmniXtreme.md:127-130](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L127-L130)
+- [notes/OmniXtreme.md:800-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L800-L809)
+- [notes/OmniXtreme.md:858-893](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L858-L893)
 
 ### 6) 并行训练机制
 - 专家策略：每条参考运动对应一个专家，可在不同环境实例中并行训练，互不影响。
@@ -192,7 +192,7 @@ E --> F["PD控制→电机指令"]
 - 蒸馏阶段：DAgger按批次滚动当前基策略并聚合专家标签，支持大规模并行数据收集与训练。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
+- [notes/OmniXtreme.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
 
 ### 7) “私教教学”比喻
 - 私教（专家）：每位专家专注一条运动，像私教一样精细打磨该动作的时序、接触时机与全身协调。
@@ -218,12 +218,12 @@ RS --> P["部署(TensorRT)"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ## 性能考量
 - 训练效率：早期终止条件减少无效rollout；DAgger按批滚动与并行专家训练提升吞吐。
@@ -232,8 +232,8 @@ RS --> P["部署(TensorRT)"]
 - 鲁棒性：合理域随机化与功率安全正则降低硬件保护触发概率。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:800-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L800-L809)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:800-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L800-L809)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ## 故障排查指南
 - 过流/再生制动保护触发：检查残差策略中的功率安全正则权重与死区设置；确认膝部负功率惩罚是否生效。
@@ -242,9 +242,9 @@ RS --> P["部署(TensorRT)"]
 - 跟踪精度下降：核对专家策略奖励权重与终止条件；验证DAgger数据质量与专家标签一致性。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
-- [OmniXtreme_2087802769954332672.md:837-846](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L837-L846)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
+- [notes/OmniXtreme.md:837-846](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L837-L846)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ## 结论
 OmniXtreme通过“专家策略（PPO）→ 流匹配基策略（DAgger）→ 残差策略（执行约束对齐）”的两阶段范式，有效突破了高动态人形控制的保真度与可扩展性瓶颈。多源数据集的重定向与专家并行训练确保了高质量先验；流匹配提升了表征容量与稳定性；残差策略则桥接了仿真与真实执行的鸿沟。结合TensorRT加速，系统在Unitree G1上实现了稳定、实时的极端运动执行。
@@ -261,9 +261,9 @@ OmniXtreme通过“专家策略（PPO）→ 流匹配基策略（DAgger）→ �
 - 功率安全正则：对膝部负功率超出死区的平方惩罚，抑制过大制动负载。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:127-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L127-L143)
-- [OmniXtreme_2087802769954332672.md:184-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L214)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
+- [notes/OmniXtreme.md:127-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L127-L143)
+- [notes/OmniXtreme.md:184-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L214)
+- [notes/OmniXtreme.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 ### B. 训练配置参数（节选）
 - 教师策略网络：Actor/Critic MLP隐藏维度[512, 256, 128]，ELU激活。
@@ -272,9 +272,9 @@ OmniXtreme通过“专家策略（PPO）→ 流匹配基策略（DAgger）→ �
 - 部署：ONNX+TensorRT，ODE步数=5，端到端推理约10ms/步。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:817-821](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L817-L821)
-- [OmniXtreme_2087802769954332672.md:800-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L800-L809)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:817-821](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L817-L821)
+- [notes/OmniXtreme.md:800-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L800-L809)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ### C. BeyondMimic实现要点
 - 策略网络：MLP，运行频率50Hz。
@@ -282,4 +282,4 @@ OmniXtreme通过“专家策略（PPO）→ 流匹配基策略（DAgger）→ �
 - 极端接触行为：可选LIO校正或剔除状态估计相关观测。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:1040-1082](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1040-L1082)
+- [notes/beyondmimic.md:1040-1082](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1040-L1082)

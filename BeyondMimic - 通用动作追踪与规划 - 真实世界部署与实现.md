@@ -2,9 +2,9 @@
 
 <cite>
 **本文引用的文件**
-- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md)
-- [IROS24_Face_2089957527146225664.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md)
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
+- [notes/beyondmimic.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md)
+- [notes/IROS24_Face.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md)
+- [notes/OmniXtreme.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
 - [对话交接-论文解读进展.md](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki)
 </cite>
 
@@ -52,14 +52,14 @@ TRT --> HW
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:127-128](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L127-L128)
-- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
-- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
+- [notes/beyondmimic.md:127-128](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L127-L128)
+- [notes/OmniXtreme.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
+- [notes/IROS24_Face.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:127-128](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L127-L128)
-- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
-- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
+- [notes/beyondmimic.md:127-128](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L127-L128)
+- [notes/OmniXtreme.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
+- [notes/IROS24_Face.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
 
 ## 核心组件
 - 可扩展动作追踪（RL）：统一的MDP与极简奖励（任务项+三项正则），仅对真正不确定的物理属性做域随机化；使用自适应采样加速难段学习；保持参数一致跨运动泛化。
@@ -68,10 +68,10 @@ TRT --> HW
 - 高动态全身控制：Flow Matching预训练聚合专家策略；残差后训练引入电机扭矩-速度约束、摩擦建模、负功率惩罚与激进域随机化；TensorRT端到端推理约10ms，50Hz稳定运行。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:129-185](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L129-L185)
-- [beyondmimic_2089973493758451712.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)
-- [IROS24_Face_2089957527146225664.md:113-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L146)
-- [OmniXtreme_2087802769954332672.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
+- [notes/beyondmimic.md:129-185](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L129-L185)
+- [notes/beyondmimic.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)
+- [notes/IROS24_Face.md:113-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L146)
+- [notes/OmniXtreme.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
 
 ## 架构总览
 BeyondMimic在真实世界部署的关键在于“学习-落地解耦”：第一阶段用RL学习高质量动作追踪，第二阶段用潜空间扩散模型在推理时进行在线优化；OmniXtreme进一步在两阶段中引入电机约束与安全正则；IROS24 Face提供语音到表情的快速映射链路。三者共同指向低延迟、强鲁棒性与可组合的任务能力。
@@ -94,9 +94,9 @@ Note over Deploy,HZ : 部署阶段保证低延迟同步，避免>5ms延迟导致
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:127-128](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L127-L128)
-- [beyondmimic_2089973493758451712.md:291-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L291-L293)
-- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
+- [notes/beyondmimic.md:127-128](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L127-L128)
+- [notes/beyondmimic.md:291-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L291-L293)
+- [notes/OmniXtreme.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
 
 ## 详细组件分析
 
@@ -134,13 +134,13 @@ Safety --> Stop(["停机/恢复"])
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:167-185](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L167-L185)
-- [beyondmimic_2089973493758451712.md:291-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L291-L293)
+- [notes/beyondmimic.md:167-185](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L167-L185)
+- [notes/beyondmimic.md:291-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L291-L293)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:129-185](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L129-L185)
-- [beyondmimic_2089973493758451712.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)
-- [beyondmimic_2089973493758451712.md:291-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L291-L293)
+- [notes/beyondmimic.md:129-185](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L129-L185)
+- [notes/beyondmimic.md:191-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L191-L277)
+- [notes/beyondmimic.md:291-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L291-L293)
 
 ### 组件B：IROS24 Face语音驱动表情
 - 硬件要求
@@ -178,12 +178,12 @@ IK->>Servo : 发送舵机指令
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:113-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L146)
-- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
+- [notes/IROS24_Face.md:113-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L146)
+- [notes/IROS24_Face.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
-- [IROS24_Face_2089957527146225664.md:113-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L146)
+- [notes/IROS24_Face.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
+- [notes/IROS24_Face.md:113-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L146)
 
 ### 组件C：OmniXtreme高动态全身控制
 - 硬件要求
@@ -215,10 +215,10 @@ Next --> Sense
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:147-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L218)
+- [notes/OmniXtreme.md:147-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L218)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
+- [notes/OmniXtreme.md:125-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L218)
 
 ## 依赖关系分析
 - 组件耦合
@@ -240,14 +240,14 @@ TRT --> HW
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:127-128](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L127-L128)
-- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
-- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
+- [notes/beyondmimic.md:127-128](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L127-L128)
+- [notes/OmniXtreme.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
+- [notes/IROS24_Face.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:127-128](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L127-L128)
-- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
-- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
+- [notes/beyondmimic.md:127-128](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L127-L128)
+- [notes/OmniXtreme.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
+- [notes/IROS24_Face.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
 
 ## 性能考量
 - 延迟优化
@@ -264,9 +264,9 @@ TRT --> HW
   - IROS24 Face：VICON验证blendshape毫米级误差；盲测偏好显著。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:53-67](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L53-L67)
-- [OmniXtreme_2087802769954332672.md:258-310](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L258-L310)
-- [IROS24_Face_2089957527146225664.md:150-194](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L150-L194)
+- [notes/beyondmimic.md:53-67](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L53-L67)
+- [notes/OmniXtreme.md:258-310](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L258-L310)
+- [notes/IROS24_Face.md:150-194](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L150-L194)
 
 ## 故障排除指南
 - 延迟问题
@@ -286,9 +286,9 @@ TRT --> HW
   - 排查：调整扩散引导权重；减少历史依赖；提高当前观测质量。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:291-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L291-L293)
-- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L214)
-- [IROS24_Face_2089957527146225664.md:113-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L146)
+- [notes/beyondmimic.md:291-293](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L291-L293)
+- [notes/OmniXtreme.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L214)
+- [notes/IROS24_Face.md:113-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L146)
 
 ## 结论
 BeyondMimic在真实世界部署的核心是“简洁而严谨”：用精确物理建模与低延迟部署替代过度随机化与手工调参；通过潜空间扩散实现零训练任务适配。结合OmniXtreme的电机约束与安全正则，以及IROS24 Face的语音-表情链路，形成从全身控制到交互表达的完整部署体系。实践中应优先保障延迟、安全与鲁棒性，再追求性能上限。
@@ -318,8 +318,8 @@ D2 --> D3
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:127-128](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L127-L128)
-- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
+- [notes/beyondmimic.md:127-128](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L127-L128)
+- [notes/OmniXtreme.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
 
 ### B. 配置文件示例（字段说明）
 - 控制频率：25Hz（表情）/50Hz（全身）
@@ -331,9 +331,9 @@ D2 --> D3
 - 推理优化：TensorRT算子融合、精度降级（FP16/INT8）
 
 章节来源
-- [beyondmimic_2089973493758451712.md:167-185](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L167-L185)
-- [OmniXtreme_2087802769954332672.md:154-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L154-L214)
-- [IROS24_Face_2089957527146225664.md:113-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L146)
+- [notes/beyondmimic.md:167-185](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L167-L185)
+- [notes/OmniXtreme.md:154-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L154-L214)
+- [notes/IROS24_Face.md:113-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L146)
 
 ### C. 用户操作手册与维护指导
 - 开机自检：传感器校准、执行器限位检查、供电与温度监测。

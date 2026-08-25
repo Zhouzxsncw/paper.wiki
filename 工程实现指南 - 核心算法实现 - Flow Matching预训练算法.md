@@ -2,8 +2,8 @@
 
 <cite>
 **本文引用的文件**
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
-- [IROS24_Face_2089957527146225664.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md)
+- [notes/OmniXtreme.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
+- [notes/IROS24_Face.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md)
 - [对话交接-论文解读进展.md](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki)
 </cite>
 
@@ -36,10 +36,10 @@ A --> G["后训练: 残差RL + 电机约束"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:125-184](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L184)
+- [notes/OmniXtreme.md:125-184](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L184)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-184](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L184)
+- [notes/OmniXtreme.md:125-184](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L184)
 - [对话交接-论文解读进展.md:41-49](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L41-L49)
 
 ## 核心组件
@@ -52,8 +52,8 @@ A --> G["后训练: 残差RL + 电机约束"]
 - 后训练残差修正：冻结基础策略，训练轻量残差策略，加入电机扭矩-速度约束、功率安全正则与激进域随机化。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-184](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L184)
-- [OmniXtreme_2087802769954332672.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
+- [notes/OmniXtreme.md:125-184](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L184)
+- [notes/OmniXtreme.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
 
 ## 架构总览
 下图展示了OMNIXTREME的两阶段训练与部署流程：预训练阶段通过DAgger将多个专家策略蒸馏为统一的Flow Matching策略；后训练阶段在真实执行约束下微调残差策略，确保物理可执行性。
@@ -80,8 +80,8 @@ R-->>R : 应用电机约束/功率安全正则
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:125-184](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L184)
-- [OmniXtreme_2087802769954332672.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
+- [notes/OmniXtreme.md:125-184](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L184)
+- [notes/OmniXtreme.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
 
 ## 详细组件分析
 
@@ -91,7 +91,7 @@ R-->>R : 应用电机约束/功率安全正则
 - 优点：解耦表示学习与优化，提高大规模多运动的稳定性与表达能力。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-145](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L145)
+- [notes/OmniXtreme.md:125-145](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L145)
 - [对话交接-论文解读进展.md:41-49](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L41-L49)
 
 ### 速度场预测与损失函数
@@ -100,7 +100,7 @@ R-->>R : 应用电机约束/功率安全正则
 - 意义：通过速度场建模概率路径的导数，从而支持确定性或近确定性的采样。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:131-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L131-L143)
+- [notes/OmniXtreme.md:131-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L131-L143)
 
 ### 概率路径构建与噪声注入
 - 概率路径：x_t = (1 - t) a_expert + t epsilon，线性插值连接专家动作与高斯噪声。
@@ -108,14 +108,14 @@ R-->>R : 应用电机约束/功率安全正则
 - 作用：为速度场学习提供稳定的监督信号，保证轨迹平滑与收敛。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:131-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L131-L143)
+- [notes/OmniXtreme.md:131-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L131-L143)
 
 ### Beta分布时间步采样
 - 采样方式：t ~ Beta(alpha, beta)，聚焦特定概率路径区域，增强收敛与轨迹细化。
 - 效果：通过调节alpha、beta，控制学习集中在靠近专家动作或靠近噪声的区域，平衡探索与利用。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:137-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L137-L143)
+- [notes/OmniXtreme.md:137-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L137-L143)
 
 ### Euler积分采样
 - 采样过程：从a_1 ~ N(0, I)开始，沿反向时间t从1到0，使用欧拉法更新：a_{t - 1/D} = a_t - (1/D) v_theta(a_t, t, o)。
@@ -123,7 +123,7 @@ R-->>R : 应用电机约束/功率安全正则
 - 结果：得到最终动作a_0，供控制器执行。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:137-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L137-L143)
+- [notes/OmniXtreme.md:137-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L137-L143)
 
 ### 后训练残差修正与执行约束
 - 残差策略：在冻结的基础策略之上学习轻量修正，输出a_res，最终动作a = a_flow + a_res。
@@ -134,7 +134,7 @@ R-->>R : 应用电机约束/功率安全正则
 - 域随机化：扩大初始姿态、扰动幅度、终止阈值等，提升鲁棒性。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
+- [notes/OmniXtreme.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
 
 ### 与MLP基线的对比分析
 - 背景：传统方法常采用MLP策略进行专家到统一策略的蒸馏或多动作RL，但在大规模多运动中易出现保守平均与选择性失败。
@@ -142,7 +142,7 @@ R-->>R : 应用电机约束/功率安全正则
 - 能力缩放：增加模型容量对Flow Matching策略更有效，MLP较早饱和。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:240-285](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L240-L285)
+- [notes/OmniXtreme.md:240-285](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L240-L285)
 
 ### 具体代码示例（路径引用）
 - DAgger数据聚合与Flow Matching优化：见算法伪代码步骤1-18。
@@ -150,8 +150,8 @@ R-->>R : 应用电机约束/功率安全正则
 - 后训练残差修正与约束：见后训练阶段描述与公式。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
-- [OmniXtreme_2087802769954332672.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
+- [notes/OmniXtreme.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
+- [notes/OmniXtreme.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
 
 ## 依赖关系分析
 - 专家策略依赖参考动作集与仿真环境，负责提供高质量标签。
@@ -170,11 +170,11 @@ R --> T["TensorRT部署"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:125-184](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L184)
-- [OmniXtreme_2087802769954332672.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L219)
+- [notes/OmniXtreme.md:125-184](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L184)
+- [notes/OmniXtreme.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L219)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L219)
+- [notes/OmniXtreme.md:125-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L219)
 
 ## 性能考量
 - 集成推理延迟：端到端约10ms，满足50Hz控制频率。
@@ -183,9 +183,9 @@ R --> T["TensorRT部署"]
 - 执行约束：电机扭矩-速度包络与功率安全正则显著提升真机稳定性。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L219)
+- [notes/OmniXtreme.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L219)
 - [对话交接-论文解读进展.md:80-85](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L80-L85)
-- [OmniXtreme_2087802769954332672.md:283-285](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L283-L285)
+- [notes/OmniXtreme.md:283-285](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L283-L285)
 
 ## 故障排查指南
 - 收敛问题：检查Beta分布参数是否合理，确保时间步采样覆盖关键路径区域；验证噪声强度与域随机化范围。
@@ -194,7 +194,7 @@ R --> T["TensorRT部署"]
 - 延迟过高：使用TensorRT优化，减少算子开销；降低采样步数或简化条件输入。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
+- [notes/OmniXtreme.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
 - [对话交接-论文解读进展.md:80-85](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L80-L85)
 
 ## 结论
@@ -212,5 +212,5 @@ Flow Matching预训练通过DAgger将专家策略知识聚合为统一策略，�
 
 章节来源
 - [对话交接-论文解读进展.md:80-85](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L80-L85)
-- [OmniXtreme_2087802769954332672.md:125-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L219)
-- [IROS24_Face_2089957527146225664.md:107-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L107-L147)
+- [notes/OmniXtreme.md:125-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L219)
+- [notes/IROS24_Face.md:107-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L107-L147)

@@ -2,7 +2,7 @@
 
 <cite>
 **本文引用的文件**
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
+- [notes/OmniXtreme.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
 </cite>
 
 ## 目录
@@ -39,10 +39,10 @@ D --> E
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:147-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L218)
+- [notes/OmniXtreme.md:147-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L218)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L218)
+- [notes/OmniXtreme.md:147-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L218)
 
 ## 核心组件
 - 残差策略建模：以轻量MLP实现，输入包含本体感知、运动指令、基策略当前动作等；输出为对基策略动作的小幅修正，最终动作 a = a_flow + a_res。
@@ -54,8 +54,8 @@ D --> E
 - 域随机化：显著扩大初始姿态噪声、力扰动幅度、角速度范围，加入表面噪声与随机台阶，放宽终止阈值以允许更大偏差但可恢复的状态探索。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L218)
-- [OmniXtreme_2087802769954332672.md:828-846](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L846)
+- [notes/OmniXtreme.md:147-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L218)
+- [notes/OmniXtreme.md:828-846](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L846)
 
 ## 架构总览
 下图展示从基策略到残差策略再到执行器约束的端到端流程，体现“微调师”式适配过程。
@@ -76,8 +76,8 @@ RL->>Res : 梯度更新残差策略
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:147-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L218)
-- [OmniXtreme_2087802769954332672.md:828-846](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L846)
+- [notes/OmniXtreme.md:147-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L218)
+- [notes/OmniXtreme.md:828-846](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L846)
 
 ## 详细组件分析
 
@@ -100,11 +100,11 @@ Update --> End(["完成一轮更新"])
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:828-846](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L846)
+- [notes/OmniXtreme.md:828-846](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L846)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
-- [OmniXtreme_2087802769954332672.md:828-846](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L846)
+- [notes/OmniXtreme.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
+- [notes/OmniXtreme.md:828-846](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L846)
 
 ### 功率安全正则化（防止过电流与再生制动）
 - 动机：高动态动作可能产生瞬态制动力矩，导致电机再生制动过大，触发过流保护或热应力。
@@ -122,12 +122,12 @@ AddReward --> Next["继续训练"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:184-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L190)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
+- [notes/OmniXtreme.md:184-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L190)
+- [notes/OmniXtreme.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:184-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L190)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
+- [notes/OmniXtreme.md:184-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L190)
+- [notes/OmniXtreme.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 ### 扭矩-速度约束建模（考虑反电动势与物理功率限制）
 - 动机：标准扭矩限幅忽略反电动势与功率限制带来的速度相关约束，导致仿真与真实执行器能力不匹配。
@@ -147,10 +147,10 @@ Clip --> Apply["将命令扭矩裁剪到可达范围"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:192-204](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L192-L204)
+- [notes/OmniXtreme.md:192-204](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L192-L204)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:192-204](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L192-L204)
+- [notes/OmniXtreme.md:192-204](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L192-L204)
 
 ### 非线性摩擦建模
 - 动机：模拟执行器内部损耗，提升仿真与真实动力学一致性。
@@ -165,10 +165,10 @@ Apply --> Next["应用到关节"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:206-212](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L206-L212)
+- [notes/OmniXtreme.md:206-212](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L206-L212)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:206-212](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L206-L212)
+- [notes/OmniXtreme.md:206-212](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L206-L212)
 
 ### 激进的域随机化策略
 - 初始姿态噪声：增大初始姿态、线/角速度范围，覆盖更多起始条件。
@@ -186,10 +186,10 @@ Thresholds --> DRNext["训练残差策略"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:159-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L162)
+- [notes/OmniXtreme.md:159-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L162)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:159-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L162)
+- [notes/OmniXtreme.md:159-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L162)
 
 ### “微调师”比喻：如何在不重新学习的情况下适配真实硬件约束
 - 角色分工：基策略扮演“主舞者”，已掌握动作骨架与节奏；残差策略扮演“微调师”，仅在必要时做细微调整，确保动作符合真实执行器边界。
@@ -216,7 +216,7 @@ ResidualPolicy --> ActuatorConstraints : "修正后应用约束"
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:147-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L218)
+- [notes/OmniXtreme.md:147-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L218)
 
 ## 依赖关系分析
 - 残差策略依赖基策略输出作为上下文，二者共同作用于执行器约束模块。
@@ -233,11 +233,11 @@ DR["域随机化配置"] --> Res
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:848-856](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L848-L856)
-- [OmniXtreme_2087802769954332672.md:828-846](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L846)
+- [notes/OmniXtreme.md:848-856](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L848-L856)
+- [notes/OmniXtreme.md:828-846](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L846)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:828-856](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L856)
+- [notes/OmniXtreme.md:828-856](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L856)
 
 ## 性能考量
 - 推理延迟：部署时采用ONNX Runtime与TensorRT加速，端到端推理约10ms/步，满足50Hz闭环控制需求。
@@ -245,8 +245,8 @@ DR["域随机化配置"] --> Res
 - 训练效率：早期终止策略在跟踪误差过大时提前结束，减少无效步数。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [notes/OmniXtreme.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
+- [notes/OmniXtreme.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ## 故障排查指南
 - 常见失败模式：
@@ -259,7 +259,7 @@ DR["域随机化配置"] --> Res
   - 关注膝关节等易受冲击关节的负功率惩罚。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:996-1001](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L996-L1001)
+- [notes/OmniXtreme.md:996-1001](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L996-L1001)
 
 ## 结论
 残差后训练阶段通过“微调师”式的小步修正，将预训练的高保真跟踪策略适配到真实执行器约束下，显著提升Sim-to-Real的可执行性与鲁棒性。三类约束建模与激进域随机化协同作用，针对不同动态场景提供互补保障。消融实验表明，各机制在不同技能类别中发挥关键作用，联合启用可实现稳定可靠的真实世界执行。
@@ -283,9 +283,9 @@ DR["域随机化配置"] --> Res
   - 型号7520-22.5：τ_y1=111.0, τ_y2=131.0, v_x1=14.5, v_x2=22.7, μ_s=2.4, v_act=0.01, μ_d=0.24, I=2.510e-02
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:184-212](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L212)
-- [OmniXtreme_2087802769954332672.md:848-856](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L848-L856)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
+- [notes/OmniXtreme.md:184-212](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L212)
+- [notes/OmniXtreme.md:848-856](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L848-L856)
+- [notes/OmniXtreme.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 ### 消融实验结果（真实世界可执行性）
 - 技能类别与机制贡献：
@@ -298,4 +298,4 @@ DR["域随机化配置"] --> Res
   - 体操：None→×，+MC→△，+MC+ADR→⊖，Full→√
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:289-309](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L289-L309)
+- [notes/OmniXtreme.md:289-309](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L289-L309)
