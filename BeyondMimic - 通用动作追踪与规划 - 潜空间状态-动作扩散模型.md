@@ -2,7 +2,7 @@
 
 <cite>
 **本文引用的文件**
-- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md)
+- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md)
 </cite>
 
 ## 目录
@@ -35,12 +35,12 @@ B --> F["附录: 超参数表(S5-S7)"]
 ```
 
 **图表来源**
-- [beyondmimic_2089973493758451712.md:195-269](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L195-L269)
-- [beyondmimic_2089973493758451712.md:1054-1116](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L1054-L1116)
+- [beyondmimic_2089973493758451712.md:195-269](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L195-L269)
+- [beyondmimic_2089973493758451712.md:1054-1116](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1054-L1116)
 
 **章节来源**
-- [beyondmimic_2089973493758451712.md:195-269](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L195-L269)
-- [beyondmimic_2089973493758451712.md:1054-1116](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L1054-L1116)
+- [beyondmimic_2089973493758451712.md:195-269](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L195-L269)
+- [beyondmimic_2089973493758451712.md:1054-1116](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1054-L1116)
 
 ## 核心组件
 - VAE编码器/解码器：将原始状态-动作轨迹压缩为低维潜表示，提供平滑且结构化的潜空间，便于后续扩散建模。
@@ -49,8 +49,8 @@ B --> F["附录: 超参数表(S5-S7)"]
 - 自适应采样：在训练过程中根据困难片段动态调整采样分布，加速收敛并提升鲁棒性。
 
 **章节来源**
-- [beyondmimic_2089973493758451712.md:195-269](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L195-L269)
-- [beyondmimic_2089973493758451712.md:295-301](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L295-L301)
+- [beyondmimic_2089973493758451712.md:195-269](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L195-L269)
+- [beyondmimic_2089973493758451712.md:295-301](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L295-L301)
 
 ## 架构总览
 整体架构分为两阶段：
@@ -80,8 +80,8 @@ Guide -.-> Denoise
 ```
 
 **图表来源**
-- [beyondmimic_2089973493758451712.md:195-269](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L195-L269)
-- [beyondmimic_2089973493758451712.md:263-269](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L263-L269)
+- [beyondmimic_2089973493758451712.md:195-269](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L195-L269)
+- [beyondmimic_2089973493758451712.md:263-269](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L263-L269)
 
 ## 详细组件分析
 
@@ -103,13 +103,13 @@ KL --> Loss
 ```
 
 **图表来源**
-- [beyondmimic_2089973493758451712.md:201-207](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L201-L207)
-- [beyondmimic_2089973493758451712.md:1107-1111](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L1107-L1111)
+- [beyondmimic_2089973493758451712.md:201-207](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L201-L207)
+- [beyondmimic_2089973493758451712.md:1107-1111](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1107-L1111)
 
 **章节来源**
-- [beyondmimic_2089973493758451712.md:201-207](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L201-L207)
-- [beyondmimic_2089973493758451712.md:1054-1059](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L1054-L1059)
-- [beyondmimic_2089973493758451712.md:1107-1111](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L1107-L1111)
+- [beyondmimic_2089973493758451712.md:201-207](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L201-L207)
+- [beyondmimic_2089973493758451712.md:1054-1059](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1054-L1059)
+- [beyondmimic_2089973493758451712.md:1107-1111](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1107-L1111)
 
 ### 扩散生成过程（前向加噪与反向去噪）
 - 前向过程：对干净潜表示z^0按扩散步数k逐步添加高斯噪声，得到z^k，噪声调度由{α_k, γ_k, σ_k}控制。
@@ -132,12 +132,12 @@ V-->>U : "关节级动作 a_t"
 ```
 
 **图表来源**
-- [beyondmimic_2089973493758451712.md:209-213](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L209-L213)
-- [beyondmimic_2089973493758451712.md:257-261](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L257-L261)
+- [beyondmimic_2089973493758451712.md:209-213](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L209-L213)
+- [beyondmimic_2089973493758451712.md:257-261](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L257-L261)
 
 **章节来源**
-- [beyondmimic_2089973493758451712.md:209-213](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L209-L213)
-- [beyondmimic_2089973493758451712.md:249-261](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L249-L261)
+- [beyondmimic_2089973493758451712.md:209-213](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L209-L213)
+- [beyondmimic_2089973493758451712.md:249-261](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L249-L261)
 
 ### 分类器引导机制（条件化生成）
 - 原理：扩散模型学习的是数据分布的得分场∇_τ log p(τ)。通过贝叶斯规则可将无条件得分转换为条件得分，加入代价函数梯度项∇_τ log p(τ*|τ)，实现对期望轨迹τ*的引导。
@@ -155,10 +155,10 @@ Update --> Step
 ```
 
 **图表来源**
-- [beyondmimic_2089973493758451712.md:263-269](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L263-L269)
+- [beyondmimic_2089973493758451712.md:263-269](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L263-L269)
 
 **章节来源**
-- [beyondmimic_2089973493758451712.md:263-269](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L263-L269)
+- [beyondmimic_2089973493758451712.md:263-269](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L263-L269)
 
 ### 训练流程与自监督目标
 - 数据准备：用VAE在人类动作上滚动出状态-潜轨迹τ=(s,z)，并对每个元素采样独立扩散步数k。
@@ -175,12 +175,12 @@ Reweight --> Train
 ```
 
 **图表来源**
-- [beyondmimic_2089973493758451712.md:249-253](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L249-L253)
-- [beyondmimic_2089973493758451712.md:295-301](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L295-L301)
+- [beyondmimic_2089973493758451712.md:249-253](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L249-L253)
+- [beyondmimic_2089973493758451712.md:295-301](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L295-L301)
 
 **章节来源**
-- [beyondmimic_2089973493758451712.md:249-253](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L249-L253)
-- [beyondmimic_2089973493758451712.md:295-301](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L295-L301)
+- [beyondmimic_2089973493758451712.md:249-253](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L249-L253)
+- [beyondmimic_2089973493758451712.md:295-301](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L295-L301)
 
 ## 依赖关系分析
 - VAE与扩散模型解耦：VAE负责表征压缩，扩散模型在潜空间建模时序一致性；两者均基于无标签、任务无关数据训练。
@@ -198,12 +198,12 @@ Guide["分类器引导"] --> Diff
 ```
 
 **图表来源**
-- [beyondmimic_2089973493758451712.md:195-269](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L195-L269)
-- [beyondmimic_2089973493758451712.md:1054-1060](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L1054-L1060)
+- [beyondmimic_2089973493758451712.md:195-269](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L195-L269)
+- [beyondmimic_2089973493758451712.md:1054-1060](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1054-L1060)
 
 **章节来源**
-- [beyondmimic_2089973493758451712.md:195-269](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L195-L269)
-- [beyondmimic_2089973493758451712.md:1054-1060](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L1054-L1060)
+- [beyondmimic_2089973493758451712.md:195-269](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L195-L269)
+- [beyondmimic_2089973493758451712.md:1054-1060](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1054-L1060)
 
 ## 性能与对比分析
 - 泛化能力：在未见任务（遥操作、场景感知导航、运动补全）上通过测试时优化实现零样本迁移。
@@ -212,10 +212,10 @@ Guide["分类器引导"] --> Diff
 - 训练效率：自适应采样显著减少求解困难片段所需的迭代次数，并提高鲁棒性。
 
 **章节来源**
-- [beyondmimic_2089973493758451712.md:41-45](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L41-L45)
-- [beyondmimic_2089973493758451712.md:301-309](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L301-L309)
-- [beyondmimic_2089973493758451712.md:346-354](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L346-L354)
-- [beyondmimic_2089973493758451712.md:295-301](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L295-L301)
+- [beyondmimic_2089973493758451712.md:41-45](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L41-L45)
+- [beyondmimic_2089973493758451712.md:301-309](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L301-L309)
+- [beyondmimic_2089973493758451712.md:346-354](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L346-L354)
+- [beyondmimic_2089973493758451712.md:295-301](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L295-L301)
 
 ## 训练流程与推理算法
 
@@ -234,14 +234,14 @@ AS --> LDM
 ```
 
 **图表来源**
-- [beyondmimic_2089973493758451712.md:195-207](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L195-L207)
-- [beyondmimic_2089973493758451712.md:249-253](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L249-L253)
-- [beyondmimic_2089973493758451712.md:295-301](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L295-L301)
+- [beyondmimic_2089973493758451712.md:195-207](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L195-L207)
+- [beyondmimic_2089973493758451712.md:249-253](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L249-L253)
+- [beyondmimic_2089973493758451712.md:295-301](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L295-L301)
 
 **章节来源**
-- [beyondmimic_2089973493758451712.md:195-207](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L195-L207)
-- [beyondmimic_2089973493758451712.md:249-253](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L249-L253)
-- [beyondmimic_2089973493758451712.md:295-301](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L295-L301)
+- [beyondmimic_2089973493758451712.md:195-207](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L195-L207)
+- [beyondmimic_2089973493758451712.md:249-253](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L249-L253)
+- [beyondmimic_2089973493758451712.md:295-301](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L295-L301)
 
 ### 推理算法（含引导）
 - 初始化：从纯高斯噪声τ^K开始。
@@ -267,12 +267,12 @@ V-->>C : "动作 a_t"
 ```
 
 **图表来源**
-- [beyondmimic_2089973493758451712.md:257-261](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L257-L261)
-- [beyondmimic_2089973493758451712.md:263-269](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L263-L269)
+- [beyondmimic_2089973493758451712.md:257-261](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L257-L261)
+- [beyondmimic_2089973493758451712.md:263-269](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L263-L269)
 
 **章节来源**
-- [beyondmimic_2089973493758451712.md:257-261](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L257-L261)
-- [beyondmimic_2089973493758451712.md:263-269](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L263-L269)
+- [beyondmimic_2089973493758451712.md:257-261](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L257-L261)
+- [beyondmimic_2089973493758451712.md:263-269](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L263-L269)
 
 ## 超参数配置
 - VAE：潜维度32；学生编码器/解码器MLP隐藏层[2048,1024,512]；教师网络隐藏层[512,256,128]；ELU激活；学习率5e-4；累积梯度步15；KL系数0.01。
@@ -280,7 +280,7 @@ V-->>C : "动作 a_t"
 - 运动跟踪（用于VAE训练数据）：Actor/Critic MLP隐藏层[512,256,128]；ELU；每环境步数24；最大迭代30000；学习率1e-3；裁剪0.2；熵系数0.005；价值损失系数1.0；折扣γ=0.99；GAE λ=0.95；目标KL=0.01；学习轮次5；小批量4。
 
 **章节来源**
-- [beyondmimic_2089973493758451712.md:1101-1116](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L1101-L1116)
+- [beyondmimic_2089973493758451712.md:1101-1116](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1101-L1116)
 
 ## 调试与实现要点
 - 架构选择：VAE使用MLP，扩散骨干使用Transformer；确保参数量与显存占用匹配硬件。
@@ -290,8 +290,8 @@ V-->>C : "动作 a_t"
 - 监控指标：记录重建误差、KL散度、扩散重建误差、失败率与收敛迭代次数；关注困难片段的重采样效果。
 
 **章节来源**
-- [beyondmimic_2089973493758451712.md:1054-1060](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L1054-L1060)
-- [beyondmimic_2089973493758451712.md:295-301](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L295-L301)
+- [beyondmimic_2089973493758451712.md:1054-1060](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1054-L1060)
+- [beyondmimic_2089973493758451712.md:295-301](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L295-L301)
 
 ## 故障排查指南
 - 重建质量差：检查VAE重建损失与KL平衡；确认潜维度与网络容量是否足够；验证数据增强是否生效。
@@ -301,8 +301,8 @@ V-->>C : "动作 a_t"
 - 训练收敛慢：启用自适应采样；检查学习率调度与预热；评估困难片段失败率并调整采样分布。
 
 **章节来源**
-- [beyondmimic_2089973493758451712.md:295-301](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L295-L301)
-- [beyondmimic_2089973493758451712.md:1054-1060](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L1054-L1060)
+- [beyondmimic_2089973493758451712.md:295-301](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L295-L301)
+- [beyondmimic_2089973493758451712.md:1054-1060](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L1054-L1060)
 
 ## 结论
 BeyondMimic通过“VAE压缩 + 潜空间扩散 + 分类器引导”的组合，实现了可扩展的人类动作学习与灵活的下游任务适配。其两阶段训练、自监督目标与自适应采样策略共同保障了高效稳定的学习过程；推理阶段的在线优化使得模型能够在未见任务上零样本迁移，并在仿真与真机上展现出优异的自然性与鲁棒性。相较标准扩散模型，潜空间扩散在复杂运动上具备更好的时空一致性与成功率，同时保持较低的推理开销与良好的部署可行性。

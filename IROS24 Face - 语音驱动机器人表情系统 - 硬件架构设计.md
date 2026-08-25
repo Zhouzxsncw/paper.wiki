@@ -2,7 +2,7 @@
 
 <cite>
 **本文引用的文件**
-- [IROS24_Face_2089957527146225664.md](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md)
+- [IROS24_Face_2089957527146225664.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md)
 </cite>
 
 ## 目录
@@ -51,9 +51,9 @@ G --> I["供电与时序<br/>5V锂电/25Hz/≤40ms"]
 - 硅胶面具：迭代优化形状、硬度与厚度，模拟人类皮肤特性，保证形变保真度与运动一致性。
 
 **章节来源**
-- [IROS24_Face_2089957527146225664.md:47-75](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L47-L75)
-- [IROS24_Face_2089957527146225664.md:78-92](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L78-L92)
-- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L94-L105)
+- [IROS24_Face_2089957527146225664.md:47-75](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L47-L75)
+- [IROS24_Face_2089957527146225664.md:78-92](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L78-L92)
+- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
 
 ## 架构总览
 下图展示从语音输入到机器人表情的端到端流程，强调LBS在软硬件解耦中的关键作用：语音编码→生成blendshape系数→解码为机器人LBS参考→逆运动学求解→舵机指令→腱绳驱动→硅胶面具形变。
@@ -79,8 +79,8 @@ F-->>S : 语音同步的表情输出
 ```
 
 **图表来源**
-- [IROS24_Face_2089957527146225664.md:43-46](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L43-L46)
-- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L94-L105)
+- [IROS24_Face_2089957527146225664.md:43-46](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L43-L46)
+- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
 
 ## 详细组件分析
 
@@ -102,10 +102,10 @@ Deploy --> End(["结束"])
 ```
 
 **图表来源**
-- [IROS24_Face_2089957527146225664.md:78-84](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L78-L84)
+- [IROS24_Face_2089957527146225664.md:78-84](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L78-L84)
 
 **章节来源**
-- [IROS24_Face_2089957527146225664.md:78-84](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L78-L84)
+- [IROS24_Face_2089957527146225664.md:78-84](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L78-L84)
 
 ### 腱绳驱动系统（24执行器+钢缆）
 - 执行器数量与功能：24个执行器驱动眼、眉、鼻、颊、嘴区域；下颌模块4个执行器+球铰连杆实现三维平移与转动；颈部模块3个执行器实现roll/pitch/yaw。
@@ -128,10 +128,10 @@ end
 ```
 
 **图表来源**
-- [IROS24_Face_2089957527146225664.md:88-92](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L88-L92)
+- [IROS24_Face_2089957527146225664.md:88-92](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L88-L92)
 
 **章节来源**
-- [IROS24_Face_2089957527146225664.md:88-92](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L88-L92)
+- [IROS24_Face_2089957527146225664.md:88-92](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L88-L92)
 
 ### 电气系统与舵机选型
 - 主控与扩展：ESP32微控制器提供高效片上信号处理；两块PCA9685扩展板驱动总计31个舵机。
@@ -164,10 +164,10 @@ PCA9685 --> Servo_LFD01M : "驱动(28)"
 ```
 
 **图表来源**
-- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L94-L105)
+- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
 
 **章节来源**
-- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L94-L105)
+- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
 
 ### 硅胶面具与物理约束
 - 迭代设计：基于人类皮肤特性，对形状、硬度、厚度进行多次迭代，确保形变保真度与运动一致性。
@@ -184,10 +184,10 @@ Validate --> Deploy["集成至实体平台"]
 ```
 
 **图表来源**
-- [IROS24_Face_2089957527146225664.md:92-93](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L92-L93)
+- [IROS24_Face_2089957527146225664.md:92-93](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L92-L93)
 
 **章节来源**
-- [IROS24_Face_2089957527146225664.md:92-93](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L92-L93)
+- [IROS24_Face_2089957527146225664.md:92-93](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L92-L93)
 
 ## 依赖关系分析
 - 算法与硬件解耦：LBS作为统一表征，将语音→表情→机构运动解耦，使得运动合成模型可跨不同实体平台迁移。
@@ -208,12 +208,12 @@ Points --> Mask["硅胶面具"]
 ```
 
 **图表来源**
-- [IROS24_Face_2089957527146225664.md:43-46](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L43-L46)
-- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L94-L105)
+- [IROS24_Face_2089957527146225664.md:43-46](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L43-L46)
+- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
 
 **章节来源**
-- [IROS24_Face_2089957527146225664.md:43-46](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L43-L46)
-- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L94-L105)
+- [IROS24_Face_2089957527146225664.md:43-46](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L43-L46)
+- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
 
 ## 性能考量
 - 实时性：25Hz控制频率，要求每个控制点在≤40ms内完成全行程；舵机在4.8V时0.12s/60°，使用5V锂电池供电可满足约束。
@@ -221,8 +221,8 @@ Points --> Mask["硅胶面具"]
 - 瓶颈识别：AI推理非瓶颈（≥4000Hz），主要瓶颈在舵机物理响应与机械传动延迟。
 
 **章节来源**
-- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L94-L105)
-- [IROS24_Face_2089957527146225664.md:154-194](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L154-L194)
+- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
+- [IROS24_Face_2089957527146225664.md:154-194](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L154-L194)
 
 ## 故障排查指南
 - 控制点未达目标：检查腱绳张力与导管摩擦，确认钢缆路径与固定点是否正确；复核B6DOF约束设置。
@@ -231,8 +231,8 @@ Points --> Mask["硅胶面具"]
 - 下颌/颈部异常：检查球铰连杆装配与间隙；确认执行器扭矩是否满足负载需求。
 
 **章节来源**
-- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L94-L105)
-- [IROS24_Face_2089957527146225664.md:138-141](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L138-L141)
+- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
+- [IROS24_Face_2089957527146225664.md:138-141](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L138-L141)
 
 ## 结论
 IROS24 Face以LBS为核心的“皮肤中心”设计，成功将语音驱动的表情生成与实体机构紧密耦合。21个控制点与B6DOF约束、腱绳驱动系统、ESP32+PCA9685电气架构以及硅胶面具的迭代优化，共同实现了毫米级精度的实时表情控制。该系统不仅验证了LBS在软硬件解耦中的价值，也为未来可扩展的人形机器人面部提供了工程范式。

@@ -2,9 +2,9 @@
 
 <cite>
 **本文引用的文件**
-- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md)
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md)
-- [IROS24_Face_2089957527146225664.md](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md)
+- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md)
+- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
+- [IROS24_Face_2089957527146225664.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md)
 </cite>
 
 ## 目录
@@ -38,14 +38,14 @@ G["IROS24 人脸文档"] --> H["用户偏好盲测设计"]
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:135-277](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L135-L277)
-- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L894-L948)
-- [IROS24_Face_2089957527146225664.md:196-206](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L196-L206)
+- [beyondmimic_2089973493758451712.md:135-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L277)
+- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L894-L948)
+- [IROS24_Face_2089957527146225664.md:196-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L196-L206)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:135-277](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L135-L277)
-- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L894-L948)
-- [IROS24_Face_2089957527146225664.md:196-206](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L196-L206)
+- [beyondmimic_2089973493758451712.md:135-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L277)
+- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L894-L948)
+- [IROS24_Face_2089957527146225664.md:196-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L196-L206)
 
 ## 核心组件
 - 紧凑的运动追踪建模：以锚点相对追踪为核心，结合极简奖励与物理一致的模型参数，实现高动态行为的统一训练与部署。
@@ -55,10 +55,10 @@ G["IROS24 人脸文档"] --> H["用户偏好盲测设计"]
 - 评测体系：采用MPJPE、速度/加速度误差、成功率、接触切换频率与难度评分等多维指标，覆盖标准与极端动作库及未见动作集。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:135-277](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L135-L277)
-- [beyondmimic_2089973493758451712.md:295-303](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L295-L303)
-- [beyondmimic_2089973493758451712.md:944-968](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L944-L968)
-- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L894-L948)
+- [beyondmimic_2089973493758451712.md:135-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L277)
+- [beyondmimic_2089973493758451712.md:295-303](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L295-L303)
+- [beyondmimic_2089973493758451712.md:944-968](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L944-L968)
+- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L894-L948)
 
 ## 架构总览
 BeyondMimic的训练与推理流程如下：训练阶段使用人类动捕数据生成参考轨迹，通过紧凑的追踪目标与自适应采样优化策略；推理阶段利用潜空间扩散模型生成轨迹，并通过可微代价函数进行任务导向的分类器引导，实现零训练的任务切换与组合。
@@ -83,9 +83,9 @@ LDM->>Eval : 零训练任务(摇杆/避障/补全)
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:135-277](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L135-L277)
-- [beyondmimic_2089973493758451712.md:295-303](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L295-L303)
-- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L894-L948)
+- [beyondmimic_2089973493758451712.md:135-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L277)
+- [beyondmimic_2089973493758451712.md:295-303](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L295-L303)
+- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L894-L948)
 
 ## 详细组件分析
 
@@ -106,12 +106,12 @@ Reset --> |否| End(["结束/记录指标"])
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:944-968](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L944-L968)
-- [OmniXtreme_2087802769954332672.md:894-902](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L894-L902)
+- [beyondmimic_2089973493758451712.md:944-968](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L944-L968)
+- [OmniXtreme_2087802769954332672.md:894-902](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L894-L902)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:944-968](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L944-L968)
-- [OmniXtreme_2087802769954332672.md:894-902](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L894-L902)
+- [beyondmimic_2089973493758451712.md:944-968](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L944-L968)
+- [OmniXtreme_2087802769954332672.md:894-902](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L894-L902)
 
 ### 数据集构建与基准测试
 - 动作库：标准LAFAN1 + 极端动作集XtremeMotion（约60条高动态、频繁接触转换的动作）；未见动作集由AMASS/KIT mocap重定向序列均匀采样构成。
@@ -129,12 +129,12 @@ F --> G["计算MPJPE/Δv/Δa/成功率/f_difficulty"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:232-248](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L232-L248)
-- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L894-L948)
+- [OmniXtreme_2087802769954332672.md:232-248](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L232-L248)
+- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L894-L948)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:232-248](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L232-L248)
-- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L894-L948)
+- [OmniXtreme_2087802769954332672.md:232-248](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L232-L248)
+- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L894-L948)
 
 ### 追踪精度与计算效率
 - 追踪精度：以MPJPE、Δv、Δa衡量运动学精度与物理保真度；成功率衡量稳定性。
@@ -142,40 +142,40 @@ F --> G["计算MPJPE/Δv/Δa/成功率/f_difficulty"]
 - 真实世界表现：在真机上完成多项高动态技能零调参验证，角速度接近人类运动员水平。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:135-277](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L135-L277)
-- [beyondmimic_2089973493758451712.md:295-303](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L295-L303)
-- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L894-L948)
+- [beyondmimic_2089973493758451712.md:135-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L277)
+- [beyondmimic_2089973493758451712.md:295-303](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L295-L303)
+- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L894-L948)
 
 ### 泛化能力与零训练任务
 - 未见动作集：从AMASS/KIT采样，主要包含行走、转向与简单舞蹈行为，用于评估跨分布泛化。
 - 零训练任务：通过可微代价函数G(τ)在推理时对扩散过程进行引导，无需重新训练即可实现摇杆控制、避障、动作补全等下游任务。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:271-277](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L271-L277)
-- [OmniXtreme_2087802769954332672.md:894-902](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L894-L902)
+- [beyondmimic_2089973493758451712.md:271-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L271-L277)
+- [OmniXtreme_2087802769954332672.md:894-902](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L894-L902)
 
 ### 消融实验
 - 自适应采样：移除后在困难片段上出现多次失败；启用后显著减少收敛所需迭代次数并提高鲁棒性。
 - 潜空间扩散：以侧手翻为例，潜空间使成功率从极低提升至高成功率，体现时空协调能力的关键作用。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:295-303](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L295-L303)
+- [beyondmimic_2089973493758451712.md:295-303](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L295-L303)
 
 ### 用户偏好测试
 - 设计要点：双视频成对比较（真实 vs 生成），去纹理渲染以避免外观偏见；顺序随机；参与者需通过资格测试；统计偏好比例。
 - BeyondMimic相关：77人盲测显示整体偏好比例较高，跑步场景偏好更高。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:196-206](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L196-L206)
-- [beyondmimic_2089973493758451712.md:105-106](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L105-L106)
+- [IROS24_Face_2089957527146225664.md:196-206](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L196-L206)
+- [beyondmimic_2089973493758451712.md:105-106](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L105-L106)
 
 ### 与SOTA方法对比
 - 基线类别：专家到统一的MLP蒸馏、从零开始的多动作强化学习。
 - 结果趋势：在标准与极端动作库以及未见动作集上，BeyondMimic保持更高的成功率与更低的跟踪误差，随多样性与难度增长仍保持稳定。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:232-248](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L232-L248)
-- [OmniXtreme_2087802769954332672.md:252-255](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L252-L255)
+- [OmniXtreme_2087802769954332672.md:232-248](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L232-L248)
+- [OmniXtreme_2087802769954332672.md:252-255](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L252-L255)
 
 ## 依赖关系分析
 - 外部依赖：MuJoCo（仿真）、Unitree RL Lab/MJLab（RL框架与API）、ONNX Runtime（推理加速，见参考文献）。
@@ -193,12 +193,12 @@ Data["动捕数据"] --> LDM
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:135-277](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L135-L277)
-- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L894-L948)
+- [beyondmimic_2089973493758451712.md:135-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L277)
+- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L894-L948)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:135-277](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L135-L277)
-- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L894-L948)
+- [beyondmimic_2089973493758451712.md:135-277](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L277)
+- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L894-L948)
 
 ## 性能考量
 - 延迟与吞吐：C++部署<1ms，扩散推理支持实时任务切换；长时程rollout中通过自适应采样降低梯度方差，提升训练效率。
@@ -213,8 +213,8 @@ Data["动捕数据"] --> LDM
 - 下游任务失败：确认可微代价函数G(τ)是否可导且尺度合理；调整引导强度与扩散步数。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:295-303](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L295-L303)
-- [beyondmimic_2089973493758451712.md:944-968](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L944-L968)
+- [beyondmimic_2089973493758451712.md:295-303](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L295-L303)
+- [beyondmimic_2089973493758451712.md:944-968](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L944-L968)
 
 ## 结论
 BeyondMimic通过紧凑的追踪建模、潜空间扩散与可微代价引导，实现了高保真、可扩展的人类级动作学习与零训练任务组合。其自适应采样与域随机化保障了训练效率与Sim-to-Real稳健性；评测体系覆盖标准与极端动作，并提供多维指标与难度评分，全面验证了方法的准确性、效率与泛化能力。
@@ -235,5 +235,5 @@ BeyondMimic通过紧凑的追踪建模、潜空间扩散与可微代价引导，
 - 配置：域随机化参数与重置扰动范围见补充材料；评估协议与片段长度遵循统一规范。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:944-968](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L944-L968)
-- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L894-L948)
+- [beyondmimic_2089973493758451712.md:944-968](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L944-L968)
+- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L894-L948)

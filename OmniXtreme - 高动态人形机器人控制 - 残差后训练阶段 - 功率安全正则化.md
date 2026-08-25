@@ -2,7 +2,7 @@
 
 <cite>
 **本文引用的文件**
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md)
+- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
 </cite>
 
 ## 目录
@@ -34,12 +34,12 @@ A --> G["非线性摩擦损耗模型"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:163-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L163-L214)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L972-L986)
+- [OmniXtreme_2087802769954332672.md:163-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L163-L214)
+- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:163-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L163-L214)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L972-L986)
+- [OmniXtreme_2087802769954332672.md:163-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L163-L214)
+- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 ## 核心组件
 - 机械功率计算：对每个关节j，瞬时机械功率为 P_j = τ_j · ω_j（或等价地 τ_j · q̇_j），其中τ为施加的关节扭矩，ω/q̇为关节角速度。
@@ -50,8 +50,8 @@ A --> G["非线性摩擦损耗模型"]
 - 奖励集成：在奖励函数中以负权重加入该项，典型权重 w = -10，以强约束大负功率。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:163-190](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L163-L190)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L972-L986)
+- [OmniXtreme_2087802769954332672.md:163-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L163-L190)
+- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 ## 架构总览
 功率安全正则化嵌入在“执行器感知后训练阶段”的奖励/损失设计中，与扭矩-速度包络限制和非线性摩擦损耗共同构成硬件对齐的约束体系。其作用是在学习过程中引导策略避免产生超出执行器能力范围的瞬时制动能量吸收，从而降低真实部署时的过流与热风险。
@@ -72,8 +72,8 @@ Note over Policy,Reward : 通过惩罚抑制过大负功率，避免过流/热�
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:163-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L163-L214)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L972-L986)
+- [OmniXtreme_2087802769954332672.md:163-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L163-L214)
+- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 ## 详细组件分析
 
@@ -83,8 +83,8 @@ Note over Policy,Reward : 通过惩罚抑制过大负功率，避免过流/热�
 - 实际实现中，P_db 取值为150（单位与功率一致，如瓦特W），即仅当 -P_j 超过150时才开始惩罚。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:163-190](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L163-L190)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L972-L986)
+- [OmniXtreme_2087802769954332672.md:163-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L163-L190)
+- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 ### 归一化常数 K 的选择
 - K 用于将不同关节/不同工况下的功率项归一化到相近尺度，使梯度更新更稳定，且便于统一设置权重。
@@ -92,15 +92,15 @@ Note over Policy,Reward : 通过惩罚抑制过大负功率，避免过流/热�
 - 经验上，K应与典型负功率峰值相匹配，过小会导致惩罚过强，过大则削弱约束效果。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L972-L986)
+- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 ### 关节选择与适用场景
 - 选择性应用于膝关节（名称匹配包含“knee_joint”），因其在高动态运动（如翻跟头、体操落地缓冲）的冲击与恢复阶段易出现高制动负载。
 - 这类场景中，瞬时负功率过大可能触发执行器过流保护或造成热应力，因此需要显式约束。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:163-190](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L163-L190)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L972-L986)
+- [OmniXtreme_2087802769954332672.md:163-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L163-L190)
+- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 ### 公式与实现流程
 - 单步惩罚项：c_knee = Σ_{j∈knee} (max(-P_j - P_db, 0)/K)^2
@@ -120,12 +120,12 @@ Skip --> End
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:163-190](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L163-L190)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L972-L986)
+- [OmniXtreme_2087802769954332672.md:163-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L163-L190)
+- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:163-190](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L163-L190)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L972-L986)
+- [OmniXtreme_2087802769954332672.md:163-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L163-L190)
+- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 ## 依赖关系分析
 - 与执行器模型的耦合：功率安全正则化依赖于准确的扭矩与角速度信号，这些信号来自仿真环境的执行器模型（含扭矩-速度包络与非线性摩擦）。
@@ -141,12 +141,12 @@ Naming["关节命名规则<br/>knee_joint"] --> Power
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:163-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L163-L214)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L972-L986)
+- [OmniXtreme_2087802769954332672.md:163-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L163-L214)
+- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:163-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L163-L214)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L972-L986)
+- [OmniXtreme_2087802769954332672.md:163-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L163-L214)
+- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 ## 性能考量
 - 训练稳定性：死区阈值与归一化常数共同作用，避免对小负功率的过度惩罚，提高梯度稳定性。
@@ -161,8 +161,8 @@ Naming["关节命名规则<br/>knee_joint"] --> Power
 - 若某些运动仍不稳定：结合“执行器感知”的其他机制（扭矩-速度包络限制、域随机化）联合使用，通常能进一步提升鲁棒性。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:163-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L163-L214)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L972-L986)
+- [OmniXtreme_2087802769954332672.md:163-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L163-L214)
+- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 ## 结论
 功率安全正则化通过在关键关节（尤其是膝关节）上对瞬时负功率施加有死区的二次惩罚，有效抑制了高动态运动中的过大瞬时制动负载，降低了真实机器人上的过流保护与热应力风险。结合扭矩-速度包络限制与非线性摩擦损耗，该机制显著提升了OmniXtreme在翻跟头等高动态任务中的物理可执行性与部署成功率。
@@ -178,12 +178,12 @@ Naming["关节命名规则<br/>knee_joint"] --> Power
 - 关节选择：确保膝关节命名包含“knee_joint”，以便正则化仅作用于目标关节。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L972-L986)
+- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 ### 实际部署效果分析
 - 在真实机器人（Unitree G1）上，启用功率安全正则化后，翻跟头、体操、街舞等高动态技能的成功率显著提升，尤其在涉及高速冲击缓冲的动作中，能有效避免由过大瞬时制动负载引发的硬件保护触发。
 - 消融实验表明，单独引入执行器约束或域随机化不足以解决所有失败模式；功率安全正则化在高冲击缓冲类任务中尤为关键。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:287-310](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L287-L310)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L972-L986)
+- [OmniXtreme_2087802769954332672.md:287-310](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L287-L310)
+- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)

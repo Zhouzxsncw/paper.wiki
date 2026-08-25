@@ -2,9 +2,9 @@
 
 <cite>
 **本文引用的文件**
-- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md)
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md)
-- [对话交接-论文解读进展.md](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md)
+- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md)
+- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
+- [对话交接-论文解读进展.md](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki)
 </cite>
 
 ## 目录
@@ -38,14 +38,14 @@ E --> C
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L135-L165)
-- [OmniXtreme_2087802769954332672.md:125-149](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L149)
-- [对话交接-论文解读进展.md:61-69](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L61-L69)
+- [beyondmimic_2089973493758451712.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L165)
+- [OmniXtreme_2087802769954332672.md:125-149](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L149)
+- [对话交接-论文解读进展.md:61-69](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L61-L69)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L135-L165)
-- [OmniXtreme_2087802769954332672.md:125-149](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L149)
-- [对话交接-论文解读进展.md:61-69](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L61-L69)
+- [beyondmimic_2089973493758451712.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L165)
+- [OmniXtreme_2087802769954332672.md:125-149](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L149)
+- [对话交接-论文解读进展.md:61-69](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L61-L69)
 
 ## 核心组件
 BeyondMimic 的可扩展动作追踪框架由以下核心组件构成：
@@ -56,9 +56,9 @@ BeyondMimic 的可扩展动作追踪框架由以下核心组件构成：
 - 解耦设计与可扩展性：学习与规划分离、生成式潜空间表示、零训练引导适配新任务。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L135-L165)
-- [beyondmimic_2089973493758451712.md:922-932](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L922-L932)
-- [beyondmimic_2089973493758451712.md:934-948](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L934-L948)
+- [beyondmimic_2089973493758451712.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L165)
+- [beyondmimic_2089973493758451712.md:922-932](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L922-L932)
+- [beyondmimic_2089973493758451712.md:934-948](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L934-L948)
 
 ## 架构总览
 BeyondMimic 的整体架构以“参考动作→锚点相对目标→跟踪策略→物理仿真→奖励反馈”为主线，结合生成式潜空间进行任务引导与泛化。
@@ -81,9 +81,9 @@ Gen->>Policy : 潜空间引导零训练适配
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L135-L165)
-- [beyondmimic_2089973493758451712.md:922-932](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L922-L932)
-- [对话交接-论文解读进展.md:61-69](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L61-L69)
+- [beyondmimic_2089973493758451712.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L165)
+- [beyondmimic_2089973493758451712.md:922-932](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L922-L932)
+- [对话交接-论文解读进展.md:61-69](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L61-L69)
 
 ## 详细组件分析
 
@@ -100,11 +100,11 @@ ApplyA --> Output["输出各目标体的期望位姿与速度"]
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:922-925](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L922-L925)
+- [beyondmimic_2089973493758451712.md:922-925](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L922-L925)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:135-143](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L135-L143)
-- [beyondmimic_2089973493758451712.md:922-925](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L922-L925)
+- [beyondmimic_2089973493758451712.md:135-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L143)
+- [beyondmimic_2089973493758451712.md:922-925](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L922-L925)
 
 ### 极简奖励设计（三个关键组件）
 - 任务项：对每个目标体计算位置、姿态、线速度、角速度的跟踪误差，取均方误差并通过高斯指数映射得到奖励 r(e_s, σ_s) = exp(-e_s/σ_s^2)。
@@ -123,12 +123,12 @@ R3 --> R4["总奖励 r = r_task - λ_l r_limit - λ_s r_smooth - λ_c r_contact"
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:147-165](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L147-L165)
-- [beyondmimic_2089973493758451712.md:926-932](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L926-L932)
+- [beyondmimic_2089973493758451712.md:147-165](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L147-L165)
+- [beyondmimic_2089973493758451712.md:926-932](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L926-L932)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:147-165](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L147-L165)
-- [beyondmimic_2089973493758451712.md:926-932](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L926-L932)
+- [beyondmimic_2089973493758451712.md:147-165](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L147-L165)
+- [beyondmimic_2089973493758451712.md:926-932](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L926-L932)
 
 ### 准确物理建模（动力学仿真、接触检测、稳定性保证）
 - 动力学仿真：使用真实电枢惯量与合理的阻尼比（ζ=2，过阻尼）与自然频率（~10Hz），提升求解器稳定性与柔顺性。
@@ -156,12 +156,12 @@ Contact --> Stability : "触发终止"
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:934-948](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L934-L948)
-- [beyondmimic_2089973493758451712.md:950-952](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L950-L952)
+- [beyondmimic_2089973493758451712.md:934-948](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L934-L948)
+- [beyondmimic_2089973493758451712.md:950-952](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L950-L952)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:934-948](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L934-L948)
-- [beyondmimic_2089973493758451712.md:950-952](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L950-L952)
+- [beyondmimic_2089973493758451712.md:934-948](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L934-L948)
+- [beyondmimic_2089973493758451712.md:950-952](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L950-L952)
 
 ### 与传统方法的对比优势
 - 传统方法常采用大量经验性正则与每动作单独调参，导致泛化能力弱、难以扩展到大规模动作库。
@@ -169,8 +169,8 @@ Contact --> Stability : "触发终止"
 - 生成式潜空间使策略具备“零训练”适配新任务的能力，进一步突破保真度-可扩展性的权衡。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:147-165](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L147-L165)
-- [对话交接-论文解读进展.md:61-69](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L61-L69)
+- [beyondmimic_2089973493758451712.md:147-165](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L147-L165)
+- [对话交接-论文解读进展.md:61-69](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L61-L69)
 
 ### 解耦设计与可扩展性
 - 学习阶段：基于锚点相对追踪与极简奖励训练专家策略。
@@ -178,8 +178,8 @@ Contact --> Stability : "触发终止"
 - 与 OmniXtreme 的关系：OmniXtreme 的专家策略正是用 BeyondMimic 方法训练，再经 Flow Matching 蒸馏为统一策略，体现“学习-落地”解耦。
 
 章节来源
-- [对话交接-论文解读进展.md:61-69](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L61-L69)
-- [OmniXtreme_2087802769954332672.md:125-149](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L149)
+- [对话交接-论文解读进展.md:61-69](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L61-L69)
+- [OmniXtreme_2087802769954332672.md:125-149](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L149)
 
 ## 依赖关系分析
 - 锚点相对追踪依赖参考动作与锚点姿态，输出相对目标位姿供策略使用。
@@ -200,12 +200,12 @@ Expert["BeyondMimic 专家策略"] --> Pretrain["OmniXtreme 预训练"]
 ```
 
 图表来源
-- [beyondmimic_2089973493758451712.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L135-L165)
-- [OmniXtreme_2087802769954332672.md:125-149](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L149)
+- [beyondmimic_2089973493758451712.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L165)
+- [OmniXtreme_2087802769954332672.md:125-149](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L149)
 
 章节来源
-- [beyondmimic_2089973493758451712.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L135-L165)
-- [OmniXtreme_2087802769954332672.md:125-149](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L149)
+- [beyondmimic_2089973493758451712.md:135-165](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L135-L165)
+- [OmniXtreme_2087802769954332672.md:125-149](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L149)
 
 ## 性能考量
 - 低延迟部署：C++ 实现与 TensorRT 加速，确保实时控制（BeyondMimic <1ms，OmniXtreme ~10ms@50Hz）。
@@ -213,9 +213,9 @@ Expert["BeyondMimic 专家策略"] --> Pretrain["OmniXtreme 预训练"]
 - 物理一致性：电枢惯量、阻尼比与扭矩-速度约束提升仿真到真机迁移质量。
 
 章节来源
-- [对话交接-论文解读进展.md:61-69](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L61-L69)
-- [OmniXtreme_2087802769954332672.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L216-L219)
-- [beyondmimic_2089973493758451712.md:944-948](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L944-L948)
+- [对话交接-论文解读进展.md:61-69](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L61-L69)
+- [OmniXtreme_2087802769954332672.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L219)
+- [beyondmimic_2089973493758451712.md:944-948](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L944-L948)
 
 ## 故障排查指南
 - 跟踪误差过大：检查锚点相对变换是否正确，确认 yaw 对齐与高度保持逻辑；调整终止阈值以避免过早终止。
@@ -225,8 +225,8 @@ Expert["BeyondMimic 专家策略"] --> Pretrain["OmniXtreme 预训练"]
 - 真机失败：引入更激进的域随机化与功率安全正则，模拟真实电机扭矩-速度约束与摩擦损失。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:926-948](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L926-L948)
-- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L159-L214)
+- [beyondmimic_2089973493758451712.md:926-948](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L926-L948)
+- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L214)
 
 ## 结论
 BeyondMimic 通过锚点相对追踪与极简奖励设计，显著提升了动作追踪的泛化能力与鲁棒性；结合准确物理建模与生成式潜空间，实现了学习与规划的解耦，支持零训练适配新任务。与 OmniXtreme 的结合进一步验证了该框架在高动态场景下的可扩展性与可部署性。

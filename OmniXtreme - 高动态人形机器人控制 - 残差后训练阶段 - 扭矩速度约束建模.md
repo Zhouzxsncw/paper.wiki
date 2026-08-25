@@ -2,8 +2,8 @@
 
 <cite>
 **本文引用的文件**
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md)
-- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md)
+- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
+- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md)
 </cite>
 
 ## 目录
@@ -34,12 +34,12 @@ E --> F["关节实际施加扭矩"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:192-212](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L192-L212)
-- [OmniXtreme_2087802769954332672.md:858-892](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L858-L892)
+- [OmniXtreme_2087802769954332672.md:192-212](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L192-L212)
+- [OmniXtreme_2087802769954332672.md:858-892](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L858-L892)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L214)
-- [OmniXtreme_2087802769954332672.md:848-892](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L848-L892)
+- [OmniXtreme_2087802769954332672.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
+- [OmniXtreme_2087802769954332672.md:848-892](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L848-L892)
 
 ## 核心组件
 - 扭矩-速度包线：根据瞬时扭矩与角速度的方向一致性，选择方向相关的最大扭矩 τ_max,0；随后按关节速度大小构造单调递减的允许扭矩 τ_clipped(v)，确保仿真中不会请求超出真实执行器能力的扭矩。
@@ -48,8 +48,8 @@ E --> F["关节实际施加扭矩"]
 - PD控制映射：将策略输出的动作转换为目标位置，再通过PD控制律得到预剪截扭矩，作为后续执行器约束的输入。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:192-212](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L192-L212)
-- [OmniXtreme_2087802769954332672.md:858-892](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L858-L892)
+- [OmniXtreme_2087802769954332672.md:192-212](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L192-L212)
+- [OmniXtreme_2087802769954332672.md:858-892](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L858-L892)
 
 ## 架构总览
 下图展示了从策略输出到最终施加扭矩的完整链路，突出执行器约束与非线性摩擦的作用点。
@@ -71,8 +71,8 @@ Friction-->>Joint : 施加 τ_applied
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:192-212](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L192-L212)
-- [OmniXtreme_2087802769954332672.md:858-892](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L858-L892)
+- [OmniXtreme_2087802769954332672.md:192-212](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L192-L212)
+- [OmniXtreme_2087802769954332672.md:858-892](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L858-L892)
 
 ## 详细组件分析
 
@@ -91,10 +91,10 @@ Clip --> End(["输出允许扭矩"])
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:192-204](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L192-L204)
+- [OmniXtreme_2087802769954332672.md:192-204](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L192-L204)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:192-204](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L192-L204)
+- [OmniXtreme_2087802769954332672.md:192-204](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L192-L204)
 
 ### 非线性摩擦建模
 - 平滑库仑分量：使用 tanh(v/v_act) 近似静摩擦到动摩擦的过渡，避免阶跃不连续，提升数值稳定性与可学习性。
@@ -115,10 +115,10 @@ Sum --> Apply["τ_applied = τ_clipped - 摩擦项"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:206-212](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L206-L212)
+- [OmniXtreme_2087802769954332672.md:206-212](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L206-L212)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:206-212](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L206-L212)
+- [OmniXtreme_2087802769954332672.md:206-212](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L206-L212)
 
 ### 功率安全正则化（与扭矩-速度约束协同）
 - 动机：高动态运动易产生瞬时大制动负载，导致过流或热应力保护。通过惩罚超过死区的负机械功率，降低风险。
@@ -126,8 +126,8 @@ Sum --> Apply["τ_applied = τ_clipped - 摩擦项"]
 - 与包线关系：包线防止不可达扭矩，功率正则进一步抑制危险的能量回流模式，二者互补。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:184-190](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L184-L190)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L972-L986)
+- [OmniXtreme_2087802769954332672.md:184-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L190)
+- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 ### PD控制与动作映射
 - 动作到目标位置：q_tar = q^0 + α⊙a，其中 α 由最大允许扭矩与PD刚度比例确定。
@@ -135,8 +135,8 @@ Sum --> Apply["τ_applied = τ_clipped - 摩擦项"]
 - 参数设置：自然频率与阻尼比用于计算 k_p、k_d；动作缩放因子参考既有工作并适配具体硬件。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:858-892](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L858-L892)
-- [beyondmimic_2089973493758451712.md:938-942](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L938-L942)
+- [OmniXtreme_2087802769954332672.md:858-892](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L858-L892)
+- [beyondmimic_2089973493758451712.md:938-942](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L938-L942)
 
 ## 依赖关系分析
 - 策略层：Flow Matching 基础策略输出动作 a。
@@ -154,8 +154,8 @@ R["功率安全正则"] -.-> C
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:192-212](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L192-L212)
-- [OmniXtreme_2087802769954332672.md:858-892](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L858-L892)
+- [OmniXtreme_2087802769954332672.md:192-212](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L192-L212)
+- [OmniXtreme_2087802769954332672.md:858-892](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L858-L892)
 
 ## 性能考量
 - 包线设计使高动态运动不再请求不可达扭矩，显著缩小仿真-实机差距。
@@ -177,8 +177,8 @@ R["功率安全正则"] -.-> C
   - 重新标定摩擦参数，考虑温度漂移与磨损影响。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:184-190](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L184-L190)
-- [OmniXtreme_2087802769954332672.md:996-1001](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L996-L1001)
+- [OmniXtreme_2087802769954332672.md:184-190](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L190)
+- [OmniXtreme_2087802769954332672.md:996-1001](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L996-L1001)
 
 ## 结论
 OmniXtreme在执行器感知后训练阶段引入了真实的扭矩-速度包线与非线性摩擦模型，弥补了传统简单扭矩裁剪忽略反电动势与功率限制的缺陷。通过方向相关的 τ_max,0 与速度单调递减的 τ_clipped(v)，并结合平滑库仑与粘性摩擦，系统在仿真与实机上均展现出更强的鲁棒性与可执行性。配合功率安全正则，进一步降低了高动态运动中的硬件保护触发风险。
@@ -191,7 +191,7 @@ OmniXtreme在执行器感知后训练阶段引入了真实的扭矩-速度包线
 - 不同电机型号的 τ_y1、τ_y2、v_x1、v_x2、μ_s、v_act、μ_d 与惯量 I 已在论文附录中汇总，可用于复现与调参。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:848-856](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L848-L856)
+- [OmniXtreme_2087802769954332672.md:848-856](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L848-L856)
 
 ### 不同运动场景下的约束效果与仿真对比
 - 翻腾类高冲击动作：扭矩-速度包线防止瞬时不可达扭矩，功率安全正则抑制过大制动负载，显著提升成功率。
@@ -199,4 +199,4 @@ OmniXtreme在执行器感知后训练阶段引入了真实的扭矩-速度包线
 - 高速缓冲着陆：功率安全正则尤为关键，避免瞬态能量吸收导致的保护触发。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:287-309](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L287-L309)
+- [OmniXtreme_2087802769954332672.md:287-309](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L287-L309)

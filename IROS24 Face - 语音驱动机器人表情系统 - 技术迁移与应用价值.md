@@ -2,9 +2,9 @@
 
 <cite>
 **本文引用的文件**
-- [IROS24_Face_2089957527146225664.md](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md)
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md)
-- [对话交接-论文解读进展.md](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md)
+- [IROS24_Face_2089957527146225664.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md)
+- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
+- [对话交接-论文解读进展.md](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki)
 </cite>
 
 ## 目录
@@ -40,13 +40,13 @@ H --> E
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:41-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L41-L147)
-- [OmniXtreme_2087802769954332672.md:112-218](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L112-L218)
+- [IROS24_Face_2089957527146225664.md:41-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L41-L147)
+- [OmniXtreme_2087802769954332672.md:112-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L218)
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:1-46](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L1-L46)
-- [OmniXtreme_2087802769954332672.md:64-117](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L64-L117)
-- [对话交接-论文解读进展.md:86-93](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L86-L93)
+- [IROS24_Face_2089957527146225664.md:1-46](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L1-L46)
+- [OmniXtreme_2087802769954332672.md:64-117](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L64-L117)
+- [对话交接-论文解读进展.md:86-93](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L86-L93)
 
 ## 核心组件
 - 中间表示层（LBS）：将复杂表情压缩为少量 blendshape 系数，实现“表达-执行”解耦；支持跨主体、跨平台的语义对齐与重定向。
@@ -56,8 +56,8 @@ H --> E
 - 硬件拓扑层：腱绳驱动的 21 个控制点与硅胶面皮，匹配目标 LBS 运动空间，兼顾灵活性与工程可实现性。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:47-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L47-L105)
-- [IROS24_Face_2089957527146225664.md:107-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L107-L147)
+- [IROS24_Face_2089957527146225664.md:47-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L47-L105)
+- [IROS24_Face_2089957527146225664.md:107-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L107-L147)
 
 ## 架构总览
 IROS24 Face 的整体架构由“表达—合成—执行”三段式组成，并以 LBS 为纽带贯穿全链路。OmniXtreme 的两阶段思想可作为通用迁移范式：先获得强表征能力，再针对真实执行约束进行精细化修正。
@@ -79,8 +79,8 @@ C-->>U : 面部表情实时呈现
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:41-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L41-L105)
-- [IROS24_Face_2089957527146225664.md:107-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L107-L147)
+- [IROS24_Face_2089957527146225664.md:41-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L41-L105)
+- [IROS24_Face_2089957527146225664.md:107-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L107-L147)
 
 ## 详细组件分析
 
@@ -90,8 +90,8 @@ C-->>U : 面部表情实时呈现
 - 实现路径：以 LBS 为核心，定义有限但语义丰富的 blendshape 基，使表达与执行解耦，并通过逆运动学映射到具体执行器。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:13-25](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L13-L25)
-- [IROS24_Face_2089957527146225664.md:76-92](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L76-L92)
+- [IROS24_Face_2089957527146225664.md:13-25](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L13-L25)
+- [IROS24_Face_2089957527146225664.md:76-92](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L76-L92)
 
 ### LBS 中间表示与跨平台泛化
 - 表示特性：将复杂表情压缩为低维系数，具备“表达相关、主体无关”的特性，便于跨人脸与跨机器人平台的重定向。
@@ -99,7 +99,7 @@ C-->>U : 面部表情实时呈现
 - 泛化能力：由于解耦了表达与执行，可在不同具身平台上仅更换执行拓扑与控制器，即可复用同一套表达与合成模型。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:47-74](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L47-L74)
+- [IROS24_Face_2089957527146225664.md:47-74](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L47-L74)
 
 ### 语音驱动的表情合成模型
 - 输入：原始语音波形。
@@ -108,7 +108,7 @@ C-->>U : 面部表情实时呈现
 - 训练：顶点级回归损失，并对口部区域加权以提升唇同步质量。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:107-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L107-L147)
+- [IROS24_Face_2089957527146225664.md:107-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L107-L147)
 
 ### 执行链路与实时控制
 - 解码与仿真：机器人 LBS 解码器将系数转为顶点位移，运动学仿真器在线求解逆运动学，输出舵机指令。
@@ -116,8 +116,8 @@ C-->>U : 面部表情实时呈现
 - 性能验证：VICON 测量显示静态与动态跟踪误差均在毫米级，证明执行链路的高保真与稳定性。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:86-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L86-L105)
-- [IROS24_Face_2089957527146225664.md:150-194](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L150-L194)
+- [IROS24_Face_2089957527146225664.md:86-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L86-L105)
+- [IROS24_Face_2089957527146225664.md:150-194](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L150-L194)
 
 ### 与传统“肌肉中心”方法的对比
 - 传统方法：试图精确复制人类肌肉解剖与力学，工程复杂度高、难以泛化。
@@ -125,7 +125,7 @@ C-->>U : 面部表情实时呈现
 - 结果：在保持高自然度的同时，降低了硬件与算法耦合度，便于跨平台迁移与快速迭代。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:13-25](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L13-L25)
+- [IROS24_Face_2089957527146225664.md:13-25](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L13-L25)
 
 ### 与 OmniXtreme 的迁移启示
 - 两阶段范式：先获得强表征（Flow Matching 预训练），再进行执行期残差修正（考虑真实电机约束与域随机化）。
@@ -133,8 +133,8 @@ C-->>U : 面部表情实时呈现
 - 实践要点：在推理前冻结基础策略，用轻量残差网络补偿执行差异；引入功率安全与扭矩-速度约束，保障真实硬件稳定运行。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:112-218](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L112-L218)
-- [对话交接-论文解读进展.md:86-93](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L86-L93)
+- [OmniXtreme_2087802769954332672.md:112-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L218)
+- [对话交接-论文解读进展.md:86-93](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L86-L93)
 
 ## 依赖关系分析
 - 数据流：语音 → 音素/风格特征 → blendshape 系数 → 顶点位移 → 逆运动学 → 舵机指令。
@@ -151,11 +151,11 @@ K --> A["舵机指令"]
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:107-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L107-L147)
-- [IROS24_Face_2089957527146225664.md:86-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L86-L105)
+- [IROS24_Face_2089957527146225664.md:107-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L107-L147)
+- [IROS24_Face_2089957527146225664.md:86-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L86-L105)
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:41-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L41-L147)
+- [IROS24_Face_2089957527146225664.md:41-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L41-L147)
 
 ## 性能考量
 - 实时性：推理端 GPU 生成系数可达数千 Hz，瓶颈在于舵机物理响应与控制回路；整体系统维持 25Hz 控制频率，满足实时交互需求。
@@ -163,9 +163,9 @@ K --> A["舵机指令"]
 - 可扩展性：LBS 表示与两阶段范式使得在不同平台上仅需调整执行拓扑与控制器，即可复用表达与合成模型，降低迁移成本。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L94-L105)
-- [IROS24_Face_2089957527146225664.md:140-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L140-L147)
-- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L216-L218)
+- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
+- [IROS24_Face_2089957527146225664.md:140-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L140-L147)
+- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
 
 ## 故障排查指南
 - 唇同步不佳：检查口部区域损失权重与低通滤波参数；确认音素提取与风格编码是否有效。
@@ -174,9 +174,9 @@ K --> A["舵机指令"]
 - 跨平台迁移失败：确保 blendshape 语义对齐与新平台执行拓扑匹配；逐步校准控制点范围与传动比。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:126-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L126-L147)
-- [IROS24_Face_2089957527146225664.md:150-194](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L150-L194)
-- [OmniXtreme_2087802769954332672.md:147-218](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L218)
+- [IROS24_Face_2089957527146225664.md:126-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L126-L147)
+- [IROS24_Face_2089957527146225664.md:150-194](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L150-L194)
+- [OmniXtreme_2087802769954332672.md:147-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L218)
 
 ## 结论
 IROS24 Face 的“舍肌取肤”通过 LBS 中间表示实现了表达与执行的解耦，显著降低了工程复杂度并提升了跨平台泛化能力。结合 OmniXtreme 的两阶段范式，可进一步将“表征学习”与“执行适配”分离，增强鲁棒性与可移植性。该方法在娱乐、教育、医疗等场景中具备广阔应用前景，并为其他多模态交互任务提供了可借鉴的设计模式。
@@ -195,6 +195,6 @@ IROS24 Face 的“舍肌取肤”通过 LBS 中间表示实现了表达与执行
   - 在真实平台上进行闭环测试与迭代优化。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:41-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L41-L147)
-- [OmniXtreme_2087802769954332672.md:112-218](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L112-L218)
-- [对话交接-论文解读进展.md:51-69](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L51-L69)
+- [IROS24_Face_2089957527146225664.md:41-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L41-L147)
+- [OmniXtreme_2087802769954332672.md:112-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L218)
+- [对话交接-论文解读进展.md:51-69](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L51-L69)

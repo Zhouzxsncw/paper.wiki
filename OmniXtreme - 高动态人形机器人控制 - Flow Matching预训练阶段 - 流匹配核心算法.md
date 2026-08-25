@@ -2,7 +2,7 @@
 
 <cite>
 **本文引用的文件**
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md)
+- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
 </cite>
 
 ## 目录
@@ -32,12 +32,12 @@ D --> E["动作输出a_0"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
 
 ## 核心组件
 - 专家策略与数据集聚合（DAgger）：在仿真中滚动当前流匹配策略，收集访问到的状态并查询对应专家策略得到专家动作，形成在线数据缓冲用于监督。
@@ -47,8 +47,8 @@ D --> E["动作输出a_0"]
 - 残差后训练（可选）：冻结基础流匹配策略，训练轻量残差策略进行修正，增强物理可执行性与鲁棒性。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
 
 ## 架构总览
 下图展示了从专家策略到流匹配策略的蒸馏与推理过程，以及速度场如何驱动从噪声到动作的生成。
@@ -81,8 +81,8 @@ Euler-->>Policy : 输出a_0=x_0
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
 
 ## 详细组件分析
 
@@ -93,7 +93,7 @@ Euler-->>Policy : 输出a_0=x_0
 - 设计动机：速度场提供在每个时间点上的“流向”，使得从任意噪声出发都能沿着一致的方向收敛到目标动作分布。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:131-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L131-L143)
+- [OmniXtreme_2087802769954332672.md:131-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L131-L143)
 
 ### 时间步采样策略（Beta分布）的设计动机
 - 采样方式：t~Beta(α,β)。通过调整α,β可以集中或分散训练在概率路径的不同区间。
@@ -104,7 +104,7 @@ Euler-->>Policy : 输出a_0=x_0
 - 实践建议：根据任务难度与数据多样性选择不同(α,β)，例如偏向t=0以提升保真度，或偏向t=1以增强鲁棒性。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:131-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L131-L143)
+- [OmniXtreme_2087802769954332672.md:131-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L131-L143)
 
 ### 速度场学习的实现过程
 - 噪声动作插值：a_t=(1−t)a_expert+tε，构建中间状态供速度场预测。
@@ -113,8 +113,8 @@ Euler-->>Policy : 输出a_0=x_0
 - 数据收集：DAgger在线收集(s_t,a_expert)对，避免离线偏差，提高策略在真实轨迹上的泛化能力。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
 
 ### 前向欧拉积分与集成步数D的影响
 - 推理过程：从x_1~N(0,I)开始，按Δt=1/D逆向积分D步，x_{t−Δt}=x_t−v_θ(x_t,t,c)·Δt，得到a_0=x_0。
@@ -125,8 +125,8 @@ Euler-->>Policy : 输出a_0=x_0
 - 性能提示：结合TensorRT加速与模型量化，可在保持精度的同时降低推理延迟。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L988-L994)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
+- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ### 完整算法伪代码
 ```text
@@ -159,7 +159,7 @@ for k = 0 to N − 1:
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
 
 ### 关键参数调优指南
 - Beta分布参数(α,β)：
@@ -177,9 +177,9 @@ for k = 0 to N − 1:
   - 扭矩-速度约束与摩擦建模缩小仿真-现实差距。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:145-157](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L145-L157)
-- [OmniXtreme_2087802769954332672.md:184-213](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L184-L213)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L988-L994)
+- [OmniXtreme_2087802769954332672.md:145-157](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L145-L157)
+- [OmniXtreme_2087802769954332672.md:184-213](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L213)
+- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ### 性能优化技巧
 - 推理加速：
@@ -193,9 +193,9 @@ for k = 0 to N − 1:
   - 功率安全正则化抑制高制动负载，保护硬件。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:808-809](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L808-L809)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L988-L994)
-- [OmniXtreme_2087802769954332672.md:184-213](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L184-L213)
+- [OmniXtreme_2087802769954332672.md:808-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L808-L809)
+- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
+- [OmniXtreme_2087802769954332672.md:184-213](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L213)
 
 ## 依赖关系分析
 - 数据依赖：参考运动数据集M与专家策略π_expert提供监督信号；
@@ -215,12 +215,12 @@ PD --> R["机器人执行"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
-- [OmniXtreme_2087802769954332672.md:880-892](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L880-L892)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
+- [OmniXtreme_2087802769954332672.md:880-892](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L880-L892)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
-- [OmniXtreme_2087802769954332672.md:880-892](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L880-L892)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
+- [OmniXtreme_2087802769954332672.md:880-892](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L880-L892)
 
 ## 性能考量
 - 集成步数D：增大D提升精度但增加计算量；实践中常取5步以满足实时性。
@@ -229,8 +229,8 @@ PD --> R["机器人执行"]
 - 部署延迟：ONNX+TensorRT可将端到端推理控制在约10ms/步，支持50Hz闭环控制。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:145-157](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L145-L157)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L988-L994)
+- [OmniXtreme_2087802769954332672.md:145-157](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L145-L157)
+- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ## 故障排查指南
 - 跟踪失败或不稳定：
@@ -247,9 +247,9 @@ PD --> R["机器人执行"]
   - 优化数据预处理与特征拼接。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:808-809](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L808-L809)
-- [OmniXtreme_2087802769954332672.md:184-213](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L184-L213)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L988-L994)
+- [OmniXtreme_2087802769954332672.md:808-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L808-L809)
+- [OmniXtreme_2087802769954332672.md:184-213](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L184-L213)
+- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ## 结论
 OmniXtreme通过DAgger-based Flow Matching实现了可扩展的高保真人类机器人运动跟踪。速度场学习将多模态动作分布映射为单一策略，借助Beta分布的时间步采样与前向欧拉积分，实现了从噪声到动作的稳定生成。配合残差后训练与物理可执行性建模，系统在仿真与真实机器人上均展现出强鲁棒性与高保真度。未来可通过更精细的作动器建模与原生后训练策略进一步提升极端动态行为的可靠性。

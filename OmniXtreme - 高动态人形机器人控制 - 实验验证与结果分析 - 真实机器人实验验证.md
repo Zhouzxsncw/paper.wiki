@@ -2,7 +2,7 @@
 
 <cite>
 **本文引用的文件**   
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md)
+- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
 </cite>
 
 ## 目录
@@ -37,10 +37,10 @@ A --> E["数据: XtremeMotion库, 24类技能分组"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:112-230](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L112-L230)
+- [OmniXtreme_2087802769954332672.md:112-230](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L230)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:1-120](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L1-L120)
+- [OmniXtreme_2087802769954332672.md:1-120](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L1-L120)
 
 ## 核心组件
 - 流匹配预训练（Flow Matching Pretraining）
@@ -54,7 +54,7 @@ A --> E["数据: XtremeMotion库, 24类技能分组"]
   - TensorRT端到端推理约10ms，50Hz闭环控制
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-219](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L219)
+- [OmniXtreme_2087802769954332672.md:125-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L219)
 
 ## 架构总览
 下图展示了两阶段训练与部署的整体流程，包括专家策略、流匹配基策略、残差策略以及真实硬件执行路径。
@@ -78,7 +78,7 @@ HW-->>Res : IMU/关节状态反馈
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:112-219](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L112-L219)
+- [OmniXtreme_2087802769954332672.md:112-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L219)
 
 ## 详细组件分析
 
@@ -98,10 +98,10 @@ Sample --> End(["结束"])
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:125-146](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L146)
+- [OmniXtreme_2087802769954332672.md:125-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L146)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-146](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L146)
+- [OmniXtreme_2087802769954332672.md:125-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L146)
 
 ### 残差后训练（Actuation-Aware Post-training）
 - 残差建模：在冻结的基础策略上叠加轻量MLP残差策略，输出修正动作
@@ -133,10 +133,10 @@ ResidualPolicy --> ActuatorModel : "应用约束与正则"
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:147-215](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L215)
+- [OmniXtreme_2087802769954332672.md:147-215](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L215)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-215](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L215)
+- [OmniXtreme_2087802769954332672.md:147-215](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L215)
 
 ### 真实部署（Real-world Deployment）
 - 传感器与估计：使用骨盆IMU作为主要姿态源，通过正运动学计算躯干旋转
@@ -159,10 +159,10 @@ PD->>Motor : 低层电机指令(20ms周期)
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L216-L219)
+- [OmniXtreme_2087802769954332672.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L219)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L216-L219)
+- [OmniXtreme_2087802769954332672.md:216-219](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L219)
 
 ## 依赖关系分析
 - 数据依赖：XtremeMotion数据集（来自LAFAN1、AMASS、MimicKit、Reallusion），用于高动态动作训练与评估
@@ -180,14 +180,14 @@ Deploy --> HW["Unitree G1硬件"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:232-239](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L232-L239)
-- [OmniXtreme_2087802769954332672.md:796-807](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L796-L807)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L988-L994)
+- [OmniXtreme_2087802769954332672.md:232-239](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L232-L239)
+- [OmniXtreme_2087802769954332672.md:796-807](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L796-L807)
+- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:232-239](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L232-L239)
-- [OmniXtreme_2087802769954332672.md:796-807](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L796-L807)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L988-L994)
+- [OmniXtreme_2087802769954332672.md:232-239](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L232-L239)
+- [OmniXtreme_2087802769954332672.md:796-807](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L796-L807)
+- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ## 性能考量
 - 仿真可扩展性：OMNIXTREME在扩展动作库时保持较高成功率与较低运动误差，优于从零开始的RL与专家蒸馏MLP方法
@@ -201,9 +201,9 @@ Deploy --> HW["Unitree G1硬件"]
 - 真实世界总成功率：91.08%（157次尝试，24种动作）
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:252-259](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L252-L259)
-- [OmniXtreme_2087802769954332672.md:283-286](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L283-L286)
-- [OmniXtreme_2087802769954332672.md:298-302](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L298-L302)
+- [OmniXtreme_2087802769954332672.md:252-259](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L252-L259)
+- [OmniXtreme_2087802769954332672.md:283-286](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L283-L286)
+- [OmniXtreme_2087802769954332672.md:298-302](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L298-L302)
 
 ## 故障排查指南
 - 常见失败模式
@@ -219,8 +219,8 @@ Deploy --> HW["Unitree G1硬件"]
   - 探索更原生的后训练策略，直接在全量流匹配模型上适配硬件约束
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:287-310](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L287-L310)
-- [OmniXtreme_2087802769954332672.md:996-1002](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L996-L1002)
+- [OmniXtreme_2087802769954332672.md:287-310](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L287-L310)
+- [OmniXtreme_2087802769954332672.md:996-1002](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L996-L1002)
 
 ## 结论
 OMNIXTREME通过“解耦”的两阶段训练与部署，成功突破了高动态人形控制的保真度-可扩展性权衡：
@@ -242,8 +242,8 @@ OMNIXTREME通过“解耦”的两阶段训练与部署，成功突破了高动�
 - 总体统计：24种动作，157次尝试，总成功率91.08%
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:298-302](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L298-L302)
-- [OmniXtreme_2087802769954332672.md:943-947](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L943-L947)
+- [OmniXtreme_2087802769954332672.md:298-302](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L298-L302)
+- [OmniXtreme_2087802769954332672.md:943-947](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L943-L947)
 
 ### 后训练机制消融结果
 - 仅基础策略：部分技能不稳定或失败
@@ -252,7 +252,7 @@ OMNIXTREME通过“解耦”的两阶段训练与部署，成功突破了高动�
 - 完整机制（MC+ADR+PS）：所有技能稳定执行，功率安全正则化对高冲击缓冲动作尤为关键
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:287-310](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L287-L310)
+- [OmniXtreme_2087802769954332672.md:287-310](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L287-L310)
 
 ### Sim-to-Real迁移挑战与解决方案
 - 挑战
@@ -266,5 +266,5 @@ OMNIXTREME通过“解耦”的两阶段训练与部署，成功突破了高动�
   - 激进域随机化与放宽终止阈值以允许大偏差恢复
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:159-215](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L159-L215)
-- [OmniXtreme_2087802769954332672.md:996-1002](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L996-L1002)
+- [OmniXtreme_2087802769954332672.md:159-215](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L215)
+- [OmniXtreme_2087802769954332672.md:996-1002](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L996-L1002)

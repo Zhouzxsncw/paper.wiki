@@ -2,8 +2,8 @@
 
 <cite>
 **本文引用的文件**
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md)
-- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md)
+- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
+- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md)
 </cite>
 
 ## 目录
@@ -34,12 +34,12 @@ C --> G["仿真-真实迁移影响"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:145-162](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L145-L162)
-- [beyondmimic_2089973493758451712.md:183-186](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L183-L186)
+- [OmniXtreme_2087802769954332672.md:145-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L145-L162)
+- [beyondmimic_2089973493758451712.md:183-186](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L183-L186)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:145-162](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L145-L162)
-- [beyondmimic_2089973493758451712.md:183-186](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L183-L186)
+- [OmniXtreme_2087802769954332672.md:145-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L145-L162)
+- [beyondmimic_2089973493758451712.md:183-186](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L183-L186)
 
 ## 核心组件
 - 保守随机化与噪声（教师训练与预训练）：采用中等噪声水平与紧凑的域随机化集合，确保在高动态动作下保持物理稳定性并避免性能崩溃。
@@ -48,9 +48,9 @@ C --> G["仿真-真实迁移影响"]
 - 终止阈值设计：定义躯干位置/姿态误差与末端执行器Z误差的安全边界，构成“安全网”。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:145-162](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L145-L162)
-- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L159-L214)
-- [OmniXtreme_2087802769954332672.md:806-809](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L806-L809)
+- [OmniXtreme_2087802769954332672.md:145-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L145-L162)
+- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L214)
+- [OmniXtreme_2087802769954332672.md:806-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L806-L809)
 
 ## 架构总览
 下图展示了从教师训练到预训练再到后训练的完整流程，以及保守随机化与噪声在各阶段的作用点。
@@ -77,8 +77,8 @@ R-->>S : 最终控制指令
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:145-162](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L145-L162)
-- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L159-L214)
+- [OmniXtreme_2087802769954332672.md:145-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L145-L162)
+- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L214)
 
 ## 详细组件分析
 
@@ -103,8 +103,8 @@ R-->>S : 最终控制指令
   - 通过适度噪声提升鲁棒性，同时保留动作的自然性与流畅性。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:154-157](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L154-L157)
-- [beyondmimic_2089973493758451712.md:183-186](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L183-L186)
+- [OmniXtreme_2087802769954332672.md:154-157](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L154-L157)
+- [beyondmimic_2089973493758451712.md:183-186](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L183-L186)
 
 ### 激进域随机化与终止阈值放宽（后训练）
 - 目标：增强策略对大扰动与大偏差状态的恢复能力，促进仿真-真实迁移。
@@ -114,7 +114,7 @@ R-->>S : 最终控制指令
   - 终止阈值放宽至基础值的1.5倍（例如姿态误差从0.8 rad放宽至1.2 rad），允许策略探索并纠正大偏差但可恢复的状态。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:159-162](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L159-L162)
+- [OmniXtreme_2087802769954332672.md:159-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L162)
 
 ### 执行器感知建模（后训练）
 - 扭矩-速度包络：根据瞬时扭矩与角速度方向动态推导最大可用扭矩，并按关节速度大小单调递减限制，确保仿真中的扭矩命令在真实执行器可达范围内。
@@ -122,7 +122,7 @@ R-->>S : 最终控制指令
 - 功率安全正则化：对负机械功率（制动负载）进行惩罚，抑制可能导致过流保护或热应力的再生制动事件，尤其针对膝关节等高冲击场景。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:192-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L192-L214)
+- [OmniXtreme_2087802769954332672.md:192-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L192-L214)
 
 ### 终止阈值与安全网设计
 - 基础阈值（教师训练/预训练）：
@@ -139,8 +139,8 @@ R-->>S : 最终控制指令
   - 两层安全网协同工作，既保障稳定，又提供足够探索空间。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:154-157](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L154-L157)
-- [OmniXtreme_2087802769954332672.md:806-809](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L806-L809)
+- [OmniXtreme_2087802769954332672.md:154-157](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L154-L157)
+- [OmniXtreme_2087802769954332672.md:806-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L806-L809)
 
 ### 配置表汇总
 以下为保守随机化与噪声在不同阶段的配置对比（节选关键项）：
@@ -168,7 +168,7 @@ R-->>S : 最终控制指令
   - 末端执行器Z误差：0.25 m（教师/预训练）；0.375 m（后训练）
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:154-157](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L154-L157)
+- [OmniXtreme_2087802769954332672.md:154-157](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L154-L157)
 
 ### 参数敏感性分析与调试建议
 - 关节位置/速度噪声
@@ -188,8 +188,8 @@ R-->>S : 最终控制指令
   - 建议：教师/预训练使用基础阈值；后训练放宽至1.5倍，并结合失败案例回溯调整。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:154-162](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L154-L162)
-- [OmniXtreme_2087802769954332672.md:806-809](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L806-L809)
+- [OmniXtreme_2087802769954332672.md:154-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L154-L162)
+- [OmniXtreme_2087802769954332672.md:806-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L806-L809)
 
 ### 仿真-真实迁移影响
 - 保守随机化在教师训练与预训练阶段提供基础鲁棒性，确保策略能捕捉底层物理动态，具备部署所需的预测确定性。
@@ -197,8 +197,8 @@ R-->>S : 最终控制指令
 - 终止阈值放宽有助于策略学习大偏差恢复，减少过早终止带来的学习偏差。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:145-162](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L145-L162)
-- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L159-L214)
+- [OmniXtreme_2087802769954332672.md:145-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L145-L162)
+- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L214)
 
 ## 依赖关系分析
 - 教师策略与流匹配基策略：通过DAgger蒸馏对齐专家动作，依赖中等噪声与域随机化以提升鲁棒性。
@@ -216,12 +216,12 @@ ENV --> ACT["执行器感知建模"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:145-162](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L145-L162)
-- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L159-L214)
+- [OmniXtreme_2087802769954332672.md:145-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L145-L162)
+- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L214)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:145-162](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L145-L162)
-- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L159-L214)
+- [OmniXtreme_2087802769954332672.md:145-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L145-L162)
+- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L214)
 
 ## 性能考量
 - 保守随机化避免过度随机化导致的性能崩溃，维持高动态动作的跟踪精度与稳定性。
@@ -240,8 +240,8 @@ ENV --> ACT["执行器感知建模"]
   - 调整动作延迟范围，确保高频动作的相位一致性。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:154-162](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L154-L162)
-- [OmniXtreme_2087802769954332672.md:192-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L192-L214)
+- [OmniXtreme_2087802769954332672.md:154-162](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L154-L162)
+- [OmniXtreme_2087802769954332672.md:192-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L192-L214)
 
 ## 结论
 OmniXtreme通过保守随机化与噪声策略在教师训练与预训练阶段建立稳定的学习基础，并在后训练阶段通过激进随机化与执行器感知建模进一步提升真实执行能力。终止阈值的分层设计构成“安全网”，在保证稳定性的同时提供足够的探索空间，有效平衡了运动表现力与物理稳定性，成功应对高动态人形机器人控制的挑战。
@@ -251,6 +251,6 @@ OmniXtreme通过保守随机化与噪声策略在教师训练与预训练阶段�
 - 执行器建模细节：臂惯量、刚度与阻尼设置对动态响应与稳定性有显著影响，需准确建模以避免数值不稳定与物理失真。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:183-186](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L183-L186)
-- [beyondmimic_2089973493758451712.md:291-300](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L291-L300)
-- [beyondmimic_2089973493758451712.md:918-940](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L918-L940)
+- [beyondmimic_2089973493758451712.md:183-186](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L183-L186)
+- [beyondmimic_2089973493758451712.md:291-300](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L291-L300)
+- [beyondmimic_2089973493758451712.md:918-940](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L918-L940)

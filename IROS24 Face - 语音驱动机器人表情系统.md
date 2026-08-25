@@ -2,8 +2,8 @@
 
 <cite>
 **本文引用的文件**
-- [IROS24_Face_2089957527146225664.md](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md)
-- [对话交接-论文解读进展.md](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md)
+- [IROS24_Face_2089957527146225664.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md)
+- [对话交接-论文解读进展.md](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki)
 </cite>
 
 ## 目录
@@ -33,12 +33,12 @@ D --> F["四字核心词: 舍肌取肤"]
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:1-400](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L1-L400)
-- [对话交接-论文解读进展.md:51-79](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L51-L79)
+- [IROS24_Face_2089957527146225664.md:1-400](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L1-L400)
+- [对话交接-论文解读进展.md:51-79](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L51-L79)
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:1-400](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L1-L400)
-- [对话交接-论文解读进展.md:51-79](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L51-L79)
+- [IROS24_Face_2089957527146225664.md:1-400](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L1-L400)
+- [对话交接-论文解读进展.md:51-79](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L51-L79)
 
 ## 核心组件
 - 硬件平台
@@ -55,9 +55,9 @@ D --> F["四字核心词: 舍肌取肤"]
   - 推理时 GPU 上以约 4kHz 频率生成系数，系统整体控制频率 25Hz
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:47-75](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L47-L75)
-- [IROS24_Face_2089957527146225664.md:78-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L78-L105)
-- [IROS24_Face_2089957527146225664.md:113-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L113-L147)
+- [IROS24_Face_2089957527146225664.md:47-75](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L47-L75)
+- [IROS24_Face_2089957527146225664.md:78-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L78-L105)
+- [IROS24_Face_2089957527146225664.md:113-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L147)
 
 ## 架构总览
 下图展示从语音到机器人表情的端到端数据流与控制闭环。
@@ -83,8 +83,8 @@ H-->>U : 面部表情变化
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:113-141](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L113-L141)
-- [IROS24_Face_2089957527146225664.md:142-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L142-L147)
+- [IROS24_Face_2089957527146225664.md:113-141](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L141)
+- [IROS24_Face_2089957527146225664.md:142-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L142-L147)
 
 ## 详细组件分析
 
@@ -94,8 +94,8 @@ H-->>U : 面部表情变化
 - LBS 作为统一中间表示，既指导执行拓扑，又支持从人类演示到机器人的语义对齐重映射
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:13-25](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L13-L25)
-- [IROS24_Face_2089957527146225664.md:47-75](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L47-L75)
+- [IROS24_Face_2089957527146225664.md:13-25](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L13-L25)
+- [IROS24_Face_2089957527146225664.md:47-75](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L47-L75)
 
 ### 硬件架构：51 种 blendshape + 24 舵机腱绳驱动
 - 控制点与自由度
@@ -120,10 +120,10 @@ CTRL --> End(["满足25Hz/40ms响应"])
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:78-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L78-L105)
+- [IROS24_Face_2089957527146225664.md:78-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L78-L105)
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:78-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L78-L105)
+- [IROS24_Face_2089957527146225664.md:78-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L78-L105)
 
 ### 软件流程：Wav2vec2 → 风格编码器 → LBS 系数生成
 - 语音编码
@@ -170,11 +170,11 @@ LBS编码器 --> 低通滤波
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:113-141](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L113-L141)
-- [IROS24_Face_2089957527146225664.md:142-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L142-L147)
+- [IROS24_Face_2089957527146225664.md:113-141](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L141)
+- [IROS24_Face_2089957527146225664.md:142-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L142-L147)
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:113-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L113-L147)
+- [IROS24_Face_2089957527146225664.md:113-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L147)
 
 ### 训练策略与损失设计
 - 数据集
@@ -186,7 +186,7 @@ LBS编码器 --> 低通滤波
   - 训练 200 轮，GPU 加速，推理 ~4kHz 生成系数
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:126-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L126-L147)
+- [IROS24_Face_2089957527146225664.md:126-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L126-L147)
 
 ### VICON 物理验证结果
 - 运动空间验证
@@ -199,7 +199,7 @@ LBS编码器 --> 低通滤波
   - 硬件成功实现了设计的 LBS 运动空间，动态跟踪精度与静态近似一致
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:150-195](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L150-L195)
+- [IROS24_Face_2089957527146225664.md:150-195](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L150-L195)
 
 ### 盲测用户评价
 - 设置
@@ -212,7 +212,7 @@ LBS编码器 --> 低通滤波
   - 生成的机器人表情在感知层面足够自然，满足人机交互需求
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:196-207](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L196-L207)
+- [IROS24_Face_2089957527146225664.md:196-207](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L196-L207)
 
 ## 依赖关系分析
 - 数据依赖
@@ -235,12 +235,12 @@ HW --> Skin["硅胶面皮形变"]
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:142-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L142-L147)
-- [IROS24_Face_2089957527146225664.md:78-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L78-L105)
+- [IROS24_Face_2089957527146225664.md:142-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L142-L147)
+- [IROS24_Face_2089957527146225664.md:78-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L78-L105)
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:142-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L142-L147)
-- [IROS24_Face_2089957527146225664.md:78-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L78-L105)
+- [IROS24_Face_2089957527146225664.md:142-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L142-L147)
+- [IROS24_Face_2089957527146225664.md:78-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L78-L105)
 
 ## 性能与部署
 - 控制频率与时延
@@ -254,8 +254,8 @@ HW --> Skin["硅胶面皮形变"]
   - 唇部加权损失改善口型同步
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L94-L105)
-- [IROS24_Face_2089957527146225664.md:138-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L138-L147)
+- [IROS24_Face_2089957527146225664.md:94-105](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L94-L105)
+- [IROS24_Face_2089957527146225664.md:138-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L138-L147)
 
 ## 故障排查指南
 - 口型不同步
@@ -269,8 +269,8 @@ HW --> Skin["硅胶面皮形变"]
   - 检查逆运动学求解收敛性与约束边界
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:126-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L126-L147)
-- [IROS24_Face_2089957527146225664.md:150-195](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L150-L195)
+- [IROS24_Face_2089957527146225664.md:126-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L126-L147)
+- [IROS24_Face_2089957527146225664.md:150-195](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L150-L195)
 
 ## 结论
 该工作以“舍肌取肤”为核心思想，通过 LBS 将硬件拓扑与算法解耦，实现了从语音到机器人表情的端到端实时生成。VICON 验证表明硬件能高精度复现设计的 blendshape 运动空间；盲测结果显示感知质量接近真人。该方法为具身智能中的“软硬解耦”提供了可迁移范式：用统一的中间表示连接算法与执行器，降低定制成本、提高可移植性。
@@ -288,5 +288,5 @@ HW --> Skin["硅胶面皮形变"]
   - 通过低通滤波与加权损失提升时序与口型质量
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:78-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L78-L147)
-- [对话交接-论文解读进展.md:51-79](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L51-L79)
+- [IROS24_Face_2089957527146225664.md:78-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L78-L147)
+- [对话交接-论文解读进展.md:51-79](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L51-L79)

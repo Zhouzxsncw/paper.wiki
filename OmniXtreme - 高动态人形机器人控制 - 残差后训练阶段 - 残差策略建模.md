@@ -2,7 +2,7 @@
 
 <cite>
 **本文引用的文件**
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md)
+- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
 </cite>
 
 ## 目录
@@ -33,12 +33,12 @@ E --> F["PPO 更新残差策略"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L152)
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L828-L835)
+- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
+- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L152)
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L828-L835)
+- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
+- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
 
 ## 核心组件
 - 冻结的流匹配基础策略：提供稳定的基线动作 a_flow，避免在残差阶段重新学习跟踪行为。
@@ -47,8 +47,8 @@ E --> F["PPO 更新残差策略"]
 - PPO 优化：使用累积奖励对残差策略进行监督，结合执行相关的惩罚项（如功率安全正则）提升真实执行稳定性。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L152)
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L828-L835)
+- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
+- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
 
 ## 架构总览
 残差策略建模的整体流程如下：
@@ -73,8 +73,8 @@ PPO->>Res : 梯度更新(累积奖励+惩罚)
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L152)
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L828-L835)
+- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
+- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
 
 ## 详细组件分析
 
@@ -97,12 +97,12 @@ Update --> End(["结束"])
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L152)
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L828-L835)
+- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
+- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L152)
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L828-L835)
+- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
+- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
 
 ### 观察空间设计与状态表示差异
 - 残差策略观察：
@@ -116,7 +116,7 @@ Update --> End(["结束"])
 - 目的：使残差策略专注于“修正”而非“重学跟踪”，提高学习与部署稳定性。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L152)
+- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
 
 ### 残差策略网络架构
 - 结构：MLP，隐藏层维度 [1024, 512, 256, 128, 64]
@@ -141,10 +141,10 @@ ResidualActor --> ResidualCritic : "共享训练上下文"
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L828-L835)
+- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L828-L835)
+- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
 
 ### PPO 优化过程与奖励设计
 - 优化目标：通过累积奖励监督残差策略，使其在真实执行约束下产生更稳健的修正动作
@@ -167,12 +167,12 @@ UpdateParams --> REnd(["结束"])
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L152)
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L828-L835)
+- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
+- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L152)
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L828-L835)
+- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
+- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
 
 ### 执行约束与安全机制
 - 扭矩-速度包络：根据瞬时扭矩与角速度方向动态限制最大可用扭矩，确保仿真中的指令在真实执行器能力范围内
@@ -180,8 +180,8 @@ UpdateParams --> REnd(["结束"])
 - 功率安全正则：对膝关节等大制动负载关节施加负功率惩罚，降低过流与热风险
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L159-L214)
-- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L972-L986)
+- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L214)
+- [OmniXtreme_2087802769954332672.md:972-986](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L972-L986)
 
 ## 依赖关系分析
 - 残差策略依赖冻结的基础策略输出 a_flow，形成“基线+修正”的耦合关系
@@ -200,12 +200,12 @@ Action --> Env["环境/硬件"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L152)
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L828-L835)
+- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
+- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L152)
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L828-L835)
+- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
+- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
 
 ## 性能与训练配置
 - 残差策略网络：MLP，隐藏层 [1024, 512, 256, 128, 64]
@@ -216,10 +216,10 @@ Action --> Env["环境/硬件"]
 - 部署：ONNX + TensorRT，端到端推理延迟约 10ms，控制频率 50Hz
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L828-L835)
-- [OmniXtreme_2087802769954332672.md:154-157](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L154-L157)
-- [OmniXtreme_2087802769954332672.md:837-846](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L837-L846)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L988-L994)
+- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
+- [OmniXtreme_2087802769954332672.md:154-157](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L154-L157)
+- [OmniXtreme_2087802769954332672.md:837-846](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L837-L846)
+- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ## 故障排查指南
 - 高动态落地失败：可能因瞬时制动负载触发硬件保护（过流、功率限制、欠压）。检查功率安全正则是否启用，确认扭矩-速度包络与摩擦建模是否合理
@@ -228,9 +228,9 @@ Action --> Env["环境/硬件"]
 - 训练不稳定：调整 PPO 超参（裁剪、熵系数、GAE λ），检查奖励权重与终止阈值
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L152)
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L828-L835)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L988-L994)
+- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
+- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
+- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)
 
 ## 结论
 残差策略建模通过“冻结基础策略 + 轻量修正网络”的设计，在不破坏流匹配基础策略的跟踪能力的同时，显著提升了真实执行的鲁棒性与安全性。结合激进的域随机化、执行约束建模与功率安全正则，残差策略能够在高动态、强接触切换的运动中保持稳定执行。该方案有效弥合了仿真与真实之间的差距，为大规模多运动的高保真跟踪提供了可扩展的训练范式。
@@ -241,7 +241,7 @@ Action --> Env["环境/硬件"]
 - 部署优化：ONNX + TensorRT，端到端低延迟闭环控制
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-145](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L145)
-- [OmniXtreme_2087802769954332672.md:822-827](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L822-L827)
-- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L828-L835)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L988-L994)
+- [OmniXtreme_2087802769954332672.md:125-145](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L145)
+- [OmniXtreme_2087802769954332672.md:822-827](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L822-L827)
+- [OmniXtreme_2087802769954332672.md:828-835](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L828-L835)
+- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)

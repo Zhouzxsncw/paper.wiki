@@ -2,7 +2,7 @@
 
 <cite>
 **本文引用的文件**
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md)
+- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
 </cite>
 
 ## 目录
@@ -33,10 +33,10 @@ A --> E["实验与数据: 仿真/实机评估"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:66-84](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L66-L84)
+- [OmniXtreme_2087802769954332672.md:66-84](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L66-L84)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:66-84](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L66-L84)
+- [OmniXtreme_2087802769954332672.md:66-84](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L66-L84)
 
 ## 核心组件
 - 问题定义：在高动态人形机器人控制中，随着运动库规模与多样性增加，跟踪保真度显著下降，形成“保真度-可扩展性”权衡。
@@ -48,7 +48,7 @@ A --> E["实验与数据: 仿真/实机评估"]
   - 高动态下未建模项导致仿真到实物的快速退化。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:72-83](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L72-L83)
+- [OmniXtreme_2087802769954332672.md:72-83](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L72-L83)
 
 ## 架构总览
 为突破上述瓶颈，OmniXtreme提出两阶段训练框架：
@@ -71,12 +71,12 @@ Res-->>Env : 输出修正动作，保障物理可执行性
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:112-123](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L112-L123)
-- [OmniXtreme_2087802769954332672.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L214)
+- [OmniXtreme_2087802769954332672.md:112-123](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L123)
+- [OmniXtreme_2087802769954332672.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:112-123](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L112-L123)
-- [OmniXtreme_2087802769954332672.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L214)
+- [OmniXtreme_2087802769954332672.md:112-123](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L123)
+- [OmniXtreme_2087802769954332672.md:147-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L214)
 
 ## 详细组件分析
 
@@ -101,12 +101,12 @@ Scale --> End
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:74-81](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L74-L81)
-- [OmniXtreme_2087802769954332672.md:125-145](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L145)
+- [OmniXtreme_2087802769954332672.md:74-81](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L74-L81)
+- [OmniXtreme_2087802769954332672.md:125-145](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L145)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:74-81](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L74-L81)
-- [OmniXtreme_2087802769954332672.md:125-145](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L145)
+- [OmniXtreme_2087802769954332672.md:74-81](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L74-L81)
+- [OmniXtreme_2087802769954332672.md:125-145](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L145)
 
 ### 物理可执行性瓶颈：电机约束建模不足
 - 传统简化：
@@ -126,10 +126,10 @@ Deploy --> Robust["提升鲁棒性与可执行性"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L159-L214)
+- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L214)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L159-L214)
+- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L214)
 
 ### 生活化比喻解释复杂概念
 - 多运动优化像“众口难调的厨师”：
@@ -172,11 +172,11 @@ flowchart TD
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:292-295](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L292-L295)
+- [OmniXtreme_2087802769954332672.md:292-295](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L292-L295)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:252-258](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L252-L258)
-- [OmniXtreme_2087802769954332672.md:292-307](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L292-L307)
+- [OmniXtreme_2087802769954332672.md:252-258](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L252-L258)
+- [OmniXtreme_2087802769954332672.md:292-307](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L292-L307)
 
 ### 为什么现有方法在大规模运动库中会失效
 - 表示能力不足：
@@ -187,8 +187,8 @@ flowchart TD
   - 未建模的电机非线性与功率效应在高动态下放大，仿真成功但实物失败。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:72-83](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L72-L83)
-- [OmniXtreme_2087802769954332672.md:260-285](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L260-L285)
+- [OmniXtreme_2087802769954332672.md:72-83](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L72-L83)
+- [OmniXtreme_2087802769954332672.md:260-285](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L260-L285)
 
 ### 问题框架与后续解决方案铺垫
 - 问题框架：
@@ -200,8 +200,8 @@ flowchart TD
   - 部署优化：TensorRT加速与端到端低延迟推理，保证实时闭环控制。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:112-123](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L112-L123)
-- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L216-L218)
+- [OmniXtreme_2087802769954332672.md:112-123](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L123)
+- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
 
 ## 依赖关系分析
 - 模块耦合：
@@ -222,12 +222,12 @@ Data --> Res
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:112-123](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L112-L123)
-- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L216-L218)
+- [OmniXtreme_2087802769954332672.md:112-123](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L123)
+- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:112-123](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L112-L123)
-- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L216-L218)
+- [OmniXtreme_2087802769954332672.md:112-123](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L112-L123)
+- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
 
 ## 性能考量
 - 表示缩放：
@@ -240,9 +240,9 @@ Data --> Res
   - TensorRT加速使端到端推理延迟约10ms，满足50Hz实时控制需求。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:283-285](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L283-L285)
-- [OmniXtreme_2087802769954332672.md:287-309](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L287-L309)
-- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L216-L218)
+- [OmniXtreme_2087802769954332672.md:283-285](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L283-L285)
+- [OmniXtreme_2087802769954332672.md:287-309](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L287-L309)
+- [OmniXtreme_2087802769954332672.md:216-218](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L216-L218)
 
 ## 故障排查指南
 - 常见失败模式：
@@ -258,8 +258,8 @@ Data --> Res
   - 探索更原生的后训练策略，直接适配大模型至硬件约束。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:996-1001](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L996-L1001)
-- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L159-L214)
+- [OmniXtreme_2087802769954332672.md:996-1001](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L996-L1001)
+- [OmniXtreme_2087802769954332672.md:159-214](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L159-L214)
 
 ## 结论
 - OmniXtreme通过生成式预训练与残差后训练，有效缓解高动态人形机器人控制中的“保真度-可扩展性”权衡问题。
@@ -276,6 +276,6 @@ Data --> Res
   - 使用TensorRT加速ONNX模型，端到端推理延迟约10ms，支持50Hz闭环控制。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:232-238](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L232-L238)
-- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L894-L948)
-- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L988-L994)
+- [OmniXtreme_2087802769954332672.md:232-238](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L232-L238)
+- [OmniXtreme_2087802769954332672.md:894-948](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L894-L948)
+- [OmniXtreme_2087802769954332672.md:988-994](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L988-L994)

@@ -2,8 +2,8 @@
 
 <cite>
 **本文引用的文件**
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md)
-- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md)
+- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
+- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md)
 </cite>
 
 ## 目录
@@ -37,14 +37,14 @@ C --> H["执行约束与安全正则"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:114-122](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L114-L122)
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
-- [beyondmimic_2089973493758451712.md:240-260](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L240-L260)
+- [OmniXtreme_2087802769954332672.md:114-122](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L114-L122)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
+- [beyondmimic_2089973493758451712.md:240-260](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L240-L260)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:114-122](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L114-L122)
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
-- [beyondmimic_2089973493758451712.md:240-260](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L240-L260)
+- [OmniXtreme_2087802769954332672.md:114-122](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L114-L122)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
+- [beyondmimic_2089973493758451712.md:240-260](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L240-L260)
 
 ## 核心组件
 - 专家策略集合：为每个参考动作片段训练一个专家策略，使用PPO等方法获得高质量的动作示范。
@@ -54,8 +54,8 @@ C --> H["执行约束与安全正则"]
 - 执行阶段残差RL：冻结学生策略，训练轻量残差策略以适配真实执行约束，提升鲁棒性与安全性。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
-- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L152)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
+- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
 
 ## 架构总览
 下图展示了OMNIXTREME的整体流程：预训练阶段通过DAgger+Flow Matching将多专家知识蒸馏为统一策略；执行阶段通过残差RL对齐真实执行约束；部署时端到端推理延迟低，支持高频控制。
@@ -79,8 +79,8 @@ S->>S : 基于B更新Flow Matching模型
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L176)
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
+- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L176)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
 
 ## 详细组件分析
 
@@ -103,10 +103,10 @@ Check -- 是 --> End(["结束"])
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L176)
+- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L176)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L176)
+- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L176)
 
 ### 多专家策略协调（运动选择与专家查询）
 - 运动选择：从参考动作集中采样一个动作片段，并选择对应的专家策略作为该片段的“私教”。
@@ -133,12 +133,12 @@ class 数据缓冲{
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
-- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L176)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
+- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L176)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
-- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L176)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
+- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L176)
 
 ### DAgger如何解决分布偏移问题（与传统行为克隆的区别）
 - 传统行为克隆：使用静态专家轨迹进行监督学习，学生策略在训练分布上表现良好，但在实际执行中由于误差累积导致分布偏移，容易崩溃。
@@ -146,7 +146,7 @@ class 数据缓冲{
 - 优势：减少“教师-学生分布不一致”带来的退化，提高在复杂高动态场景下的稳定性与鲁棒性。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
 
 ### 具体实现步骤（预训练与推理）
 - 预训练：
@@ -174,10 +174,10 @@ T->>T : 基于B更新Flow Matching模型
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L176)
+- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L176)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L176)
+- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L176)
 
 ### 缓冲区管理策略
 - 在线重置：每轮迭代清空缓冲，确保数据来自当前策略的最新分布，避免旧数据污染。
@@ -185,7 +185,7 @@ T->>T : 基于B更新Flow Matching模型
 - 采样策略：从缓冲中随机采样批次，结合Beta分布的时间步采样，增强收敛与轨迹细化。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L176)
+- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L176)
 
 ### 收敛性分析
 - 目标函数：Flow Matching损失最小化预测速度与目标速度的差异，学习各时间步的去噪方向。
@@ -193,7 +193,7 @@ T->>T : 基于B更新Flow Matching模型
 - 迭代更新：通过在线数据聚合，学生策略逐步逼近专家行为，减少分布偏移，提高稳定性。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:131-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L131-L143)
+- [OmniXtreme_2087802769954332672.md:131-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L131-L143)
 
 ### “师徒传承”比喻
 - 私教学者（专家策略）：针对每种动作片段专门训练，掌握该动作的最佳实践。
@@ -217,14 +217,14 @@ R --> H["硬件执行"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L152)
-- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L176)
-- [beyondmimic_2089973493758451712.md:240-260](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L240-L260)
+- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
+- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L176)
+- [beyondmimic_2089973493758451712.md:240-260](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L240-L260)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L152)
-- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L176)
-- [beyondmimic_2089973493758451712.md:240-260](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L240-L260)
+- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
+- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L176)
+- [beyondmimic_2089973493758451712.md:240-260](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L240-L260)
 
 ## 性能与收敛性
 - 性能：Flow Matching预训练在高动态与多样化动作库中保持高保真跟踪；执行阶段残差RL进一步提升真实执行成功率。
@@ -232,7 +232,7 @@ R --> H["硬件执行"]
 - 扩展性：增加模型容量可进一步提升跟踪质量与稳健性。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:252-285](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L252-L285)
+- [OmniXtreme_2087802769954332672.md:252-285](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L252-L285)
 
 ## 故障排查指南
 - 分布偏移问题：若学生策略在执行中出现漂移，检查DAgger数据聚合是否及时刷新缓冲，确保监督信号来自当前策略访问的状态。
@@ -240,8 +240,8 @@ R --> H["硬件执行"]
 - 执行失败：检查执行阶段残差RL是否启用，以及电机约束、域随机化与安全正则是否合理配置。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L147-L152)
-- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L176)
+- [OmniXtreme_2087802769954332672.md:147-152](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L147-L152)
+- [OmniXtreme_2087802769954332672.md:165-176](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L176)
 
 ## 结论
 OmniXtreme通过DAgger+Flow Matching的预训练阶段，将多专家策略的知识蒸馏为统一策略，有效缓解分布偏移并提升高动态动作的跟踪保真度；执行阶段的残差RL进一步对齐真实执行约束，确保鲁棒部署。该机制以“师徒传承”的方式，使学生策略逐步内化多专家知识，突破传统行为克隆的局限，实现可扩展的高保真人类机器人控制。
@@ -252,4 +252,4 @@ OmniXtreme通过DAgger+Flow Matching的预训练阶段，将多专家策略的�
 - BeyondMimic中与DAgger相关的训练细节与采样策略，可用于理解在线优化与自适应采样在复杂任务中的作用。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:240-260](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L240-L260)
+- [beyondmimic_2089973493758451712.md:240-260](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L240-L260)

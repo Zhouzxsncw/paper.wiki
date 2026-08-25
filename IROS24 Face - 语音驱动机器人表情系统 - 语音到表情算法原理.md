@@ -2,7 +2,7 @@
 
 <cite>
 **本文引用的文件**
-- [IROS24_Face_2089957527146225664.md](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md)
+- [IROS24_Face_2089957527146225664.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md)
 </cite>
 
 ## 目录
@@ -35,10 +35,10 @@ G --> H["舵机指令<br/>ESP32 + PCA9685"]
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:113-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L113-L147)
+- [IROS24_Face_2089957527146225664.md:113-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L147)
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:1-46](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L1-L46)
+- [IROS24_Face_2089957527146225664.md:1-46](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L1-L46)
 
 ## 核心组件
 - LBS表示与机器人执行拓扑
@@ -57,9 +57,9 @@ G --> H["舵机指令<br/>ESP32 + PCA9685"]
   - 运动学仿真器：在线求解逆运动学生成舵机指令，由ESP32与PCA9685驱动舵机，满足25Hz实时控制。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:47-75](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L47-L75)
-- [IROS24_Face_2089957527146225664.md:76-106](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L76-L106)
-- [IROS24_Face_2089957527146225664.md:113-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L113-L147)
+- [IROS24_Face_2089957527146225664.md:47-75](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L47-L75)
+- [IROS24_Face_2089957527146225664.md:76-106](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L76-L106)
+- [IROS24_Face_2089957527146225664.md:113-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L147)
 
 ## 架构总览
 下图展示了从语音到机器人表情的端到端数据流与控制闭环。
@@ -87,8 +87,8 @@ HW-->>U : 机器人面部表情呈现
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:113-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L113-L147)
-- [IROS24_Face_2089957527146225664.md:142-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L142-L147)
+- [IROS24_Face_2089957527146225664.md:113-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L147)
+- [IROS24_Face_2089957527146225664.md:142-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L142-L147)
 
 ## 详细组件分析
 
@@ -107,25 +107,25 @@ RNN --> FE["帧级语音表征"]
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:113-118](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L113-L118)
+- [IROS24_Face_2089957527146225664.md:113-118](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L118)
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:113-118](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L113-L118)
+- [IROS24_Face_2089957527146225664.md:113-118](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L118)
 
 ### 说话风格编码器
 - 将N维说话风格向量通过全连接层（隐藏维度H）嵌入为条件向量，用于建模跨主体差异与说话风格变化。
 - 与语音表征在后期进行融合，使生成的blendshape系数具备风格一致性。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:113-118](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L113-L118)
+- [IROS24_Face_2089957527146225664.md:113-118](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L118)
 
 ### LBS编码器与输出约束
 - 两阶段全连接网络：第一层2H隐藏单元+ReLU，第二层H隐藏单元+Sigmoid激活，确保输出系数位于[0,1]区间，符合blendshape物理意义。
 - 输出维度B=51，对应Apple ARKit标准blendshape集合，保证语义一致性与跨平台互操作性。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:113-118](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L113-L118)
-- [IROS24_Face_2089957527146225664.md:74-75](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L74-L75)
+- [IROS24_Face_2089957527146225664.md:113-118](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L118)
+- [IROS24_Face_2089957527146225664.md:74-75](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L74-L75)
 
 ### 训练过程与损失设计
 - 数据集：VOCASET（英语音频-3D扫描对），高质量3D面部动作捕捉，覆盖多样主体与音素平衡。
@@ -134,7 +134,7 @@ RNN --> FE["帧级语音表征"]
 - 优化策略：Adam优化器（β1=0.9, β2=0.99），学习率1e-4，权重衰减1e-4；Dropout=0.1（除Sigmoid前一层）；固定Wav2vec2-XLSR53；训练200轮，约3秒/epoch（NVIDIA 4090）。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:126-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L126-L147)
+- [IROS24_Face_2089957527146225664.md:126-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L126-L147)
 
 ### 推理阶段的低通滤波与机器人LBS解码
 - 低通滤波：7Hz五阶Butterworth滤波器对系数序列进行时间平滑，抑制高频抖动，提高时序稳定性。
@@ -142,8 +142,8 @@ RNN --> FE["帧级语音表征"]
 - 逆运动学与实时控制：仿真器在线求解逆运动学，生成舵机指令，ESP32与PCA9685驱动31个舵机，满足25Hz控制周期与40ms响应约束。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:138-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L138-L147)
-- [IROS24_Face_2089957527146225664.md:86-106](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L86-L106)
+- [IROS24_Face_2089957527146225664.md:138-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L138-L147)
+- [IROS24_Face_2089957527146225664.md:86-106](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L86-L106)
 
 ### 机器人执行拓扑与硬件实现
 - 控制点与自由度：21个控制点，每个具有受限的6自由度（位置与方向），在运动灵活性与执行复杂度之间取得平衡。
@@ -151,7 +151,7 @@ RNN --> FE["帧级语音表征"]
 - 电气系统：ESP32微控制器负责信号处理与实时控制；PCA9685扩展板驱动舵机；高扭矩DS3115用于颈部，低扭矩LFD-01M用于精细面部动作；供电5V锂电池满足40ms响应要求。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:76-106](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L76-L106)
+- [IROS24_Face_2089957527146225664.md:76-106](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L76-L106)
 
 ## 依赖关系分析
 - 数据依赖：VOCASET提供音频-3D扫描配对数据，用于训练与评估。
@@ -172,12 +172,12 @@ SIM --> HW["ESP32/PCA9685/舵机"]
 ```
 
 图表来源
-- [IROS24_Face_2089957527146225664.md:113-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L113-L147)
-- [IROS24_Face_2089957527146225664.md:86-106](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L86-L106)
+- [IROS24_Face_2089957527146225664.md:113-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L147)
+- [IROS24_Face_2089957527146225664.md:86-106](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L86-L106)
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:113-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L113-L147)
-- [IROS24_Face_2089957527146225664.md:86-106](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L86-L106)
+- [IROS24_Face_2089957527146225664.md:113-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L113-L147)
+- [IROS24_Face_2089957527146225664.md:86-106](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L86-L106)
 
 ## 性能考量
 - 实时性
@@ -191,8 +191,8 @@ SIM --> HW["ESP32/PCA9685/舵机"]
   - 200轮训练在4090上约3秒/epoch，便于快速迭代。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:138-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L138-L147)
-- [IROS24_Face_2089957527146225664.md:86-106](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L86-L106)
+- [IROS24_Face_2089957527146225664.md:138-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L138-L147)
+- [IROS24_Face_2089957527146225664.md:86-106](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L86-L106)
 
 ## 故障排查指南
 - 唇同步不佳
@@ -209,8 +209,8 @@ SIM --> HW["ESP32/PCA9685/舵机"]
   - 监控逆运动学求解失败帧，必要时放宽关节限位或优化初始姿态。
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:126-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L126-L147)
-- [IROS24_Face_2089957527146225664.md:86-106](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L86-L106)
+- [IROS24_Face_2089957527146225664.md:126-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L126-L147)
+- [IROS24_Face_2089957527146225664.md:86-106](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L86-L106)
 
 ## 结论
 该工作以LBS为核心表示，实现了从语音到机器人面部的自然、实时表情驱动。通过将“皮肤中心”的执行拓扑与“语音到表情”的合成模型解耦，既保证了硬件实现的可行性，又提升了模型的泛化与可编辑性。实验表明，系统在运动空间实现与动态跟踪方面均达到毫米级误差，并在盲测中展现出接近人类演示的自然度。未来可在通用肌肉系统设计、可控情绪表达等方面继续拓展。
@@ -225,5 +225,5 @@ SIM --> HW["ESP32/PCA9685/舵机"]
   - 硬件：ESP32+PCA9685，31个舵机，25Hz控制周期，40ms响应约束
 
 章节来源
-- [IROS24_Face_2089957527146225664.md:142-147](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L142-L147)
-- [IROS24_Face_2089957527146225664.md:86-106](https://github.com/Zhouzxsncw/paper/blob/main/IROS24_Face_2089957527146225664.md#L86-L106)
+- [IROS24_Face_2089957527146225664.md:142-147](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L142-L147)
+- [IROS24_Face_2089957527146225664.md:86-106](https://github.com/Zhouzxsncw/paper/blob/main/notes/IROS24_Face.md#L86-L106)

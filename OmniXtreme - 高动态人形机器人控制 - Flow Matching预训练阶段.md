@@ -2,9 +2,9 @@
 
 <cite>
 **本文引用的文件**
-- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md)
-- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md)
-- [对话交接-论文解读进展.md](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md)
+- [OmniXtreme_2087802769954332672.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md)
+- [beyondmimic_2089973493758451712.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md)
+- [对话交接-论文解读进展.md](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki)
 </cite>
 
 ## 目录
@@ -35,14 +35,14 @@ E --> F["部署执行<br/>TensorRT加速"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
-- [对话交接-论文解读进展.md:45-83](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L45-L83)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
+- [对话交接-论文解读进展.md:45-83](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L45-L83)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
-- [对话交接-论文解读进展.md:45-83](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L45-L83)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
+- [对话交接-论文解读进展.md:45-83](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L45-L83)
 
 ## 核心组件
 - 专家策略学习：针对每条参考动作，使用PPO在仿真中训练独立专家策略，作为“私教”。
@@ -52,8 +52,8 @@ E --> F["部署执行<br/>TensorRT加速"]
 - 保守随机化与噪声策略：在教师训练与预训练阶段采用适度噪声与域随机化，避免过度随机导致的行为退化与梯度干扰。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-145](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L145)
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
+- [OmniXtreme_2087802769954332672.md:125-145](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L145)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
 
 ## 架构总览
 下图展示从数据到策略再到推理的端到端流程，强调“私教教学”的迁移过程：每个动作先由专家“私教”精调，再通过DAgger将不同私教的经验汇聚到统一Flow Matching策略中，最后通过速度场积分生成动作。
@@ -80,8 +80,8 @@ Inference-->>Inference : "得到a0并执行"
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
 
 ## 详细组件分析
 
@@ -104,12 +104,12 @@ NextStep --> Observe
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:127-130](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L127-L130)
-- [OmniXtreme_2087802769954332672.md:800-809](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L800-L809)
+- [OmniXtreme_2087802769954332672.md:127-130](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L127-L130)
+- [OmniXtreme_2087802769954332672.md:800-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L800-L809)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:127-130](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L127-L130)
-- [OmniXtreme_2087802769954332672.md:800-809](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L800-L809)
+- [OmniXtreme_2087802769954332672.md:127-130](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L127-L130)
+- [OmniXtreme_2087802769954332672.md:800-809](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L800-L809)
 
 ### DAgger-based Flow Matching（“统一教练”蒸馏）
 - 问题设定：观测o={p,c,h}，目标是将各专家策略的知识蒸馏为统一的Flow Matching策略π_θ(a|o)。
@@ -135,12 +135,12 @@ FlowMatchingPolicy --> DAggerBuffer : "使用标注数据训练"
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:131-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L131-L143)
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
+- [OmniXtreme_2087802769954332672.md:131-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L131-L143)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:131-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L131-L143)
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
+- [OmniXtreme_2087802769954332672.md:131-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L131-L143)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
 
 ### 速度场学习与动作生成（算法步骤）
 - 输入：专家策略集、Flow Matching策略π_θ、运动数据集M、回放缓冲区D。
@@ -183,10 +183,10 @@ R1 --> |否| R4["返回a=x_0"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
 
 ### 避免多运动RL梯度干扰与保守随机化设计
 - 梯度干扰问题：直接联合训练统一策略在多运动场景下易出现保守平均与选择性失败，尤其在高速高动态动作上。
@@ -205,12 +205,12 @@ G --> H["稳定收敛/高保真跟踪"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:72-83](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L72-L83)
-- [OmniXtreme_2087802769954332672.md:145-146](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L145-L146)
+- [OmniXtreme_2087802769954332672.md:72-83](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L72-L83)
+- [OmniXtreme_2087802769954332672.md:145-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L145-L146)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:72-83](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L72-L83)
-- [OmniXtreme_2087802769954332672.md:145-146](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L145-L146)
+- [OmniXtreme_2087802769954332672.md:72-83](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L72-L83)
+- [OmniXtreme_2087802769954332672.md:145-146](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L145-L146)
 
 ### “私教教学”比喻：从专家到统一的迁移
 - 私教（专家策略）：每个动作由一位“私教”精调，专注于该动作的高保真跟踪与物理稳定性。
@@ -227,12 +227,12 @@ I --> R["执行动作"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
-- [对话交接-论文解读进展.md:45-83](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L45-L83)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
+- [对话交接-论文解读进展.md:45-83](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L45-L83)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
-- [对话交接-论文解读进展.md:45-83](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L45-L83)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
+- [对话交接-论文解读进展.md:45-83](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L45-L83)
 
 ## 依赖关系分析
 - 数据依赖：LAFAN1、AMASS、MimicKit、Reallusion提供多样化动作库。
@@ -250,14 +250,14 @@ R --> E["部署(TensorRT)"]
 ```
 
 图表来源
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
-- [对话交接-论文解读进展.md:45-83](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L45-L83)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
+- [对话交接-论文解读进展.md:45-83](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L45-L83)
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L125-L143)
-- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L165-L182)
-- [对话交接-论文解读进展.md:45-83](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L45-L83)
+- [OmniXtreme_2087802769954332672.md:125-143](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L125-L143)
+- [OmniXtreme_2087802769954332672.md:165-182](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L165-L182)
+- [对话交接-论文解读进展.md:45-83](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L45-L83)
 
 ## 性能考量
 - 模型容量：Flow Matching策略受益于更大的表示容量，相比MLP基线具有更强的缩放行为。
@@ -265,8 +265,8 @@ R --> E["部署(TensorRT)"]
 - 鲁棒性：保守随机化与噪声策略保障基础sim-to-real鲁棒性，避免过度随机导致的行为退化。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:283-285](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L283-L285)
-- [对话交接-论文解读进展.md:45-83](https://github.com/Zhouzxsncw/paper/blob/main/对话交接-论文解读进展.md#L45-L83)
+- [OmniXtreme_2087802769954332672.md:283-285](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L283-L285)
+- [对话交接-论文解读进展.md:45-83](https://github.com/Zhouzxsncw/paper/Zhouzxsncw/paper/wiki#L45-L83)
 
 ## 故障排查指南
 - 常见问题：在高冲击落地阶段可能出现硬件保护触发（过流、功率限制、欠压），表明仿真与实际执行存在残余差异。
@@ -277,7 +277,7 @@ R --> E["部署(TensorRT)"]
   - 评估保守随机化强度，避免过度或不足。
 
 章节来源
-- [OmniXtreme_2087802769954332672.md:996-1002](https://github.com/Zhouzxsncw/paper/blob/main/OmniXtreme_2087802769954332672.md#L996-L1002)
+- [OmniXtreme_2087802769954332672.md:996-1002](https://github.com/Zhouzxsncw/paper/blob/main/notes/OmniXtreme.md#L996-L1002)
 
 ## 结论
 OmniXtreme的Flow Matching预训练阶段通过“专家到统一”的生成式预训练，成功规避了多运动RL的梯度干扰问题，实现了高保真、可扩展的人形机器人运动跟踪。结合保守随机化与噪声策略，确保了基础鲁棒性与预测确定性。后续可通过更精细的执行器建模与后训练进一步缩小仿真与现实的差距。
@@ -286,4 +286,4 @@ OmniXtreme的Flow Matching预训练阶段通过“专家到统一”的生成式
 - BeyondMimic中的DAgger实践与自适应采样策略可参考其相关说明，有助于理解在线数据聚合与难度加权的重要性。
 
 章节来源
-- [beyondmimic_2089973493758451712.md:183-189](https://github.com/Zhouzxsncw/paper/blob/main/beyondmimic_2089973493758451712.md#L183-L189)
+- [beyondmimic_2089973493758451712.md:183-189](https://github.com/Zhouzxsncw/paper/blob/main/notes/beyondmimic.md#L183-L189)
