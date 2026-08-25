@@ -1,7 +1,7 @@
 # ACT：低成本硬件学会精细双臂操作
 
 > 元信息：Stanford + UC Berkeley + Meta（Tony Zhao、Sergey Levine、Chelsea Finn 等）｜ 2023 ｜ 主题：模仿学习 / 双臂精细操作 ｜ 状态：已解读 ｜ 四字核心词：**舍步取块**
-> 完整解读：[notes/（ACT）Learning Fine-Grained Bimanual Manipulation with.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/（ACT）Learning%20Fine-Grained%20Bimanual%20Manipulation%20with.md) ｜ 进阶：[[ACT - 深入解读与原图|S4 原图解读]]
+> 完整解读：[notes/（ACT）Learning Fine-Grained Bimanual Manipulation with.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/（ACT）Learning%20Fine-Grained%20Bimanual%20Manipulation%20with.md) ｜ 进阶：[[S4 原图解读|ACT - 深入解读与原图]]
 
 ## 解决了什么问题
 
@@ -69,6 +69,6 @@ graph LR
 ## 与其他论文的关系
 
 - **Diffusion Policy**（待解读）：把 ACT 的 CVAE 换成扩散模型，同一条"生成式模仿"路线的下一代
-- [[OmniXtreme - 高动态人形机器人控制|OmniXtreme]]：用"私教专家 + 蒸馏"解决多模态，与 ACT 的"生成模型直接学人"是两种思路
-- [[BeyondMimic - 通用动作追踪与规划|BeyondMimic]]：潜空间扩散模型（LDM）同属"生成模型 = 动作生成器"谱系
+- [[OmniXtreme|OmniXtreme - 高动态人形机器人控制]]：用"私教专家 + 蒸馏"解决多模态，与 ACT 的"生成模型直接学人"是两种思路
+- [[BeyondMimic|BeyondMimic - 通用动作追踪与规划]]：潜空间扩散模型（LDM）同属"生成模型 = 动作生成器"谱系
 - ALOHA 硬件本身孕育了 Mobile ALOHA / ALOHA 2 / π0 等后续工作

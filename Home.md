@@ -8,16 +8,16 @@
 
 | 模型名 / 常用名 | 论文名称 | 主题 | 四字核心词 | 官方项目页 | 官方源码 | 深入解读 |
 |---|---|---|---|---|---|---|
-| [[BeyondMimic - 通用动作追踪与规划\|BeyondMimic]] | [BeyondMimic: From Motion Tracking to Versatile Humanoid Control via Guided Diffusion](https://arxiv.org/abs/2508.08241)（2025） | 全身运动控制 | 少即是多 | [beyondmimic.github.io](https://beyondmimic.github.io/) | [HybridRobotics/whole_body_tracking](https://github.com/HybridRobotics/whole_body_tracking) | [[BeyondMimic - 深入解读与原图\|S4 原图解读]] |
-| [[OmniXtreme - 高动态人形机器人控制\|OmniXtreme]] | [OmniXtreme: Breaking the Generality Barrier in High-Dynamic Humanoid Control](https://arxiv.org/abs/2602.23843) | 全身运动控制 | 先学后落 | [extreme-humanoid.github.io](https://extreme-humanoid.github.io/) | [Perkins729/OmniXtreme](https://github.com/Perkins729/OmniXtreme) | [[OmniXtreme - 深入解读与原图\|S4 原图解读]] |
-| [[IROS24 Face - 语音驱动机器人表情系统\|Animatronic Face]] | [Driving Animatronic Robot Facial Expression From Speech](https://arxiv.org/abs/2403.12670)（IROS 2024） | 人机交互 | 舍肌取肤 | [animatronic-face-iros24](https://library87.github.io/animatronic-face-iros24/) | — | [[IROS24 Face - 深入解读与原图\|S4 原图解读]] |
-| [[ACT - 精细双臂操作\|ACT]] | [Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware](https://arxiv.org/abs/2304.13705)（RSS 2023） | 模仿学习 / 双臂精细操作 | 舍步取块 | [ALOHA / ACT 项目页](https://tonyzhaozh.github.io/aloha) | [tonyzhaozh/act](https://github.com/tonyzhaozh/act) | [[ACT - 深入解读与原图\|S4 原图解读]] |
+| [BeyondMimic](BeyondMimic%20-%20通用动作追踪与规划) | [BeyondMimic: From Motion Tracking to Versatile Humanoid Control via Guided Diffusion](https://arxiv.org/abs/2508.08241)（2025） | 全身运动控制 | 少即是多 | [beyondmimic.github.io](https://beyondmimic.github.io/) | [HybridRobotics/whole_body_tracking](https://github.com/HybridRobotics/whole_body_tracking) | [S4 原图解读](BeyondMimic%20-%20深入解读与原图) |
+| [OmniXtreme](OmniXtreme%20-%20高动态人形机器人控制) | [OmniXtreme: Breaking the Generality Barrier in High-Dynamic Humanoid Control](https://arxiv.org/abs/2602.23843) | 全身运动控制 | 先学后落 | [extreme-humanoid.github.io](https://extreme-humanoid.github.io/) | [Perkins729/OmniXtreme](https://github.com/Perkins729/OmniXtreme) | [S4 原图解读](OmniXtreme%20-%20深入解读与原图) |
+| [Animatronic Face](IROS24%20Face%20-%20语音驱动机器人表情系统) | [Driving Animatronic Robot Facial Expression From Speech](https://arxiv.org/abs/2403.12670)（IROS 2024） | 人机交互 | 舍肌取肤 | [animatronic-face-iros24](https://library87.github.io/animatronic-face-iros24/) | — | [S4 原图解读](IROS24%20Face%20-%20深入解读与原图) |
+| [ACT](ACT%20-%20精细双臂操作) | [Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware](https://arxiv.org/abs/2304.13705)（RSS 2023） | 模仿学习 / 双臂精细操作 | 舍步取块 | [ALOHA / ACT 项目页](https://tonyzhaozh.github.io/aloha) | [tonyzhaozh/act](https://github.com/tonyzhaozh/act) | [S4 原图解读](ACT%20-%20深入解读与原图) |
 
 > 说明："—" 表示该论文无独立公开源码仓库（IROS24 Face 的项目页包含成果展示）；待解读论文完成后同样按此表格式补充。
 
 ## 通用页面
 
 - [[项目概览|项目概览]]
-- [[术语表|术语表：关键词与专业术语解读]]（跨论文术语白话解释，单一信息源）
+- [[术语表：关键词与专业术语解读|术语表]]（跨论文术语白话解释，单一信息源）
 - [[技术对比与综合分析|技术对比与综合分析]]
 - [[工程实现指南|工程实现指南]]
