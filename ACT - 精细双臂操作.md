@@ -1,7 +1,7 @@
 # ACT：低成本硬件学会精细双臂操作
 
 > 元信息：Stanford + UC Berkeley + Meta（Tony Zhao、Sergey Levine、Chelsea Finn 等）｜ 2023 ｜ 主题：模仿学习 / 双臂精细操作 ｜ 状态：已解读 ｜ 四字核心词：**舍步取块**
-> 完整解读：[notes/（ACT）Learning Fine-Grained Bimanual Manipulation with.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/（ACT）Learning%20Fine-Grained%20Bimanual%20Manipulation%20with.md) ｜ 进阶：[[S4 原图解读|ACT - 深入解读与原图]]
+> 完整解读：[notes/(ACT)Learning Fine-Grained Bimanual Manipulation with.md](https://github.com/Zhouzxsncw/paper/blob/main/notes/(ACT)Learning%20Fine-Grained%20Bimanual%20Manipulation%20with.md) ｜ 进阶：[[S4 原图解读|ACT - 深入解读与原图]]
 
 ## 解决了什么问题
 
@@ -33,7 +33,7 @@ flowchart TD
     E -.闭环视觉反馈.-> C
 ```
 
-图表来源：[notes/（ACT）...md:90-124](https://github.com/Zhouzxsncw/paper/blob/main/notes/（ACT）Learning%20Fine-Grained%20Bimanual%20Manipulation%20with.md#L90-L124)
+图表来源：[notes/(ACT)...md:90-124](https://github.com/Zhouzxsncw/paper/blob/main/notes/(ACT)Learning%20Fine-Grained%20Bimanual%20Manipulation%20with.md#L90-L124)
 
 ```mermaid
 graph LR
@@ -43,7 +43,7 @@ graph LR
     P -->|k 步目标关节位置| F
 ```
 
-图表来源：[notes/（ACT）...md:43-61](https://github.com/Zhouzxsncw/paper/blob/main/notes/（ACT）Learning%20Fine-Grained%20Bimanual%20Manipulation%20with.md#L43-L61)
+图表来源：[notes/(ACT)...md:43-61](https://github.com/Zhouzxsncw/paper/blob/main/notes/(ACT)Learning%20Fine-Grained%20Bimanual%20Manipulation%20with.md#L43-L61)
 
 ## 实验如何证明有效
 
