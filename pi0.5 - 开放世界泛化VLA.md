@@ -90,4 +90,4 @@ flowchart TD
 - **π0**：直接前作，π0.5 沿用其 flow matching 动作专家架构，核心增量是异构联合训练 + 高层子任务推理
 - [[ACT|ACT - 精细双臂操作]]：action chunking 思想的延续（π0.5 一次预测 50 步）；ACT 的 ALOHA 硬件谱系（Mobile ALOHA）正是 π 系列移动操作的数据采集平台之一
 - [[Diffusion Policy|Diffusion Policy - 视觉动作扩散策略]]：扩散/flow 动作生成路线的第三代——DP（扩散）→ π0（flow matching）→ π0.5（FAST 离散 + flow 混合）
-- **A Pragmatic VLA（LingBot-VLA 1.0，待解读）**：同属"VLA 基础模型"路线，可对照阅读
+- [[A Pragmatic VLA（LingBot-VLA 1.0）|LingBot-VLA 1.0 - 实用型大规模真机VLA]]：同属"VLA 基础模型"路线——π0.5 靠异构数据与高层推理，LingBot-VLA 靠 20,000 小时真机数据与训练效率，可对照阅读
