@@ -1,6 +1,6 @@
 # 具身智能论文精读知识库
 
-> 主仓库：[Zhouzxsncw/paper](https://github.com/Zhouzxsncw/paper) ｜ 更新：2026-08-26
+> 主仓库：[Zhouzxsncw/paper](https://github.com/Zhouzxsncw/paper) ｜ 更新：2026-08-27
 
 本 wiki 是主仓库论文阅读笔记的**可视化速查层**：每篇论文按两层解读组织——**S3 入门层**（"问题 → 方法 → 实验 → 迁移"四层次框架，配自绘 mermaid 流程图）与 **S4 进阶层**（原图逐图解读、技术细节深入、扩展信息）。全文解读与术语口径以主仓库 md 为准。
 
@@ -17,6 +17,7 @@
 | [LingBot-VLA 1.0](LingBot-VLA%201.0%20-%20实用型大规模真机VLA) | [A Pragmatic VLA Foundation Model](https://arxiv.org/abs/2601.18692)（2026） | VLA / 大规模真机预训练 | 聚量铸效 | [technology.robbyant.com/lingbot-vla](https://technology.robbyant.com/lingbot-vla) | [robbyant/lingbot-vla](https://github.com/robbyant/lingbot-vla) | [S4 原图解读](LingBot-VLA%201.0%20-%20深入解读与原图) |
 | [LingBot-VLA 2.0](LingBot-VLA%202.0%20-%20从基座到应用的实用VLA) | [From Foundation to Application: Improving VLA Models in Practice](https://arxiv.org/abs/2607.06403)（2026） | VLA / 全身控制与预测式动力学 | 推演御变 | [technology.robbyant.com/lingbot-vla-v2](https://technology.robbyant.com/lingbot-vla-v2) | [robbyant/lingbot-vla-v2](https://github.com/robbyant/lingbot-vla-v2) | [S4 原图解读](LingBot-VLA%202.0%20-%20深入解读与原图) |
 | [LingBot-VA 1.0](LingBot-VA%201.0%20-%20自回归视频动作世界模型) | [Causal World Modeling for Robot Control](https://arxiv.org/abs/2601.21998)（2026） | 世界模型 / 视频-动作统一建模 | 先想后动 | [technology.robbyant.com/lingbot-va](https://technology.robbyant.com/lingbot-va) | [robbyant/lingbot-va](https://github.com/robbyant/lingbot-va) | [S4 原图解读](LingBot-VA%201.0%20-%20深入解读与原图) |
+| [LingBot-VA 2.0](LingBot-VA%202.0%20-%20原生视频动作基座模型) | [Native Video-Action Pretraining for Generalizable Robot Control](https://arxiv.org/abs/2607.08639)（2026） | 世界模型 / 原生视频-动作预训练 | 舍借自铸 | [technology.robbyant.com/lingbot-va-v2](https://technology.robbyant.com/lingbot-va-v2) | [robbyant/lingbot-va](https://github.com/robbyant/lingbot-va) | [S4 原图解读](LingBot-VA%202.0%20-%20深入解读与原图) |
 
 > 说明："—" 表示该论文无独立公开源码仓库（IROS24 Face 的项目页包含成果展示）；待解读论文完成后同样按此表格式补充。
 
