@@ -68,7 +68,7 @@
 
 ### Flow Matching 目标（公式 1-4）
 
-联合序列 \([O_t, A_t]\)，其中观测 \(O_t=[I_t^1,I_t^2,I_t^3,T_t,s_t]\)（三视图 token + 指令 + 状态），动作块 \(A_t=[a_t,\dots,a_{t+49}]\)。对 flow 时间步 \(s\in[0,1]\)，在噪声 \(\epsilon\) 与真值间线性插值 \(A_{t,s}=sA_t+(1-s)\epsilon\)，动作专家 \(v_\theta\) 回归理想向量场：
+联合序列 $[O_t, A_t]$，其中观测 $O_t=[I_t^1,I_t^2,I_t^3,T_t,s_t]$（三视图 token + 指令 + 状态），动作块 $A_t=[a_t,\dots,a_{t+49}]$。对 flow 时间步 $s\in[0,1]$，在噪声 $\epsilon$ 与真值间线性插值 $A_{t,s}=sA_t+(1-s)\epsilon$，动作专家 $v_\theta$ 回归理想向量场：
 
 \[\mathcal{L}_{FM}=\mathbb{E}\,\|v_\theta(A_{t,s},O_t,s)-(A_t-\epsilon)\|^2\]
 
@@ -80,7 +80,7 @@
 
 ### 深度蒸馏（公式 5）
 
-三视角各配一组 learnable queries \(Q_t^i\)，过 VLM 后经投影层（cross-attention 做维度对齐）与 LingBot-Depth 的深度 token \(D_t\) 对齐：
+三视角各配一组 learnable queries $Q_t^i$，过 VLM 后经投影层（cross-attention 做维度对齐）与 LingBot-Depth 的深度 token $D_t$ 对齐：
 
 \[\mathcal{L}_{distill}=\mathbb{E}_{Q_t}\,|\mathrm{Proj}(Q_t)-D_t|\]
 

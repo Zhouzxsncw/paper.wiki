@@ -77,20 +77,20 @@
 
 MoE 层输出 = 共享专家 + λ×top-K 路由专家加权和；专家为 SwiGLU MLP，中间宽度小于稠密 FFN。三个设计要点：
 
-1. **sigmoid 路由**（仿 DeepSeek-V3）：\(s_{\ell,j}=\mathrm{Sigmoid}(u_{\ell,t}^\top e_{\ell,j})\)，避免 softmax 归一化引发专家间恶性竞争；路由 logits 用 FP32 计算
-2. **无辅助损失均衡**：混合权重 g 用无偏偏好归一化，但专家选择用带修正偏置的偏好 \(\mathrm{TopK}(s+b)\)；偏置按负载偏差符号更新 \(b\leftarrow b-\gamma\cdot\mathrm{sign}(n-\bar n)\)——均衡与主目标完全解耦
+1. **sigmoid 路由**（仿 DeepSeek-V3）：$s_{\ell,j}=\mathrm{Sigmoid}(u_{\ell,t}^\top e_{\ell,j})$，避免 softmax 归一化引发专家间恶性竞争；路由 logits 用 FP32 计算
+2. **无辅助损失均衡**：混合权重 g 用无偏偏好归一化，但专家选择用带修正偏置的偏好 $\mathrm{TopK}(s+b)$；偏置按负载偏差符号更新 $b\leftarrow b-\gamma\cdot\mathrm{sign}(n-\bar n)$——均衡与主目标完全解耦
 3. **token 级路由**：不预设"哪个专家管哪种本体"，让每个动作 token 按自身特征自适应选专家
 
 ### 双查询蒸馏（公式 9-10）
 
-- 两个 learnable queries 拼在视觉+文本 token 后：\(Q_t\)（当前）、\(Q_{t+T}\)（未来，T=动作块长度）
-- 深度蒸馏：\(\mathcal{L}_{depth}=\mathbb{E}[\|\mathrm{Proj}(Q_t)-D_t\|_1+\|\mathrm{Proj}(Q_{t+T})-D_{t+T}\|_1]\)——注意连**未来帧**的深度也要预测
-- 视频蒸馏：\(\mathcal{L}_{video}=\mathbb{E}[\|\mathrm{Proj}(Q_t)-Z_t\|_F^2+\|\mathrm{Proj}(Q_{t+T})-Z_{t+T}\|_F^2]\)，Z 来自 DINO-Video 单次因果前向
+- 两个 learnable queries 拼在视觉+文本 token 后：$Q_t$（当前）、$Q_{t+T}$（未来，T=动作块长度）
+- 深度蒸馏：$\mathcal{L}_{depth}=\mathbb{E}[\|\mathrm{Proj}(Q_t)-D_t\|_1+\|\mathrm{Proj}(Q_{t+T})-D_{t+T}\|_1]$——注意连**未来帧**的深度也要预测
+- 视频蒸馏：$\mathcal{L}_{video}=\mathbb{E}[\|\mathrm{Proj}(Q_t)-Z_t\|_F^2+\|\mathrm{Proj}(Q_{t+T})-Z_{t+T}\|_F^2]$，Z 来自 DINO-Video 单次因果前向
 - DINO-Video 构造：DINOv3 初始化 + 块状因果时序注意力 + 3D-RoPE；5M 视频片段（互联网+第一视角+机器人）用 video-adapted DINO/iBOT 自蒸馏；16 帧采样 + 按实际帧率的绝对时间编码
 
 ### 第一视角人类数据的坐标变换（公式 1）
 
-手轨迹统一存世界系；训练时按采样帧的相机外参变换：\(p_\tau^{C_t}=T_{C_t\leftarrow W}\,p_\tau^W\)。好处：世界系统一异构来源，相机系作为训练动作表示，**手动作与相机自身运动解耦**——人边走动边操作的视频也能用。
+手轨迹统一存世界系；训练时按采样帧的相机外参变换：$p_\tau^{C_t}=T_{C_t\leftarrow W}\,p_\tau^W$。好处：世界系统一异构来源，相机系作为训练动作表示，**手动作与相机自身运动解耦**——人边走动边操作的视频也能用。
 
 ### 动作回归工程四连击（消融结论）
 
